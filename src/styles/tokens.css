@@ -21,7 +21,7 @@
   --width-display: 116%;
   --width-body: 100%;
   --width-data: 88%;
-  --text-display: clamp(1.9rem, 1.45rem + 1.9vw, 3.1rem);
+  --text-display: clamp(1.9rem, 1.2rem + 2.9vw, 4.25rem);
   --text-title: clamp(1.6rem, 1.35rem + 1.15vw, 2.4rem);
   --text-heading: clamp(1.3rem, 1.15rem + 0.5vw, 1.65rem);
   --text-subheading: 1.1875rem;

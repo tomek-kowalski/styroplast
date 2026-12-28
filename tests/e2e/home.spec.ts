@@ -29,11 +29,11 @@ for (const [width, columns] of [[1440, 4], [1920, 4], [820, 3], [390, 2]] as con
   });
 }
 
-test("shop comes first: compact hero, categories, then featured products", async ({ page }) => {
+test("shop comes first: hero, categories, profile tool, then featured products", async ({ page }) => {
   await page.goto("/");
-  expect((await page.getByTestId("hero").boundingBox())!.height).toBeLessThanOrEqual(420);
+  expect((await page.getByTestId("hero").boundingBox())!.height).toBe(560); // 35rem
   const headings = await page.getByRole("main").locator("h2").allTextContents();
-  expect(headings.slice(0, 2)).toEqual(["Kategorie produktów", "Polecane produkty"]);
+  expect(headings.slice(0, 3)).toEqual(["Kategorie produktów", "Jeden wzór, cztery zastosowania", "Polecane produkty"]);
   await expect(page.getByRole("link", { name: "Przejdź do sklepu" })).toHaveAttribute("href", "/produkty");
 });
 

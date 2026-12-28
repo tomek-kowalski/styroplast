@@ -20,11 +20,11 @@ export default function HomePage() {
     <>
       <Hero />
       <HomeCategories />
-      <section className="wrap pb-[var(--space-section)]" aria-labelledby="polecane">
+      <HomeProfiles />
+      <section className="section wrap" aria-labelledby="polecane">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-2"><h2 id="polecane" className="t-title">Polecane produkty</h2><Link href="/produkty" className="link">Cały katalog</Link></div>
         <ul className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-5 md:grid-cols-4">{FEATURED.map((p) => <li key={p.slug}><ProductCard product={summarise(p)} /></li>)}</ul>
       </section>
-      <HomeProfiles />
       <HomeApplications />
       <HomeIndustry />
       <section className="section wrap" aria-labelledby="realizacje">
