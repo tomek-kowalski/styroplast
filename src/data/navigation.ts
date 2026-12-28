@@ -8,6 +8,17 @@ export const MAIN_NAV: NavLink[] = [
   { label: "Kontakt", href: "/kontakt" },
 ];
 
+/** What the maker does besides selling from the shelf. Kept beside the product menu on every screen. */
+export const MILLING_LINK: NavLink = { label: "Frezowanie CNC", href: "/frezowanie-cnc" };
+export const ASSEMBLY_NAV: { title: string; href: string; links: NavLink[] } = {
+  title: "Montaż", href: "/montaz",
+  links: [
+    { label: "Sztukateria wewnętrzna", href: "/montaz/sztukateria-wewnetrzna" },
+    { label: "Sztukateria elewacyjna", href: "/montaz/sztukateria" },
+    { label: "Deska elewacyjna", href: "/montaz/deska-elewacyjna" },
+  ],
+};
+
 /** Direct links beside the product menu; shown when the screen is wide enough. */
 export const SHOP_NAV: NavLink[] = [
   { label: "Sztukateria wewnętrzna", href: "/produkty/sztukateria-wewnetrzna-xps" },
@@ -54,6 +65,7 @@ export const PRODUCT_NAV: { title: string; href: string; links: NavLink[] }[] = 
       { label: "Ciepły parapet", href: "/dla-przemyslu#cieply-parapet" },
       { label: "Szalunek tracony", href: "/dla-przemyslu#szalunek-tracony" },
       { label: "Zabezpieczenia do opakowań", href: "/dla-przemyslu#zabezpieczenia" },
+      { label: "Frezowanie CNC", href: "/frezowanie-cnc" },
     ],
   },
   {

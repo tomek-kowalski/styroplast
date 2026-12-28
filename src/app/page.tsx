@@ -25,8 +25,8 @@ export default function HomePage() {
         <div className="mb-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-2"><h2 id="polecane" className="t-title">Polecane produkty</h2><Link href="/produkty" className="link">Cały katalog</Link></div>
         <ul className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-5 md:grid-cols-4">{FEATURED.map((p) => <li key={p.slug}><ProductCard product={summarise(p)} /></li>)}</ul>
       </section>
-      <HomeApplications />
       <HomeIndustry />
+      <HomeApplications />
       <section className="section wrap" aria-labelledby="realizacje">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-2"><h2 id="realizacje" className="t-title">Realizacje</h2><Link href="/realizacje" className="link">Wszystkie realizacje</Link></div>
         <ProjectGallery projects={projects.slice(0, 4)} layout={[{ cell: "md:col-span-6 lg:col-span-3", ratio: "aspect-[4/3]" }]} />
@@ -43,7 +43,7 @@ export default function HomePage() {
         </div>
       </section>
       <section className="section wrap" aria-labelledby="porady">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-2"><h2 id="porady" className="t-title">Zanim zaczniesz montaż</h2><Link href="/inspiracje" className="link">Wszystkie porady</Link></div>
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-2"><h2 id="porady" className="t-title">Zanim zaczniesz montaż</h2><div className="flex flex-wrap gap-x-8 gap-y-2"><Link href="/montaz" className="link">Instrukcje montażu</Link><Link href="/inspiracje" className="link">Wszystkie porady</Link></div></div>
         <div className="grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">{[articles[1]!, articles[3]!, articles[7]!].map((x) => <ArticleCard key={x.slug} article={x} />)}</div>
       </section>
       <ContactCta />

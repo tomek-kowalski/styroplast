@@ -71,3 +71,10 @@ The figures above describe the state before this change.
 - Project size: 13.4 MB, including 2.8 MB of new homepage screenshots.
 - Vercel deployment output, calculated: 62.5 MB.
 - 41 of 41 Playwright tests passed, and all 314 routes returned 200.
+
+## Update: CNC milling and installation pages, 29 December 2026
+
+- Five pages from the original site restored: `/frezowanie-cnc`, `/montaz` and three guides below it.
+- 36 images added, 0.9 MB. The larger guide photographs were copied out of the client's own PDF instructions by `scripts/guide-images.ts`; nothing was generated or upscaled.
+- Image files in `public/`: 725, 9.4 MB. Project size: 14.3 MB. Vercel deployment output, calculated: 64.9 MB.
+- 48 of 48 Playwright tests passed, and all 319 routes and 725 images loaded.

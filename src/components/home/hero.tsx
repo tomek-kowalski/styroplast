@@ -18,9 +18,9 @@ export function Hero() {
         <Link href="/produkt/gzyms-g12" className="t-data absolute right-0 bottom-0 bg-grafit px-3 py-2 text-[0.9375rem] text-white underline-offset-4 hover:underline lg:px-4">Linia cięcia to gzyms G12</Link>
       </div>
       <div className="wrap relative flex flex-col pt-5 pb-7 lg:pointer-events-none lg:h-full lg:justify-center lg:py-8">
-        <h1 className="t-display max-w-[14ch] lg:max-w-[17ch]">Sklep ze sztukaterią i styropianem</h1>
+        <h1 className="t-display max-w-[14ch] lg:max-w-[17ch]">Sklep producenta sztukaterii</h1>
         <div className="mt-3 lg:mt-6 lg:max-w-[27rem]">
-          <p className="t-lead">Kup online prosto od producenta z Kielc: listwy XPS, gzymsy, deskę elewacyjną i elementy styropianowe.</p>
+          <p className="t-lead">Wycinamy i frezujemy w Kielcach na własnych maszynach. Kup gotowy profil online albo zamów element według rysunku.</p>
           <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 lg:pointer-events-auto lg:mt-8">
             <Link href="/produkty" className="btn btn-primary max-sm:w-full">Przejdź do sklepu</Link>
             <Link href="/dla-przemyslu" className="link inline-flex min-h-11 items-center">Produkcja dla przemysłu</Link>

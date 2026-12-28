@@ -96,6 +96,22 @@ test("mega menu works from the keyboard", async ({ page }) => {
   await expect(page.locator("#menu-produkty")).toBeHidden();
 });
 
+test("CNC milling and the installation guides are in the main menu", async ({ page }) => {
+  await page.goto("/");
+  const nav = page.getByRole("navigation", { name: "Główna nawigacja" });
+  await nav.getByRole("link", { name: "Frezowanie CNC", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Frezowanie CNC");
+  const button = nav.getByRole("button", { name: "Montaż" });
+  for (const [name, title] of [["Sztukateria wewnętrzna", "Montaż sztukaterii wewnętrznej"], ["Sztukateria elewacyjna", "Montaż sztukaterii elewacyjnej"], ["Deska elewacyjna", "Montaż deski elewacyjnej"], ["Wszystkie instrukcje", "Montaż"]] as const) {
+    await button.click();
+    await page.locator("#menu-montaz").getByRole("link", { name, exact: true }).click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
+    await expect(page.locator("#menu-montaz")).toBeHidden();
+  }
+  await button.click(); await page.keyboard.press("Escape");
+  await expect(button).toBeFocused();
+});
+
 test("project gallery opens, moves with arrows and returns focus", async ({ page }) => {
   await page.goto("/realizacje");
   await page.getByText("Elewacje", { exact: true }).click();

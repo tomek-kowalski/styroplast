@@ -18,6 +18,5 @@ export const COMPANY = {
     privacy: "https://styroplast.pl/polityka-prywatnosci/",
     cookies: "https://styroplast.pl/polityka-plikow-cookies-eu/",
     downloads: "https://styroplast.pl/pliki-do-pobrania/",
-    assembly: "https://styroplast.pl/montaz/",
   },
 } as const;

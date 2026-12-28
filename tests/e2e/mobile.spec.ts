@@ -5,10 +5,20 @@ test("mobile menu expands categories and navigates", async ({ page }) => {
   await page.getByRole("button", { name: "Otwórz menu" }).tap();
   const menu = page.getByRole("dialog", { name: "Menu" });
   await expect(menu).toBeVisible();
-  await menu.getByText("Sztukateria elewacyjna", { exact: true }).tap();
+  await menu.locator("summary", { hasText: "Sztukateria elewacyjna" }).tap();
   await menu.getByRole("link", { name: "Podokienniki" }).tap();
   await expect(page).toHaveURL(/\/produkty\/podokienniki$/);
   await expect(page.getByRole("dialog")).toHaveCount(0);
+});
+
+test("mobile menu leads to milling and installation", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Otwórz menu" }).tap();
+  const menu = page.getByRole("dialog", { name: "Menu" });
+  await expect(menu.getByRole("link", { name: "Frezowanie CNC" }).last()).toBeVisible();
+  await menu.getByText("Montaż", { exact: true }).tap();
+  await menu.getByRole("link", { name: "Deska elewacyjna" }).last().tap();
+  await expect(page).toHaveURL(/\/montaz\/deska-elewacyjna$/);
 });
 
 test("mobile filters open and apply", async ({ page }) => {

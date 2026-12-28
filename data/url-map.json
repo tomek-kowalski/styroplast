@@ -49,7 +49,23 @@
   },
   {
     "from": "/frezowanie-cnc/",
-    "to": "/dla-przemyslu#frezowanie-cnc"
+    "to": "/frezowanie-cnc"
+  },
+  {
+    "from": "/montaz/",
+    "to": "/montaz"
+  },
+  {
+    "from": "/montaz/sztukateria-wewnetrzna/",
+    "to": "/montaz/sztukateria-wewnetrzna"
+  },
+  {
+    "from": "/montaz/sztukateria/",
+    "to": "/montaz/sztukateria"
+  },
+  {
+    "from": "/montaz/deska-elewacyjna/",
+    "to": "/montaz/deska-elewacyjna"
   },
   {
     "from": "/ksztaltki-styropianowe/cieply-parapet/",

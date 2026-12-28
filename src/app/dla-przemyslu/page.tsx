@@ -27,7 +27,7 @@ export default function IndustryPage() {
               <h2 id={`${x.id}-h`} className="t-heading">{x.title}</h2><p className="mt-4">{x.text}</p>
               <ul className="mt-5 list-disc space-y-1.5 pl-5 marker:text-zar-dark">{x.points.map((p) => <li key={p}>{p}</li>)}</ul>
               {x.id === "otuliny" && <Link href="/produkty/otuliny-izolacyjne" className="link mt-6 inline-block">Wzory i ceny otulin</Link>}
-              {x.id === "frezowanie-cnc" && <p className="t-data mt-6 bg-hydro p-5"><strong className="font-semibold">Pole robocze</strong><br />2000 × 1500 × 300 mm</p>}
+              {x.id === "frezowanie-cnc" && <p className="t-data mt-6 bg-hydro p-5"><strong className="font-semibold">Pole robocze</strong><br />2000 × 1500 × 300 mm<br /><Link href="/frezowanie-cnc" className="link mt-3 inline-block">Maszyna, materiały i przykłady</Link></p>}
               {x.id === "szalunek-tracony" && <div className="mt-6 max-w-sm"><Photo image={image("szalunek-szkic")} sizes="380px" className="aspect-[1000/550] !bg-white" imgClassName="!object-contain" /></div>}
             </div>
             <div className={`grid gap-4 lg:col-span-7 ${x.images.length > 1 ? "grid-cols-2" : ""}`}>{x.images.map((id) => <Photo key={id} image={image(id)} sizes={x.images.length > 1 ? "(min-width: 1024px) 28vw, 50vw" : "(min-width: 1024px) 56vw, 100vw"} className={x.images.length > 1 ? "aspect-[4/5]" : "aspect-[3/2]"} />)}</div>

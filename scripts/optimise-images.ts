@@ -9,6 +9,7 @@ import sharp from "sharp";
 import type { SiteImage } from "../src/types";
 import type { ManifestEntry } from "./audit-images";
 import { buildCategoryCovers } from "./category-covers";
+import { buildGuideImages } from "./guide-images";
 import { GENERATED, MANIFEST, pool, readJson, ROOT, writeJson } from "./lib";
 
 type BadgeResult = { buffer: Buffer; method: string; retouch: boolean };
@@ -86,7 +87,7 @@ async function main() {
     out[m.id]!.src = out[first.id]!.src;
   }
   writeJson(MANIFEST, manifest, true);
-  writeJson(path.join(GENERATED, "images.json"), { ...Object.fromEntries(manifest.map((m) => [m.id, out[m.id]])), ...(await buildCategoryCovers()) });
+  writeJson(path.join(GENERATED, "images.json"), { ...Object.fromEntries(manifest.map((m) => [m.id, out[m.id]])), ...(await buildCategoryCovers()), ...(await buildGuideImages()) });
   console.log(`${manifest.length} images in ${firstByHash.size} files, ${(bytes / 1e6).toFixed(1)} MB`);
 }
 await main();

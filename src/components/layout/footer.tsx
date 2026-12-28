@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { COMPANY } from "@/data/company";
-import { MAIN_NAV, PRODUCT_NAV } from "@/data/navigation";
+import { ASSEMBLY_NAV, MAIN_NAV, MILLING_LINK, PRODUCT_NAV } from "@/data/navigation";
 import { Logo } from "./logo";
 
 const live = COMPANY.live;
@@ -19,12 +19,12 @@ export function Footer() {
           </address>
         </div>
         <FooterNav title="Produkty" className="lg:col-span-4" links={[...PRODUCT_NAV.slice(0, 2).map((g) => ({ label: g.title, href: g.href })), ...PRODUCT_NAV[2]!.links.slice(0, 2), ...PRODUCT_NAV[3]!.links, PRODUCT_NAV[0]!.links[6]!]} link={link} />
-        <FooterNav title="Firma" className="lg:col-span-2" links={MAIN_NAV} link={link} />
+        <FooterNav title="Firma" className="lg:col-span-2" links={[MILLING_LINK, ...MAIN_NAV]} link={link} />
         <nav aria-label="Obsługa klienta" className="lg:col-span-2">
           <h2 className="t-sub">Obsługa klienta</h2>
           <ul className="mt-4">
             <li><Link href="/koszyk" className={link}>Koszyk</Link></li>
-            <li><a href={live.assembly} className={link}>Montaż</a></li>
+            <li><Link href={ASSEMBLY_NAV.href} className={link}>Instrukcje montażu</Link></li>
             <li><a href={live.downloads} className={link}>Pliki do pobrania</a></li>
             <li><a href={live.terms} className={link}>Regulamin sklepu</a></li>
           </ul>
