@@ -9,7 +9,7 @@ I want you to audit and improve the imagery used throughout the redesigned websi
 The main pages of the redesigned website must NOT reuse the same images currently displayed on the existing Styroplast WordPress website.
 
 Existing website:
-http://localhost/splast/
+https://styroplast-tan.vercel.app/
 
 New redesign:
 Inspect the existing Next.js project and its current routes.

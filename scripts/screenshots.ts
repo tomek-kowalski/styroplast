@@ -21,7 +21,7 @@ await pool(jobs, 4, async ({ name, path, width }) => {
     window.scrollTo(0, 0);
     await Promise.race([Promise.all([...document.images].filter((i) => !i.complete).map((i) => new Promise((r) => { i.onload = i.onerror = r; }))), new Promise((r) => setTimeout(r, 12000))]);
   });
-  await page.screenshot({ path: `${OUT}/${name}-${width}.png`, fullPage: true });
+  await page.screenshot({ path: `${OUT}/${name}-${width}.jpg`, type: "jpeg", quality: 80, fullPage: true });
   await page.close();
 });
 await browser.close();

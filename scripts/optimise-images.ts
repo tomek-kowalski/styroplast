@@ -2,6 +2,7 @@
  * Deterministic image processing with Sharp: crop, colour balance, resize, WebP. No generative AI is involved.
  * Reads data/image-manifest.json, writes public/images/** and src/data/generated/images.json.
  */
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
@@ -47,7 +48,6 @@ async function removeBadge(source: string): Promise<BadgeResult> {
 async function main() {
   const manifest = readJson<ManifestEntry[]>(MANIFEST);
   const out: Record<string, SiteImage & { owner: string | null }> = {};
-  let bytes = 0;
   await pool(manifest, 6, async (m) => {
     let input: Buffer | string = m.originalPath;
     if (m.coverBadge) {
@@ -65,12 +65,24 @@ async function main() {
     const dest = path.join(ROOT, m.destination);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
     const info = await img.resize({ width: m.maxWidth, withoutEnlargement: true }).webp({ quality: m.kind === "drawing" ? 90 : 80, effort: 4 }).toFile(dest);
-    bytes += info.size;
     m.status = m.aiPrompt ? "awaiting-ai-approval" : "processed";
     out[m.id] = { src: m.destination.replace(/^public/, ""), width: info.width, height: info.height, alt: m.alt, kind: m.kind, owner: m.owner };
   });
+  // Some products share one source picture. Keep a single file and point every entry at it.
+  const firstByHash = new Map<string, ManifestEntry>();
+  let bytes = 0;
+  for (const m of manifest) {
+    const file = path.join(ROOT, m.destination);
+    const data = fs.readFileSync(file);
+    const hash = createHash("sha256").update(data).digest("hex");
+    const first = firstByHash.get(hash);
+    if (!first) { firstByHash.set(hash, m); bytes += data.length; continue; }
+    fs.rmSync(file);
+    m.destination = first.destination;
+    out[m.id]!.src = out[first.id]!.src;
+  }
   writeJson(MANIFEST, manifest, true);
   writeJson(path.join(GENERATED, "images.json"), Object.fromEntries(manifest.map((m) => [m.id, out[m.id]])));
-  console.log(`${manifest.length} files, ${(bytes / 1e6).toFixed(1)} MB`);
+  console.log(`${manifest.length} images in ${firstByHash.size} files, ${(bytes / 1e6).toFixed(1)} MB`);
 }
 await main();

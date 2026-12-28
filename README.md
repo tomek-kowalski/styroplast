@@ -39,7 +39,7 @@ npm run lighthouse                             # needs the server running and Ch
 | `data/image-manifest.json` | Every image: source, processing, status, photo or render |
 | `data/url-map.json` | Current WordPress addresses mapped to the new routes |
 | `docs/` | Audit, design concept, image plan |
-| `artifacts/` | Screenshots and Lighthouse results |
+| `artifacts/` | Screenshots and Lighthouse results, not uploaded to Vercel |
 
 ## Refresh content
 

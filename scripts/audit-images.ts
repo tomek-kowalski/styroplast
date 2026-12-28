@@ -97,7 +97,7 @@ async function main() {
         category: drawing ? "technical-drawing" : "product", kind: drawing ? "drawing" : /IMG_|deska|postument/i.test(source) ? "photo" : "render",
         nature: drawing ? "technical-drawing" : /IMG_|deska|postument/i.test(source) ? "photograph" : "product-render",
         alt: drawing ? `Rysunek techniczny: ${p.name}` : roomRender ? `${p.name} – wizualizacja w pomieszczeniu` : p.name,
-        coverBadge: badge && !drawing, maxWidth: drawing ? 900 : 1000, owner: p.slug,
+        coverBadge: badge && !drawing, maxWidth: drawing ? 900 : 800, owner: p.slug,
         processingMethod: drawing ? "Preserved as technical reference; empty margins trimmed, re-encoded" : crop ? "Cropped with Sharp to remove the baked-in old logo" : badge ? "Baked-in HIT badge covered with the flat background colour (Sharp)" : "Reused: re-encoded with Sharp",
         aiPrompt: drawing || i > 0 ? null : PRODUCT_PROMPT,
       }, drawing ? "technical" : "products", crop));

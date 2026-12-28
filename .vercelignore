@@ -1,0 +1,10 @@
+# Not needed to build or run the site. Leading slashes matter: src/data must stay.
+/artifacts
+/data
+/docs
+/scripts
+/tests
+/playwright.config.ts
+/.cache
+/test-results
+/playwright-report
