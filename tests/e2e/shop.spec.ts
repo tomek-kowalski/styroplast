@@ -1,0 +1,129 @@
+import { expect, test } from "@playwright/test";
+
+const zl = (s: string | null) => Number((s ?? "").match(/([\d\s\u00a0]+,\d{2})/)![1]!.replace(/[\s\u00a0]/g, "").replace(",", "."));
+
+test("variant changes price; cart adds, updates, persists and removes", async ({ page }) => {
+  await page.goto("/produkt/listwa-przysufitowa-lw7");
+  const price = page.getByTestId("price");
+  await expect(price).toContainText("18,00");
+  await page.getByLabel("Rozmiar (wys. × gł.)").selectOption({ index: 2 });
+  await expect(price).not.toContainText("18,00");
+  const unit = zl(await price.textContent());
+
+  // LW7 is sold in 2 m lengths.
+  await page.getByRole("button", { name: "Zwiększ ilość" }).click();
+  await expect(page.getByRole("textbox", { name: "Ilość" })).toHaveValue("4");
+  await page.getByRole("button", { name: "Dodaj do koszyka" }).click();
+  await expect(page.getByTestId("cart-count")).toHaveText("1");
+  await page.getByRole("link", { name: "Przejdź do koszyka" }).click();
+
+  await expect(page).toHaveURL(/\/koszyk$/);
+  await expect(page.getByTestId("cart-line")).toHaveCount(1);
+  expect(zl(await page.getByTestId("subtotal").textContent())).toBeCloseTo(unit * 4, 2);
+
+  await page.goto("/produkt/gzyms-g12");
+  await page.getByRole("button", { name: "Dodaj do koszyka" }).click();
+  await page.goto("/koszyk");
+  await expect(page.getByTestId("cart-line")).toHaveCount(2);
+  expect(zl(await page.getByTestId("subtotal").textContent())).toBeCloseTo(unit * 4 + 209, 2);
+
+  const qty = page.getByTestId("cart-line").first().getByRole("textbox", { name: "Ilość" });
+  await qty.fill("5"); await qty.press("Enter");
+  await expect(qty).toHaveValue("6");
+  await page.reload();
+  await expect(page.getByTestId("cart-line").first().getByRole("textbox", { name: "Ilość" })).toHaveValue("6");
+  expect(zl(await page.getByTestId("subtotal").textContent())).toBeCloseTo(unit * 6 + 209, 2);
+
+  await page.getByRole("button", { name: "Złóż zamówienie" }).click();
+  await expect(page.getByText("Nic nie zostało wysłane")).toBeVisible();
+  await page.getByRole("button", { name: "Usuń: Gzyms G12" }).click();
+  await expect(page.getByTestId("cart-line")).toHaveCount(1);
+  await page.getByRole("button", { name: "Opróżnij koszyk" }).click();
+  await expect(page.getByRole("heading", { name: "Koszyk jest pusty" })).toBeVisible();
+});
+
+test("products without a price ask for a quote instead of selling at 0 zł", async ({ page }) => {
+  await page.goto("/produkt/ksztaltka-styropianowa-ksz3");
+  await expect(page.getByRole("button", { name: "Dodaj do koszyka" })).toHaveCount(0);
+  await page.getByRole("link", { name: "Zapytaj o cenę" }).click();
+  await expect(page.getByLabel("Wiadomość")).toHaveValue(/ksztaltka styropianowa ksz3/);
+});
+
+test("filters, sorting, paging and empty state", async ({ page }) => {
+  await page.goto("/produkty/sztukateria-zewnetrzna");
+  const status = page.getByRole("main").getByRole("status");
+  await expect(status).toHaveText("128 produktów");
+  await page.getByRole("button", { name: /Pokaż kolejne/ }).click();
+  await expect(page.getByRole("article")).toHaveCount(48);
+  await page.getByRole("radio", { name: "Gzymsy" }).check();
+  await expect(status).toHaveText("17 produktów");
+  await page.getByRole("radio", { name: "do 100 zł" }).check();
+  await expect(status).toHaveText("6 produktów");
+  await page.getByLabel("Sortuj").selectOption("asc");
+  await expect(page.getByRole("article").first()).toContainText("G15");
+  await page.getByLabel("Symbol lub nazwa").fill("zzz");
+  await expect(page.getByText("Żaden produkt nie spełnia tych warunków")).toBeVisible();
+  await page.getByRole("button", { name: "Wyczyść filtry" }).click();
+  await expect(status).toHaveText("128 produktów");
+});
+
+test("search ignores Polish diacritics and ranks exact codes first", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Szukaj produktów" }).click();
+  const box = page.getByRole("searchbox", { name: "Nazwa lub symbol produktu" });
+  await expect(box).toBeFocused();
+  await box.fill("LW2");
+  await expect(page.getByRole("dialog").getByRole("listitem").first()).toContainText("Listwa przysufitowa LW2");
+  await box.fill("glowica");
+  await expect(page.getByRole("dialog").getByRole("status")).toContainText("8 produktów");
+  await box.fill("lk29");
+  await page.getByRole("dialog").getByRole("link", { name: /LK29/ }).click();
+  await expect(page).toHaveURL(/lk29/);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+});
+
+test("mega menu works from the keyboard", async ({ page }) => {
+  await page.goto("/");
+  const button = page.getByRole("button", { name: "Produkty" });
+  await button.focus(); await page.keyboard.press("Enter");
+  await expect(button).toHaveAttribute("aria-expanded", "true");
+  await page.keyboard.press("Escape");
+  await expect(button).toHaveAttribute("aria-expanded", "false");
+  await expect(button).toBeFocused();
+  await button.click();
+  await page.locator("#menu-produkty").getByRole("link", { name: "Gzymsy" }).click();
+  await expect(page).toHaveURL(/\/produkty\/gzymsy$/);
+  await expect(page.locator("#menu-produkty")).toBeHidden();
+});
+
+test("project gallery opens, moves with arrows and returns focus", async ({ page }) => {
+  await page.goto("/realizacje");
+  await page.getByText("Elewacje", { exact: true }).click();
+  await expect(page.getByRole("radio", { name: "Elewacje", exact: true })).toBeChecked();
+  const card = page.getByRole("button", { name: /Willa z kolumnowym portykiem/ });
+  await card.click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toContainText("1 z 5");
+  await page.keyboard.press("ArrowRight");
+  await expect(dialog).toContainText("2 z 5");
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
+  await expect(card).toBeFocused();
+});
+
+test("contact form validates and never sends", async ({ page }) => {
+  await page.goto("/kontakt?temat=przemysl");
+  await expect(page.getByLabel("Czego dotyczy zapytanie")).toHaveValue("przemysl");
+  const posts: string[] = [];
+  page.on("request", (r) => { if (r.method() !== "GET") posts.push(r.url()); });
+  await page.getByRole("button", { name: "Wyślij zapytanie" }).click();
+  await expect(page.getByText("Wpisz imię lub nazwę firmy.")).toBeVisible();
+  await expect(page.getByLabel("Imię lub nazwa firmy")).toBeFocused();
+  await page.getByLabel("Imię lub nazwa firmy").fill("Test");
+  await page.getByLabel("E-mail").fill("test@example.com");
+  await page.getByLabel("Wiadomość").fill("Potrzebuję 20 kątowników.");
+  await page.getByRole("checkbox").check();
+  await page.getByRole("button", { name: "Wyślij zapytanie" }).click();
+  await expect(page.getByText("wiadomość nie została wysłana")).toBeVisible();
+  expect(posts).toEqual([]);
+});

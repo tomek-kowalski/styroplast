@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  --color-*: initial;
+  --color-zar: var(--brand-zar);
+  --color-zar-dark: var(--brand-zar-dark);
+  --color-grafit: var(--brand-grafit);
+  --color-grafit-deep: var(--brand-grafit-deep);
+  --color-white: var(--neutral-0);
+  --color-tynk: var(--neutral-50);
+  --color-line: var(--neutral-200);
+  --color-mist: var(--neutral-400);
+  --color-muted: var(--neutral-600);
+  --color-hydro: var(--material-hydro);
+  --color-hydro-deep: var(--material-hydro-deep);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --font-sans: var(--font-body);
+  --radius-control: var(--radius-control);
+  --shadow-panel: var(--shadow-panel);
+  --ease-out: var(--ease-out);
+}
+
+@layer base {
+  html { font-family: var(--font-body); font-stretch: var(--width-body); color: var(--brand-grafit); background: var(--neutral-0); -webkit-text-size-adjust: 100%; scroll-padding-top: 6rem; }
+  body { min-height: 100dvh; font-size: 1.0625rem; line-height: 1.6; text-rendering: optimizeLegibility; }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  button, summary, label, select { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--brand-zar); outline-offset: 3px; border-radius: 2px; }
+  ::selection { background: var(--brand-zar); color: var(--brand-grafit-deep); }
+  dialog { margin: 0; max-width: none; max-height: none; color: inherit; }
+  dialog::backdrop { background: rgb(33 37 38 / 0.6); }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: calc(var(--container) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+  .section { padding-block: var(--space-section); }
+
+  .t-display, .t-title, .t-heading { font-stretch: var(--width-display); font-weight: 560; letter-spacing: -0.022em; }
+  .t-display { font-size: var(--text-display); line-height: 1; }
+  .t-title { font-size: var(--text-title); line-height: 1.06; }
+  .t-heading { font-size: var(--text-heading); line-height: 1.18; letter-spacing: -0.012em; }
+  .t-sub { font-size: var(--text-subheading); line-height: 1.35; font-weight: 600; }
+  .t-lead { font-size: var(--text-lead); line-height: 1.5; }
+  .t-data { font-stretch: var(--width-data); font-variant-numeric: tabular-nums; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.125rem; padding: 0.7rem 1.4rem; border-radius: var(--radius-control); font-weight: 600; line-height: 1.2; text-align: center; border: 1.5px solid transparent; transition: background-color var(--duration-fast), border-color var(--duration-fast), color var(--duration-fast); }
+  .btn-primary { background: var(--brand-zar); color: var(--brand-grafit-deep); }
+  .btn-primary:hover { background: #ff7d3f; }
+  .btn-dark { background: var(--brand-grafit); color: #fff; }
+  .btn-dark:hover { background: var(--brand-grafit-deep); }
+  .btn-outline { border-color: currentColor; }
+  .btn-outline:hover { background: var(--brand-grafit); border-color: var(--brand-grafit); color: #fff; }
+  .on-dark .btn-outline:hover { background: #fff; border-color: #fff; color: var(--brand-grafit); }
+  .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  .link { font-weight: 600; text-decoration: underline; text-decoration-color: var(--brand-zar); text-decoration-thickness: 2px; text-underline-offset: 0.35em; transition: text-underline-offset var(--duration-fast); }
+  .link:hover { text-underline-offset: 0.2em; }
+
+  .icon-btn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius-control); transition: background-color var(--duration-fast); }
+  .icon-btn:hover { background: rgb(255 255 255 / 0.12); }
+
+  .field { width: 100%; min-height: 3rem; padding: 0.6rem 0.9rem; background: #fff; color: var(--brand-grafit); border: 1.5px solid #858d8f; border-radius: var(--radius-control); }
+  .field:hover { border-color: var(--brand-grafit); }
+  .field-label { display: block; margin-bottom: 0.35rem; font-weight: 600; font-size: 0.9375rem; }
+
+  .prose-pl > * + * { margin-top: 1.1em; }
+  .prose-pl h2 { font-stretch: var(--width-display); font-size: var(--text-heading); font-weight: 580; line-height: 1.2; margin-top: 2.2em; }
+  .prose-pl h3 { font-size: var(--text-subheading); font-weight: 650; margin-top: 1.9em; line-height: 1.35; }
+  .prose-pl h2 + *, .prose-pl h3 + * { margin-top: 0.7em; }
+  .prose-pl ul { list-style: disc; padding-left: 1.25rem; }
+  .prose-pl ol { list-style: decimal; padding-left: 1.4rem; }
+  .prose-pl li + li { margin-top: 0.4em; }
+  .prose-pl li::marker { color: var(--brand-zar-dark); }
+}
+
+/* Hero: the text sits in a solid block whose edge is the real cross-section of cornice G12. */
+.cut-body { position: absolute; inset: 0 auto 0 0; width: calc(var(--cut-base) + 1px); background: #fff; }
+.cut-profile { position: absolute; top: 0; left: var(--cut-base); height: 100%; width: auto; aspect-ratio: 1; overflow: visible; }
+.cut-wire { fill: none; stroke: var(--brand-zar); stroke-width: 6; stroke-linejoin: round; stroke-dasharray: 1; }
+@media (min-width: 64rem) { .cut-wire { stroke-width: 2.75; } }
+@media (prefers-reduced-motion: no-preference) {
+  .cut-wire { animation: cut var(--duration-cut) var(--ease-cut) both; }
+  @keyframes cut { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  .panel-in { animation: panel var(--duration-base) var(--ease-out); }
+  @keyframes panel { from { opacity: 0; } to { opacity: 1; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "slug": "akcesoria-do-montazu",
+    "name": "Akcesoria do montażu",
+    "parent": null,
+    "count": 2,
+    "intro": [
+      "Akcesoria do montażu sztukaterii to produkty niezbędne do prawidłowego i trwałego zamocowania elementów dekoracyjnych ze styropianu. W ofercie Styroplast znajdziesz klej montażowy dedykowany sztukaterii styropianowej, masę szpachlową do spoinowania łączeń oraz narzędzia ułatwiające precyzyjną obróbkę listew i profili. Każdy z tych produktów został dobrany tak, aby współgrał z materiałem, z którego wykonana jest sztukateria wewnętrzna XPS oraz sztukateria elewacyjna zewnętrzna produkowana przez Styroplast."
+    ]
+  },
+  {
+    "slug": "bazy-kolumn",
+    "name": "Bazy kolumn",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 4,
+    "intro": []
+  },
+  {
+    "slug": "bazy-pilastrow",
+    "name": "Bazy pilastrów",
+    "parent": "pilastry",
+    "count": 4,
+    "intro": []
+  },
+  {
+    "slug": "bonie",
+    "name": "Bonie",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 5,
+    "intro": []
+  },
+  {
+    "slug": "deska-elewacyjna",
+    "name": "Deska elewacyjna styropianowa",
+    "parent": null,
+    "count": 3,
+    "intro": []
+  },
+  {
+    "slug": "glowice-kolumn",
+    "name": "Głowice kolumn",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 4,
+    "intro": []
+  },
+  {
+    "slug": "glowice-pilastrow",
+    "name": "Głowice pilastrów",
+    "parent": "pilastry",
+    "count": 4,
+    "intro": []
+  },
+  {
+    "slug": "gzymsy",
+    "name": "Gzymsy",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 17,
+    "intro": []
+  },
+  {
+    "slug": "trzony-kolumn",
+    "name": "Kolumny",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 5,
+    "intro": [
+      "Kolumny styropianowe to lekkie elementy architektoniczne ze styropianu EPS stosowane do dekoracji elewacji zewnętrznych budynków: ganków, portyków, tarasów i wejść głównych. Trzon kolumny to środkowa, pionowa część systemu kolumnowego — kupowany na metry bieżące, dostosowuje się go do dowolnej wysokości pomieszczenia lub kondygnacji. Styroplast oferuje 5 profili trzonów (K1–K5) w cenie 243,50–1758,90 zł/mb.",
+      "Kompletna kolumna elewacyjna składa się z trzech elementów, które zamawiasz osobno i dopasowujesz do projektu:"
+    ]
+  },
+  {
+    "slug": "ksztaltki-styropianowe",
+    "name": "Kształtki styropianowe",
+    "parent": null,
+    "count": 6,
+    "intro": []
+  },
+  {
+    "slug": "listwy-do-boniowania",
+    "name": "Listwy do boniowania",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 7,
+    "intro": []
+  },
+  {
+    "slug": "listwy-led-oswietlajace-sciane-ld",
+    "name": "Listwy LED oświetlające ścianę",
+    "parent": "sztukateria-wewnetrzna-xps",
+    "count": 21,
+    "intro": []
+  },
+  {
+    "slug": "listwy-led-oswietlajace-sufit-lg",
+    "name": "Listwy LED oświetlające sufit",
+    "parent": "sztukateria-wewnetrzna-xps",
+    "count": 21,
+    "intro": []
+  },
+  {
+    "slug": "listwy-maskujace-karnisz-lk",
+    "name": "Listwy maskujące karnisz",
+    "parent": "sztukateria-wewnetrzna-xps",
+    "count": 22,
+    "intro": []
+  },
+  {
+    "slug": "listwy-plaskie-scienne-lm",
+    "name": "Listwy płaskie ścienne",
+    "parent": "sztukateria-wewnetrzna-xps",
+    "count": 10,
+    "intro": []
+  },
+  {
+    "slug": "listwy-przypodlogowe-mdf-dd",
+    "name": "Listwy przypodłogowe MDF",
+    "parent": "sztukateria-wewnetrzna-xps",
+    "count": 5,
+    "intro": []
+  },
+  {
+    "slug": "listwy-przysufitowe-lw",
+    "name": "Listwy przysufitowe",
+    "parent": "sztukateria-wewnetrzna-xps",
+    "count": 22,
+    "intro": []
+  },
+  {
+    "slug": "listwy-wokolokienne",
+    "name": "Listwy wokółokienne",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 31,
+    "intro": []
+  },
+  {
+    "slug": "litery",
+    "name": "Litery",
+    "parent": "ozdoby-okolicznosciowe",
+    "count": 1,
+    "intro": []
+  },
+  {
+    "slug": "nadokienniki",
+    "name": "Nadokienniki",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 6,
+    "intro": []
+  },
+  {
+    "slug": "otuliny-izolacyjne",
+    "name": "Otuliny izolacyjne",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 3,
+    "intro": []
+  },
+  {
+    "slug": "ozdoby-komunijne",
+    "name": "Ozdoby komunijne",
+    "parent": "ozdoby-okolicznosciowe",
+    "count": 3,
+    "intro": []
+  },
+  {
+    "slug": "ozdoby-okolicznosciowe",
+    "name": "Ozdoby okolicznościowe",
+    "parent": null,
+    "count": 13,
+    "intro": []
+  },
+  {
+    "slug": "pilastry",
+    "name": "Pilastry",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 16,
+    "intro": []
+  },
+  {
+    "slug": "podokienniki",
+    "name": "Podokienniki",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 17,
+    "intro": []
+  },
+  {
+    "slug": "postumenty",
+    "name": "Postumenty",
+    "parent": null,
+    "count": 4,
+    "intro": []
+  },
+  {
+    "slug": "swieta-wielkanocne",
+    "name": "Styropianowe ozdoby wielkanocne",
+    "parent": "ozdoby-okolicznosciowe",
+    "count": 3,
+    "intro": []
+  },
+  {
+    "slug": "swieta-bozego-narodzenia",
+    "name": "Święta Bożego Narodzenia",
+    "parent": "ozdoby-okolicznosciowe",
+    "count": 4,
+    "intro": []
+  },
+  {
+    "slug": "sztukateria-zewnetrzna",
+    "name": "Sztukateria elewacyjna zewnętrzna",
+    "parent": null,
+    "count": 128,
+    "intro": []
+  },
+  {
+    "slug": "sztukateria-wewnetrzna-xps",
+    "name": "Sztukateria wewnętrzna XPS",
+    "parent": null,
+    "count": 101,
+    "intro": []
+  },
+  {
+    "slug": "trzony-pilastrow",
+    "name": "Trzony pilastrów",
+    "parent": "pilastry",
+    "count": 4,
+    "intro": []
+  },
+  {
+    "slug": "walentynki",
+    "name": "Walentynkowe ozdoby styropianowe",
+    "parent": "ozdoby-okolicznosciowe",
+    "count": 2,
+    "intro": []
+  },
+  {
+    "slug": "wsporniki",
+    "name": "Wsporniki",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 7,
+    "intro": []
+  },
+  {
+    "slug": "zestawy-pilastrow",
+    "name": "Zestawy pilastrów",
+    "parent": "pilastry",
+    "count": 4,
+    "intro": []
+  },
+  {
+    "slug": "zworniki",
+    "name": "Zworniki",
+    "parent": "sztukateria-zewnetrzna",
+    "count": 6,
+    "intro": []
+  }
+]

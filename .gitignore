@@ -6,3 +6,14 @@ dist/
 assets/img/Picture3.jpg
 assets/img/Picture5.jpg
 assets/img/VIDEO-2026-12-08-11-13-10.mp4
+
+# Next.js
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local caches and test output
+.cache/
+test-results/
+playwright-report/
+.env*

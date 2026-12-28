@@ -1,0 +1,67 @@
+[
+  {
+    "path": "/",
+    "form": "mobile",
+    "performance": 93,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 69,
+    "LCP": "1.1 s",
+    "CLS": "0",
+    "TBT": "310 ms",
+    "KB": 533,
+    "failing": "is-crawlable"
+  },
+  {
+    "path": "/produkty/gzymsy",
+    "form": "mobile",
+    "performance": 97,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 69,
+    "LCP": "1.2 s",
+    "CLS": "0",
+    "TBT": "190 ms",
+    "KB": 487,
+    "failing": "is-crawlable"
+  },
+  {
+    "path": "/produkt/listwa-przysufitowa-lw7",
+    "form": "mobile",
+    "performance": 97,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 69,
+    "LCP": "1.1 s",
+    "CLS": "0",
+    "TBT": "210 ms",
+    "KB": 450,
+    "failing": "is-crawlable"
+  },
+  {
+    "path": "/dla-przemyslu",
+    "form": "mobile",
+    "performance": 98,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 69,
+    "LCP": "1.1 s",
+    "CLS": "0",
+    "TBT": "150 ms",
+    "KB": 512,
+    "failing": "is-crawlable"
+  },
+  {
+    "path": "/",
+    "form": "desktop",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 69,
+    "LCP": "0.4 s",
+    "CLS": "0",
+    "TBT": "10 ms",
+    "KB": 610,
+    "failing": "is-crawlable"
+  }
+]

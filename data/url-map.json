@@ -1,0 +1,1278 @@
+[
+  {
+    "from": "/",
+    "to": "/"
+  },
+  {
+    "from": "/sklep/",
+    "to": "/produkty"
+  },
+  {
+    "from": "/nasza-oferta/",
+    "to": "/produkty"
+  },
+  {
+    "from": "/o-firmie/",
+    "to": "/o-firmie"
+  },
+  {
+    "from": "/kontakt/",
+    "to": "/kontakt"
+  },
+  {
+    "from": "/galeria/",
+    "to": "/realizacje"
+  },
+  {
+    "from": "/galeria/sztukateria-wewnetrzna/",
+    "to": "/realizacje"
+  },
+  {
+    "from": "/galeria/sztukateria-zewnetrzna/",
+    "to": "/realizacje"
+  },
+  {
+    "from": "/galeria/deska-elewacyjna/",
+    "to": "/realizacje"
+  },
+  {
+    "from": "/porady/",
+    "to": "/inspiracje"
+  },
+  {
+    "from": "/aktualnosci/",
+    "to": "/inspiracje"
+  },
+  {
+    "from": "/ksztaltki-styropianowe/",
+    "to": "/ksztaltki-styropianowe"
+  },
+  {
+    "from": "/frezowanie-cnc/",
+    "to": "/dla-przemyslu#frezowanie-cnc"
+  },
+  {
+    "from": "/ksztaltki-styropianowe/cieply-parapet/",
+    "to": "/dla-przemyslu#cieply-parapet"
+  },
+  {
+    "from": "/ksztaltki-styropianowe/szalunek-tracony-brzegowy/",
+    "to": "/dla-przemyslu#szalunek-tracony"
+  },
+  {
+    "from": "/ksztaltki-styropianowe/zabezpieczenia-do-opakowan/",
+    "to": "/dla-przemyslu#zabezpieczenia"
+  },
+  {
+    "from": "/ksztaltki-styropianowe/otuliny-izolacyjne/",
+    "to": "/produkty/otuliny-izolacyjne"
+  },
+  {
+    "from": "/koszyk/",
+    "to": "/koszyk"
+  },
+  {
+    "from": "/kategoria-produktu/akcesoria-do-montazu/",
+    "to": "/produkty/akcesoria-do-montazu"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/bazy-kolumn/",
+    "to": "/produkty/bazy-kolumn"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/pilastry/bazy-pilastrow/",
+    "to": "/produkty/bazy-pilastrow"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/bonie/",
+    "to": "/produkty/bonie"
+  },
+  {
+    "from": "/kategoria-produktu/deska-elewacyjna/",
+    "to": "/produkty/deska-elewacyjna"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/glowice-kolumn/",
+    "to": "/produkty/glowice-kolumn"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/pilastry/glowice-pilastrow/",
+    "to": "/produkty/glowice-pilastrow"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/gzymsy/",
+    "to": "/produkty/gzymsy"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/trzony-kolumn/",
+    "to": "/produkty/trzony-kolumn"
+  },
+  {
+    "from": "/kategoria-produktu/ksztaltki-styropianowe/",
+    "to": "/produkty/ksztaltki-styropianowe"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/listwy-do-boniowania/",
+    "to": "/produkty/listwy-do-boniowania"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-wewnetrzna-xps/listwy-led-oswietlajace-sciane-ld/",
+    "to": "/produkty/listwy-led-oswietlajace-sciane-ld"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-wewnetrzna-xps/listwy-led-oswietlajace-sufit-lg/",
+    "to": "/produkty/listwy-led-oswietlajace-sufit-lg"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-wewnetrzna-xps/listwy-maskujace-karnisz-lk/",
+    "to": "/produkty/listwy-maskujace-karnisz-lk"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-wewnetrzna-xps/listwy-plaskie-scienne-lm/",
+    "to": "/produkty/listwy-plaskie-scienne-lm"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-wewnetrzna-xps/listwy-przypodlogowe-mdf-dd/",
+    "to": "/produkty/listwy-przypodlogowe-mdf-dd"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-wewnetrzna-xps/listwy-przysufitowe-lw/",
+    "to": "/produkty/listwy-przysufitowe-lw"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/listwy-wokolokienne/",
+    "to": "/produkty/listwy-wokolokienne"
+  },
+  {
+    "from": "/kategoria-produktu/ozdoby-okolicznosciowe/litery/",
+    "to": "/produkty/litery"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/nadokienniki/",
+    "to": "/produkty/nadokienniki"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/otuliny-izolacyjne/",
+    "to": "/produkty/otuliny-izolacyjne"
+  },
+  {
+    "from": "/kategoria-produktu/ozdoby-okolicznosciowe/ozdoby-komunijne/",
+    "to": "/produkty/ozdoby-komunijne"
+  },
+  {
+    "from": "/kategoria-produktu/ozdoby-okolicznosciowe/",
+    "to": "/produkty/ozdoby-okolicznosciowe"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/pilastry/",
+    "to": "/produkty/pilastry"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/podokienniki/",
+    "to": "/produkty/podokienniki"
+  },
+  {
+    "from": "/kategoria-produktu/postumenty/",
+    "to": "/produkty/postumenty"
+  },
+  {
+    "from": "/kategoria-produktu/ozdoby-okolicznosciowe/swieta-wielkanocne/",
+    "to": "/produkty/swieta-wielkanocne"
+  },
+  {
+    "from": "/kategoria-produktu/ozdoby-okolicznosciowe/swieta-bozego-narodzenia/",
+    "to": "/produkty/swieta-bozego-narodzenia"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/",
+    "to": "/produkty/sztukateria-zewnetrzna"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-wewnetrzna-xps/",
+    "to": "/produkty/sztukateria-wewnetrzna-xps"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/pilastry/trzony-pilastrow/",
+    "to": "/produkty/trzony-pilastrow"
+  },
+  {
+    "from": "/kategoria-produktu/ozdoby-okolicznosciowe/walentynki/",
+    "to": "/produkty/walentynki"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/wsporniki/",
+    "to": "/produkty/wsporniki"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/pilastry/zestawy-pilastrow/",
+    "to": "/produkty/zestawy-pilastrow"
+  },
+  {
+    "from": "/kategoria-produktu/sztukateria-zewnetrzna/zworniki/",
+    "to": "/produkty/zworniki"
+  },
+  {
+    "from": "/produkt/postument-prostokatny/",
+    "to": "/produkt/postument-prostokatny"
+  },
+  {
+    "from": "/produkt/postument-prostokatny-ryflowany/",
+    "to": "/produkt/postument-prostokatny-ryflowany"
+  },
+  {
+    "from": "/produkt/postument-okragly-ryflowany/",
+    "to": "/produkt/postument-okragly-ryflowany"
+  },
+  {
+    "from": "/produkt/postument-okragly/",
+    "to": "/produkt/postument-okragly"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l1/",
+    "to": "/produkt/listwa-wokolokienna-l1"
+  },
+  {
+    "from": "/produkt/zestaw-pilastrow-pz4/",
+    "to": "/produkt/zestaw-pilastrow-pz4"
+  },
+  {
+    "from": "/produkt/zestaw-pilastrow-pz3/",
+    "to": "/produkt/zestaw-pilastrow-pz3"
+  },
+  {
+    "from": "/produkt/zestaw-pilastrow-pz2/",
+    "to": "/produkt/zestaw-pilastrow-pz2"
+  },
+  {
+    "from": "/produkt/zestaw-pilastrow-pz1/",
+    "to": "/produkt/zestaw-pilastrow-pz1"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-wl7/",
+    "to": "/produkt/listwa-scienna-plaska-wl7"
+  },
+  {
+    "from": "/produkt/listwa-przypodlogowa-mdf-dd10/",
+    "to": "/produkt/listwa-przypodlogowa-mdf-dd10"
+  },
+  {
+    "from": "/produkt/listwa-przypodlogowa-mdf-dd4/",
+    "to": "/produkt/listwa-przypodlogowa-mdf-dd4"
+  },
+  {
+    "from": "/produkt/listwa-przypodlogowa-mdf-dd3/",
+    "to": "/produkt/listwa-przypodlogowa-mdf-dd3"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld21/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld21"
+  },
+  {
+    "from": "/produkt/deska-elewacyjna-18/",
+    "to": "/produkt/deska-elewacyjna-18"
+  },
+  {
+    "from": "/produkt/deska-elewacyjna-155-slim/",
+    "to": "/produkt/deska-elewacyjna-155-slim"
+  },
+  {
+    "from": "/produkt/nadokiennik-n6/",
+    "to": "/produkt/nadokiennik-n6"
+  },
+  {
+    "from": "/produkt/nadokiennik-n5/",
+    "to": "/produkt/nadokiennik-n5"
+  },
+  {
+    "from": "/produkt/nadokiennik-n4/",
+    "to": "/produkt/nadokiennik-n4"
+  },
+  {
+    "from": "/produkt/nadokiennik-n3/",
+    "to": "/produkt/nadokiennik-n3"
+  },
+  {
+    "from": "/produkt/nadokiennik-n2/",
+    "to": "/produkt/nadokiennik-n2"
+  },
+  {
+    "from": "/produkt/podokiennik-p17/",
+    "to": "/produkt/podokiennik-p17"
+  },
+  {
+    "from": "/produkt/podokiennik-p16/",
+    "to": "/produkt/podokiennik-p16"
+  },
+  {
+    "from": "/produkt/podokiennik-p15/",
+    "to": "/produkt/podokiennik-p15"
+  },
+  {
+    "from": "/produkt/podokiennik-p14/",
+    "to": "/produkt/podokiennik-p14"
+  },
+  {
+    "from": "/produkt/podokiennik-p13/",
+    "to": "/produkt/podokiennik-p13"
+  },
+  {
+    "from": "/produkt/podokiennik-p12/",
+    "to": "/produkt/podokiennik-p12"
+  },
+  {
+    "from": "/produkt/podokiennik-p11/",
+    "to": "/produkt/podokiennik-p11"
+  },
+  {
+    "from": "/produkt/podokiennik-p10/",
+    "to": "/produkt/podokiennik-p10"
+  },
+  {
+    "from": "/produkt/podokiennik-p9/",
+    "to": "/produkt/podokiennik-p9"
+  },
+  {
+    "from": "/produkt/podokiennik-p8/",
+    "to": "/produkt/podokiennik-p8"
+  },
+  {
+    "from": "/produkt/podokiennik-p7/",
+    "to": "/produkt/podokiennik-p7"
+  },
+  {
+    "from": "/produkt/podokiennik-p6/",
+    "to": "/produkt/podokiennik-p6"
+  },
+  {
+    "from": "/produkt/podokiennik-p5/",
+    "to": "/produkt/podokiennik-p5"
+  },
+  {
+    "from": "/produkt/podokiennik-p4/",
+    "to": "/produkt/podokiennik-p4"
+  },
+  {
+    "from": "/produkt/podokiennik-p3/",
+    "to": "/produkt/podokiennik-p3"
+  },
+  {
+    "from": "/produkt/podokiennik-p2/",
+    "to": "/produkt/podokiennik-p2"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-wl1/",
+    "to": "/produkt/listwa-scienna-plaska-wl1"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg30/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg30"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk2/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk2"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l31/",
+    "to": "/produkt/listwa-wokolokienna-l31"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l30/",
+    "to": "/produkt/listwa-wokolokienna-l30"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l29/",
+    "to": "/produkt/listwa-wokolokienna-l29"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l28/",
+    "to": "/produkt/listwa-wokolokienna-l28"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l27/",
+    "to": "/produkt/listwa-wokolokienna-l27"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l26/",
+    "to": "/produkt/listwa-wokolokienna-l26"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l25/",
+    "to": "/produkt/listwa-wokolokienna-l25"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l24/",
+    "to": "/produkt/listwa-wokolokienna-l24"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l23/",
+    "to": "/produkt/listwa-wokolokienna-l23"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l22/",
+    "to": "/produkt/listwa-wokolokienna-l22"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l21/",
+    "to": "/produkt/listwa-wokolokienna-l21"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l20/",
+    "to": "/produkt/listwa-wokolokienna-l20"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l19/",
+    "to": "/produkt/listwa-wokolokienna-l19"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l18/",
+    "to": "/produkt/listwa-wokolokienna-l18"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l17/",
+    "to": "/produkt/listwa-wokolokienna-l17"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l16/",
+    "to": "/produkt/listwa-wokolokienna-l16"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l15/",
+    "to": "/produkt/listwa-wokolokienna-l15"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l14/",
+    "to": "/produkt/listwa-wokolokienna-l14"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l13/",
+    "to": "/produkt/listwa-wokolokienna-l13"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l12/",
+    "to": "/produkt/listwa-wokolokienna-l12"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l11/",
+    "to": "/produkt/listwa-wokolokienna-l11"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l10/",
+    "to": "/produkt/listwa-wokolokienna-l10"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l9/",
+    "to": "/produkt/listwa-wokolokienna-l9"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l8/",
+    "to": "/produkt/listwa-wokolokienna-l8"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l7/",
+    "to": "/produkt/listwa-wokolokienna-l7"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l6/",
+    "to": "/produkt/listwa-wokolokienna-l6"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l5/",
+    "to": "/produkt/listwa-wokolokienna-l5"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l4/",
+    "to": "/produkt/listwa-wokolokienna-l4"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l3/",
+    "to": "/produkt/listwa-wokolokienna-l3"
+  },
+  {
+    "from": "/produkt/listwa-wokolokienna-l2/",
+    "to": "/produkt/listwa-wokolokienna-l2"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk32/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk32"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk31/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk31"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk29/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk29"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk28/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk28"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk27/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk27"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk26/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk26"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk25/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk25"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk24/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk24"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk23/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk23"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk22/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk22"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk21/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk21"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk20/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk20"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk19/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk19"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk10/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk10"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk8/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk8"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk7/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk7"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk6/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk6"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk5/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk5"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk4/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk4"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk3/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk3"
+  },
+  {
+    "from": "/produkt/listwa-maskujaca-karnisz-lk1/",
+    "to": "/produkt/listwa-maskujaca-karnisz-lk1"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld31/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld31"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld30/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld30"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld28/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld28"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld27/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld27"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld26/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld26"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld25/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld25"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld24/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld24"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld23/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld23"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld22/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld22"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld20/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld20"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld19/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld19"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld10/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld10"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld8/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld8"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld7/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld7"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld6/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld6"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld5/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld5"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld4/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld4"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld3/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld3"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld2/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld2"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sciane-ld1/",
+    "to": "/produkt/listwa-led-oswietlajaca-sciane-ld1"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg31/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg31"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg28/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg28"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg27/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg27"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg26/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg26"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg25/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg25"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg24/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg24"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg23/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg23"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg22/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg22"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg21/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg21"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg20/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg20"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg19/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg19"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg10/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg10"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg8/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg8"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg7/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg7"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg6/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg6"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg5/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg5"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg4/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg4"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg3/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg3"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg2/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg2"
+  },
+  {
+    "from": "/produkt/listwa-led-oswietlajaca-sufit-lg1/",
+    "to": "/produkt/listwa-led-oswietlajaca-sufit-lg1"
+  },
+  {
+    "from": "/produkt/deska-elewacyjna-13/",
+    "to": "/produkt/deska-elewacyjna-13"
+  },
+  {
+    "from": "/produkt/ozdoba-walentynkowa-ozd9/",
+    "to": "/produkt/ozdoba-walentynkowa-ozd9"
+  },
+  {
+    "from": "/produkt/ozdoba-walentynkowa-ozd8/",
+    "to": "/produkt/ozdoba-walentynkowa-ozd8"
+  },
+  {
+    "from": "/produkt/ozdoba-bozonarodzeniowa-ozd12/",
+    "to": "/produkt/ozdoba-bozonarodzeniowa-ozd12"
+  },
+  {
+    "from": "/produkt/ozdoba-bozonarodzeniowa-ozd6/",
+    "to": "/produkt/ozdoba-bozonarodzeniowa-ozd6"
+  },
+  {
+    "from": "/produkt/ozdoba-bozonarodzeniowa-ozd4/",
+    "to": "/produkt/ozdoba-bozonarodzeniowa-ozd4"
+  },
+  {
+    "from": "/produkt/ozdoba-bozonarodzeniowa-ozd3/",
+    "to": "/produkt/ozdoba-bozonarodzeniowa-ozd3"
+  },
+  {
+    "from": "/produkt/ozdoba-komunijna-ozd11/",
+    "to": "/produkt/ozdoba-komunijna-ozd11"
+  },
+  {
+    "from": "/produkt/ozdoba-komunijna-ozd10/",
+    "to": "/produkt/ozdoba-komunijna-ozd10"
+  },
+  {
+    "from": "/produkt/ozdoba-komunijna-ozd5/",
+    "to": "/produkt/ozdoba-komunijna-ozd5"
+  },
+  {
+    "from": "/produkt/litery-ozd2/",
+    "to": "/produkt/litery-ozd2"
+  },
+  {
+    "from": "/produkt/ozdoba-wielkanocna-ozd13/",
+    "to": "/produkt/ozdoba-wielkanocna-ozd13"
+  },
+  {
+    "from": "/produkt/ozdoba-wielkanocna-ozd7/",
+    "to": "/produkt/ozdoba-wielkanocna-ozd7"
+  },
+  {
+    "from": "/produkt/ozdoba-wielkanocna-ozd1/",
+    "to": "/produkt/ozdoba-wielkanocna-ozd1"
+  },
+  {
+    "from": "/produkt/ksztaltka-styropianowa-ksz6/",
+    "to": "/produkt/ksztaltka-styropianowa-ksz6"
+  },
+  {
+    "from": "/produkt/ksztaltka-styropianowa-ksz5/",
+    "to": "/produkt/ksztaltka-styropianowa-ksz5"
+  },
+  {
+    "from": "/produkt/ksztaltka-styropianowa-ksz4/",
+    "to": "/produkt/ksztaltka-styropianowa-ksz4"
+  },
+  {
+    "from": "/produkt/ksztaltka-styropianowa-ksz3/",
+    "to": "/produkt/ksztaltka-styropianowa-ksz3"
+  },
+  {
+    "from": "/produkt/ksztaltka-styropianowa-ksz2/",
+    "to": "/produkt/ksztaltka-styropianowa-ksz2"
+  },
+  {
+    "from": "/produkt/ksztaltka-styropianowa-ksz1/",
+    "to": "/produkt/ksztaltka-styropianowa-ksz1"
+  },
+  {
+    "from": "/produkt/otulina-izolacyjna-ot3/",
+    "to": "/produkt/otulina-izolacyjna-ot3"
+  },
+  {
+    "from": "/produkt/otulina-izolacyjna-ot2/",
+    "to": "/produkt/otulina-izolacyjna-ot2"
+  },
+  {
+    "from": "/produkt/otulina-izolacyjna-ot1/",
+    "to": "/produkt/otulina-izolacyjna-ot1"
+  },
+  {
+    "from": "/produkt/trzon-pilastra-pt4/",
+    "to": "/produkt/trzon-pilastra-pt4"
+  },
+  {
+    "from": "/produkt/trzon-pilastra-pt3/",
+    "to": "/produkt/trzon-pilastra-pt3"
+  },
+  {
+    "from": "/produkt/trzon-pilastra-pt2/",
+    "to": "/produkt/trzon-pilastra-pt2"
+  },
+  {
+    "from": "/produkt/trzon-pilastra-pt1/",
+    "to": "/produkt/trzon-pilastra-pt1"
+  },
+  {
+    "from": "/produkt/glowica-pilastra-pg4/",
+    "to": "/produkt/glowica-pilastra-pg4"
+  },
+  {
+    "from": "/produkt/glowica-pilastra-pg3/",
+    "to": "/produkt/glowica-pilastra-pg3"
+  },
+  {
+    "from": "/produkt/glowica-pilastra-pg2/",
+    "to": "/produkt/glowica-pilastra-pg2"
+  },
+  {
+    "from": "/produkt/glowica-pilastra-pg1/",
+    "to": "/produkt/glowica-pilastra-pg1"
+  },
+  {
+    "from": "/produkt/baza-pilastra-pd4/",
+    "to": "/produkt/baza-pilastra-pd4"
+  },
+  {
+    "from": "/produkt/baza-pilastra-pd3/",
+    "to": "/produkt/baza-pilastra-pd3"
+  },
+  {
+    "from": "/produkt/baza-pilastra-pd2/",
+    "to": "/produkt/baza-pilastra-pd2"
+  },
+  {
+    "from": "/produkt/baza-pilastra-pd1/",
+    "to": "/produkt/baza-pilastra-pd1"
+  },
+  {
+    "from": "/produkt/wspornik-we7/",
+    "to": "/produkt/wspornik-we7"
+  },
+  {
+    "from": "/produkt/wspornik-we6/",
+    "to": "/produkt/wspornik-we6"
+  },
+  {
+    "from": "/produkt/wspornik-we5/",
+    "to": "/produkt/wspornik-we5"
+  },
+  {
+    "from": "/produkt/wspornik-we4/",
+    "to": "/produkt/wspornik-we4"
+  },
+  {
+    "from": "/produkt/wspornik-we3/",
+    "to": "/produkt/wspornik-we3"
+  },
+  {
+    "from": "/produkt/wspornik-we2/",
+    "to": "/produkt/wspornik-we2"
+  },
+  {
+    "from": "/produkt/wspornik-we1/",
+    "to": "/produkt/wspornik-we1"
+  },
+  {
+    "from": "/produkt/zwornik-z6/",
+    "to": "/produkt/zwornik-z6"
+  },
+  {
+    "from": "/produkt/zwornik-z5/",
+    "to": "/produkt/zwornik-z5"
+  },
+  {
+    "from": "/produkt/zwornik-z4/",
+    "to": "/produkt/zwornik-z4"
+  },
+  {
+    "from": "/produkt/zwornik-z3/",
+    "to": "/produkt/zwornik-z3"
+  },
+  {
+    "from": "/produkt/zwornik-z2/",
+    "to": "/produkt/zwornik-z2"
+  },
+  {
+    "from": "/produkt/zwornik-z1/",
+    "to": "/produkt/zwornik-z1"
+  },
+  {
+    "from": "/produkt/trzon-kolumny-k5/",
+    "to": "/produkt/trzon-kolumny-k5"
+  },
+  {
+    "from": "/produkt/trzon-kolumny-k4/",
+    "to": "/produkt/trzon-kolumny-k4"
+  },
+  {
+    "from": "/produkt/trzon-kolumny-k3/",
+    "to": "/produkt/trzon-kolumny-k3"
+  },
+  {
+    "from": "/produkt/trzon-kolumny-k2/",
+    "to": "/produkt/trzon-kolumny-k2"
+  },
+  {
+    "from": "/produkt/trzon-kolumny-k1/",
+    "to": "/produkt/trzon-kolumny-k1"
+  },
+  {
+    "from": "/produkt/glowica-kolumny-gk4/",
+    "to": "/produkt/glowica-kolumny-gk4"
+  },
+  {
+    "from": "/produkt/glowica-kolumny-gk3/",
+    "to": "/produkt/glowica-kolumny-gk3"
+  },
+  {
+    "from": "/produkt/glowica-kolumny-gk2/",
+    "to": "/produkt/glowica-kolumny-gk2"
+  },
+  {
+    "from": "/produkt/glowica-kolumny-gk1/",
+    "to": "/produkt/glowica-kolumny-gk1"
+  },
+  {
+    "from": "/produkt/baza-kolumny-bk4/",
+    "to": "/produkt/baza-kolumny-bk4"
+  },
+  {
+    "from": "/produkt/baza-kolumny-bk3/",
+    "to": "/produkt/baza-kolumny-bk3"
+  },
+  {
+    "from": "/produkt/baza-kolumny-bk2/",
+    "to": "/produkt/baza-kolumny-bk2"
+  },
+  {
+    "from": "/produkt/baza-kolumny-bk1/",
+    "to": "/produkt/baza-kolumny-bk1"
+  },
+  {
+    "from": "/produkt/bonia-b5/",
+    "to": "/produkt/bonia-b5"
+  },
+  {
+    "from": "/produkt/bonia-b4/",
+    "to": "/produkt/bonia-b4"
+  },
+  {
+    "from": "/produkt/bonia-b3/",
+    "to": "/produkt/bonia-b3"
+  },
+  {
+    "from": "/produkt/bonia-b2/",
+    "to": "/produkt/bonia-b2"
+  },
+  {
+    "from": "/produkt/bonia-b1/",
+    "to": "/produkt/bonia-b1"
+  },
+  {
+    "from": "/produkt/gzyms-g17/",
+    "to": "/produkt/gzyms-g17"
+  },
+  {
+    "from": "/produkt/gzyms-g16/",
+    "to": "/produkt/gzyms-g16"
+  },
+  {
+    "from": "/produkt/gzyms-g15/",
+    "to": "/produkt/gzyms-g15"
+  },
+  {
+    "from": "/produkt/gzyms-g14/",
+    "to": "/produkt/gzyms-g14"
+  },
+  {
+    "from": "/produkt/gzyms-g13/",
+    "to": "/produkt/gzyms-g13"
+  },
+  {
+    "from": "/produkt/gzyms-g12/",
+    "to": "/produkt/gzyms-g12"
+  },
+  {
+    "from": "/produkt/gzyms-g11/",
+    "to": "/produkt/gzyms-g11"
+  },
+  {
+    "from": "/produkt/gzyms-g10/",
+    "to": "/produkt/gzyms-g10"
+  },
+  {
+    "from": "/produkt/gzyms-g9/",
+    "to": "/produkt/gzyms-g9"
+  },
+  {
+    "from": "/produkt/gzyms-g8/",
+    "to": "/produkt/gzyms-g8"
+  },
+  {
+    "from": "/produkt/gzyms-g7/",
+    "to": "/produkt/gzyms-g7"
+  },
+  {
+    "from": "/produkt/gzyms-g6/",
+    "to": "/produkt/gzyms-g6"
+  },
+  {
+    "from": "/produkt/gzyms-g5/",
+    "to": "/produkt/gzyms-g5"
+  },
+  {
+    "from": "/produkt/gzyms-g4/",
+    "to": "/produkt/gzyms-g4"
+  },
+  {
+    "from": "/produkt/gzyms-g3/",
+    "to": "/produkt/gzyms-g3"
+  },
+  {
+    "from": "/produkt/gzyms-g2/",
+    "to": "/produkt/gzyms-g2"
+  },
+  {
+    "from": "/produkt/gzyms-g1/",
+    "to": "/produkt/gzyms-g1"
+  },
+  {
+    "from": "/produkt/nadokiennik-n1/",
+    "to": "/produkt/nadokiennik-n1"
+  },
+  {
+    "from": "/produkt/podokiennik-p1/",
+    "to": "/produkt/podokiennik-p1"
+  },
+  {
+    "from": "/produkt/listwa-przypodlogowa-mdf-dd8/",
+    "to": "/produkt/listwa-przypodlogowa-mdf-dd8"
+  },
+  {
+    "from": "/produkt/listwa-przypodlogowa-mdf-dd2/",
+    "to": "/produkt/listwa-przypodlogowa-mdf-dd2"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-lm17/",
+    "to": "/produkt/listwa-scienna-plaska-lm17"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-lm16/",
+    "to": "/produkt/listwa-scienna-plaska-lm16"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-lm15/",
+    "to": "/produkt/listwa-scienna-plaska-lm15"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-lm14/",
+    "to": "/produkt/listwa-scienna-plaska-lm14"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-lm13/",
+    "to": "/produkt/listwa-scienna-plaska-lm13"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-lm12/",
+    "to": "/produkt/listwa-scienna-plaska-lm12"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-lm11/",
+    "to": "/produkt/listwa-scienna-plaska-lm11"
+  },
+  {
+    "from": "/produkt/listwa-scienna-plaska-lm9/",
+    "to": "/produkt/listwa-scienna-plaska-lm9"
+  },
+  {
+    "from": "/produkt/listwa-do-boniowania-ldb7/",
+    "to": "/produkt/listwa-do-boniowania-ldb7"
+  },
+  {
+    "from": "/produkt/listwa-do-boniowania-ldb6/",
+    "to": "/produkt/listwa-do-boniowania-ldb6"
+  },
+  {
+    "from": "/produkt/listwa-do-boniowania-ldb5/",
+    "to": "/produkt/listwa-do-boniowania-ldb5"
+  },
+  {
+    "from": "/produkt/listwa-do-boniowania-ldb4/",
+    "to": "/produkt/listwa-do-boniowania-ldb4"
+  },
+  {
+    "from": "/produkt/listwa-do-boniowania-ldb3/",
+    "to": "/produkt/listwa-do-boniowania-ldb3"
+  },
+  {
+    "from": "/produkt/listwa-do-boniowania-ldb2/",
+    "to": "/produkt/listwa-do-boniowania-ldb2"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw33/",
+    "to": "/produkt/listwa-przysufitowa-lw33"
+  },
+  {
+    "from": "/produkt/listwa-do-boniowania-ldb1/",
+    "to": "/produkt/listwa-do-boniowania-ldb1"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw31/",
+    "to": "/produkt/listwa-przysufitowa-lw31"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw30/",
+    "to": "/produkt/listwa-przysufitowa-lw30"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw28/",
+    "to": "/produkt/listwa-przysufitowa-lw28"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw27/",
+    "to": "/produkt/listwa-przysufitowa-lw27"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw26/",
+    "to": "/produkt/listwa-przysufitowa-lw26"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw25/",
+    "to": "/produkt/listwa-przysufitowa-lw25"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw24/",
+    "to": "/produkt/listwa-przysufitowa-lw24"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw23/",
+    "to": "/produkt/listwa-przysufitowa-lw23"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw22/",
+    "to": "/produkt/listwa-przysufitowa-lw22"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw21/",
+    "to": "/produkt/listwa-przysufitowa-lw21"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw20/",
+    "to": "/produkt/listwa-przysufitowa-lw20"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw19/",
+    "to": "/produkt/listwa-przysufitowa-lw19"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw10/",
+    "to": "/produkt/listwa-przysufitowa-lw10"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw8/",
+    "to": "/produkt/listwa-przysufitowa-lw8"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw7/",
+    "to": "/produkt/listwa-przysufitowa-lw7"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw6/",
+    "to": "/produkt/listwa-przysufitowa-lw6"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw5/",
+    "to": "/produkt/listwa-przysufitowa-lw5"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw4/",
+    "to": "/produkt/listwa-przysufitowa-lw4"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw3/",
+    "to": "/produkt/listwa-przysufitowa-lw3"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw2/",
+    "to": "/produkt/listwa-przysufitowa-lw2"
+  },
+  {
+    "from": "/produkt/tasma-odbijajaca-swiatlo/",
+    "to": "/produkt/tasma-odbijajaca-swiatlo"
+  },
+  {
+    "from": "/produkt/klej-do-listew-adefix-new/",
+    "to": "/produkt/klej-do-listew-adefix-new"
+  },
+  {
+    "from": "/produkt/listwa-przysufitowa-lw1/",
+    "to": "/produkt/listwa-przysufitowa-lw1"
+  },
+  {
+    "from": "/eps-a-xps/",
+    "to": "/inspiracje/eps-a-xps"
+  },
+  {
+    "from": "/jak-dobrac-wysokosc-i-odsuniecie-listwy-maskujacej-karnisz/",
+    "to": "/inspiracje/jak-dobrac-wysokosc-i-odsuniecie-listwy-maskujacej-karnisz"
+  },
+  {
+    "from": "/boniowanie-elewacji/",
+    "to": "/inspiracje/boniowanie-elewacji"
+  },
+  {
+    "from": "/jaki-klej-do-sztukaterii/",
+    "to": "/inspiracje/jaki-klej-do-sztukaterii"
+  },
+  {
+    "from": "/ksztaltki-styropianowe-na-zamowienie-jak-kupic/",
+    "to": "/inspiracje/ksztaltki-styropianowe-na-zamowienie-jak-kupic"
+  },
+  {
+    "from": "/jaka-grubosc-otuliny-na-rury/",
+    "to": "/inspiracje/jaka-grubosc-otuliny-na-rury"
+  },
+  {
+    "from": "/sztukateria-i-lamele/",
+    "to": "/inspiracje/sztukateria-i-lamele"
+  },
+  {
+    "from": "/elewacja-domu-inspiracje/",
+    "to": "/inspiracje/elewacja-domu-inspiracje"
+  },
+  {
+    "from": "/sztukateria-jak-rozplanowac/",
+    "to": "/inspiracje/sztukateria-jak-rozplanowac"
+  }
+]
