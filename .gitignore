@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+
+# Unused source media, kept locally only
+assets/img/Picture3.jpg
+assets/img/Picture5.jpg
+assets/img/VIDEO-2026-12-08-11-13-10.mp4
