@@ -28,7 +28,7 @@ export function CartView() {
           </li>
         ))}
       </ul>
-      <aside aria-label="Podsumowanie" className="bg-tynk p-6 md:p-8 lg:sticky lg:top-28 lg:col-span-4">
+      <aside aria-label="Podsumowanie" className="bg-tynk p-6 md:p-8 lg:sticky lg:top-34 lg:col-span-4">
         <h2 className="t-heading">Podsumowanie</h2>
         <dl className="t-data mt-5"><div className="flex justify-between py-2"><dt className="text-muted">Produkty ({plural(lines.length, "pozycja", "pozycje", "pozycji")})</dt><dd data-testid="subtotal" className="font-semibold">{formatPrice(subtotal(lines))}</dd></div><div className="flex justify-between gap-6 border-t border-line py-2"><dt className="text-muted">Dostawa</dt><dd className="text-right">do ustalenia przy zamówieniu</dd></div></dl>
         <p className="mt-3 text-[0.9375rem] text-muted">Ceny zawierają VAT 23%.</p>

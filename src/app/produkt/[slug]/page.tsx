@@ -40,19 +40,19 @@ export default async function ProductPage({ params }: Props) {
   return (
     <>
       <div className="wrap pt-6 md:pt-8"><Breadcrumbs items={[{ label: "Produkty", href: "/produkty" }, ...path.map((c) => ({ label: c.name, href: `/produkty/${c.slug}` })), { label: p.name, href: `/produkt/${p.slug}` }]} /></div>
-      <div className="wrap grid gap-x-14 gap-y-9 pt-7 pb-16 md:pt-9 lg:grid-cols-12">
-        <div className="lg:col-span-7"><ProductGallery images={p.images} name={p.name} /></div>
-        <div className="lg:col-span-5">
+      <div className="wrap grid gap-x-12 gap-y-7 pt-5 pb-12 lg:grid-cols-2">
+        <div><ProductGallery images={p.images} name={p.name} /></div>
+        <div>
           <h1 className="t-title">{p.name}</h1>
-          <p className="mt-4 mb-8 text-muted">{p.summary ?? `${getCategory(p.category)!.name}. Wymiar spoza listy wykonamy na zamówienie.`}</p>
+          <p className="mt-3 mb-6 text-muted">{p.summary ?? `${getCategory(p.category)!.name}. Wymiar spoza listy wykonamy na zamówienie.`}</p>
           {p.priceMin > 0 ? <ProductBuy slug={p.slug} name={p.name} image={p.images[0]!.src} price={p.priceMin} unit={p.unit} step={p.step} variantLabel={p.variantLabel} variants={p.variants} /> : (
-            <div className="bg-hydro p-6"><p className="t-heading">Wycena indywidualna</p><p className="mt-2">Podaj wymiary, materiał i liczbę sztuk. Wystarczy szkic odręczny albo zdjęcie elementu.</p><Link href={`/kontakt?produkt=${p.slug}`} className="btn btn-dark mt-5">Zapytaj o cenę</Link></div>
+            <div className="bg-hydro p-6"><p className="t-heading">Wycena indywidualna</p><p className="mt-2">Podaj wymiary, materiał i liczbę sztuk. Wystarczy szkic odręczny albo zdjęcie elementu.</p><Link href={`/kontakt?produkt=${p.slug}`} className="btn btn-dark mt-5">Zapytaj o wycenę</Link></div>
           )}
           {p.specs.length > 0 && <dl className="t-data mt-9 border-t border-line">{p.specs.map((s) => <div key={s.label} className="grid grid-cols-[9.5rem_1fr] gap-4 border-b border-line py-3"><dt className="text-muted">{s.label}</dt><dd className="font-medium">{s.value}</dd></div>)}</dl>}
           <p className="mt-6 text-muted">Pytania? Zadzwoń: <a href={COMPANY.phones[0].href} className="t-data whitespace-nowrap text-grafit underline underline-offset-4">{COMPANY.phones[0].label}</a></p>
         </div>
       </div>
-      <div className="bg-tynk"><div className="wrap grid gap-x-14 gap-y-12 py-16 md:py-20 lg:grid-cols-12">
+      <div className="bg-tynk"><div className="wrap grid gap-x-14 gap-y-10 py-10 md:py-12 lg:grid-cols-12">
         <section className="lg:col-span-7" aria-labelledby="opis">
           <h2 id="opis" className="t-heading">Opis</h2>
           <div className="mt-5 max-w-[var(--container-read)] space-y-4">{p.description.map((d) => <p key={d}>{d}</p>)}</div>
@@ -64,7 +64,7 @@ export default async function ProductPage({ params }: Props) {
           </section>
         )}
       </div></div>
-      {list.length > 0 && <section className="wrap section" aria-labelledby="podobne"><h2 id="podobne" className="t-heading mb-8">{siblings.length ? "Ten sam wzór w innych zastosowaniach" : "Z tej samej kategorii"}</h2><ul className="grid grid-cols-2 gap-x-4 gap-y-9 sm:gap-x-6 lg:grid-cols-4">{list.map((x) => <li key={x.slug}><ProductCard product={summarise(x)} /></li>)}</ul></section>}
+      {list.length > 0 && <section className="wrap section" aria-labelledby="podobne"><h2 id="podobne" className="t-heading mb-6">{siblings.length ? "Ten sam wzór w innych zastosowaniach" : "Z tej samej kategorii"}</h2><ul className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-5 lg:grid-cols-4">{list.map((x) => <li key={x.slug}><ProductCard product={summarise(x)} /></li>)}</ul></section>}
       <JsonLd data={{ "@type": "Product", name: p.name, ...(p.code && { sku: p.code }), image: p.images.map((i) => SITE_URL + i.src), brand: { "@type": "Brand", name: "Styroplast" }, category: getCategory(p.category)!.name, ...(p.priceMin > 0 && { offers: { "@type": "AggregateOffer", priceCurrency: "PLN", lowPrice: (p.priceMin / 100).toFixed(2), highPrice: (p.priceMax / 100).toFixed(2), offerCount: Math.max(1, p.variants.length) } }) }} />
     </>
   );

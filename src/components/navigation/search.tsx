@@ -10,14 +10,21 @@ export interface SearchRow { h: string; n: string; c: string; p: number; m: bool
 let index: Promise<SearchRow[]> | null = null;
 const loadIndex = () => (index ??= fetch("/szukaj.json").then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json() as Promise<SearchRow[]>; }).catch((e) => { index = null; throw e; }));
 
-export function SearchButton() {
+/** Search trigger that looks like a field, so nobody has to look for the icon. */
+export const SearchBar = () => <SearchButton bar />;
+
+export function SearchButton({ bar }: { bar?: boolean }) {
   const [open, setOpen] = useState(false);
   const [rows, setRows] = useState<SearchRow[]>([]);
   const [failed, setFailed] = useState(false);
   const show = () => { setOpen(true); setFailed(false); loadIndex().then(setRows, () => setFailed(true)); };
   return (
     <>
-      <button type="button" aria-label="Szukaj produktów" aria-haspopup="dialog" onClick={show} className="icon-btn"><Search size={21} aria-hidden="true" /></button>
+      {bar ? (
+        <button type="button" aria-label="Szukaj produktów" aria-haspopup="dialog" onClick={show} className="flex h-11 w-full items-center gap-3 rounded-control bg-white pl-4 text-left text-muted outline-offset-2">
+          <span className="min-w-0 grow truncate">Szukaj: gzyms, listwa LED, LK7…</span><span className="grid h-full w-12 shrink-0 place-items-center rounded-r-control bg-zar text-grafit-deep"><Search size={20} aria-hidden="true" /></span>
+        </button>
+      ) : <button type="button" aria-label="Szukaj produktów" aria-haspopup="dialog" onClick={show} className="icon-btn"><Search size={21} aria-hidden="true" /></button>}
       <Dialog open={open} onClose={() => setOpen(false)} label="Wyszukiwarka" className="max-h-dvh w-full overflow-y-auto bg-white text-grafit">
         <SearchPanel rows={rows} failed={failed} close={() => setOpen(false)} />
       </Dialog>

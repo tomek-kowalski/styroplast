@@ -8,6 +8,13 @@ export const MAIN_NAV: NavLink[] = [
   { label: "Kontakt", href: "/kontakt" },
 ];
 
+/** Direct links beside the product menu; shown when the screen is wide enough. */
+export const SHOP_NAV: NavLink[] = [
+  { label: "Sztukateria wewnętrzna", href: "/produkty/sztukateria-wewnetrzna-xps" },
+  { label: "Sztukateria elewacyjna", href: "/produkty/sztukateria-zewnetrzna" },
+  { label: "Deska elewacyjna", href: "/produkty/deska-elewacyjna" },
+];
+
 /** Product menu, grouped the way customers buy: inside, outside, to order. */
 export const PRODUCT_NAV: { title: string; href: string; links: NavLink[] }[] = [
   {

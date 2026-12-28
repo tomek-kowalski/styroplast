@@ -102,6 +102,9 @@ export interface ProductSummary {
   priceMax: number;
   unit: PriceUnit;
   sizes: number;
+  step: number;
+  /** Label of the only variant, so a card adds the same cart line as the product page. */
+  variant: string | null;
   hit: boolean;
   image: SiteImage;
   drawing: SiteImage | null;

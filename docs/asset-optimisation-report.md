@@ -61,3 +61,13 @@ This is calculated from the files and traces of `next build`. `vercel build` cou
 - 34 of 34 Playwright tests passed. They check 16 pages for console errors and broken images, and for overflow at six widths from 375 to 1920 px.
 - These checks ran on a separate copy of the project.
 - Four images compared side by side with the previous versions: no visible difference.
+
+## Update: shop layout, 28 December 2026
+
+The figures above describe the state before this change.
+
+- Three category covers added in `public/images/categories/`, 43 KB in total: Postumenty (cropped client photograph), Ozdoby okolicznościowe and Akcesoria do montażu (real product pictures arranged side by side with Sharp, nothing generated). `scripts/category-covers.ts` builds them as part of `npm run images:build`.
+- Image files in `public/`: 689, 8.5 MB.
+- Project size: 13.4 MB, including 2.8 MB of new homepage screenshots.
+- Vercel deployment output, calculated: 62.5 MB.
+- 41 of 41 Playwright tests passed, and all 314 routes returned 200.

@@ -13,7 +13,7 @@ export function ProductGallery({ images, name }: { images: SiteImage[]; name: st
   return (
     <div>
       <button type="button" onClick={() => setZoom(current)} aria-label={`Powiększ zdjęcie: ${img.alt}`} className={clsx("group relative block aspect-[4/3] w-full overflow-hidden", img.kind === "drawing" ? "bg-white outline outline-1 -outline-offset-1 outline-line" : "bg-grafit")}>
-        <Image key={img.src} src={img.src} alt={img.alt} fill preload={current === 0} sizes="(min-width: 1024px) 55vw, 100vw" className={img.kind === "drawing" ? "object-contain p-6 md:p-12" : "object-cover"} />
+        <Image key={img.src} src={img.src} alt={img.alt} fill preload={current === 0} sizes="(min-width: 1024px) 46vw, 100vw" className={img.kind === "drawing" ? "object-contain p-6 md:p-12" : "object-cover"} />
         <span aria-hidden="true" className="absolute right-3 bottom-3 grid size-11 place-items-center rounded-control bg-white text-grafit"><Expand size={19} /></span>
       </button>
       {images.length > 1 && (

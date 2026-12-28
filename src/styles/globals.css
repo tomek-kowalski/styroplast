@@ -23,7 +23,7 @@
 }
 
 @layer base {
-  html { font-family: var(--font-body); font-stretch: var(--width-body); color: var(--brand-grafit); background: var(--neutral-0); -webkit-text-size-adjust: 100%; scroll-padding-top: 6rem; }
+  html { font-family: var(--font-body); font-stretch: var(--width-body); color: var(--brand-grafit); background: var(--neutral-0); -webkit-text-size-adjust: 100%; scroll-padding-top: 8.5rem; }
   body { min-height: 100dvh; font-size: 1.0625rem; line-height: 1.6; text-rendering: optimizeLegibility; }
   h1, h2, h3, h4 { text-wrap: balance; }
   p { text-wrap: pretty; }
@@ -47,6 +47,7 @@
   .t-data { font-stretch: var(--width-data); font-variant-numeric: tabular-nums; }
 
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.125rem; padding: 0.7rem 1.4rem; border-radius: var(--radius-control); font-weight: 600; line-height: 1.2; text-align: center; border: 1.5px solid transparent; transition: background-color var(--duration-fast), border-color var(--duration-fast), color var(--duration-fast); }
+  .btn-sm { min-height: 2.75rem; padding: 0.5rem 0.75rem; font-size: 0.9375rem; }
   .btn-primary { background: var(--brand-zar); color: var(--brand-grafit-deep); }
   .btn-primary:hover { background: #ff7d3f; }
   .btn-dark { background: var(--brand-grafit); color: #fff; }
@@ -60,6 +61,7 @@
   .link:hover { text-underline-offset: 0.2em; }
 
   .icon-btn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius-control); transition: background-color var(--duration-fast); }
+  @media (min-width: 64rem) { .icon-btn-label { display: inline-flex; align-items: center; gap: 0.5rem; width: auto; padding-inline: 0.6rem; font-weight: 500; } }
   .icon-btn:hover { background: rgb(255 255 255 / 0.12); }
 
   .field { width: 100%; min-height: 3rem; padding: 0.6rem 0.9rem; background: #fff; color: var(--brand-grafit); border: 1.5px solid #858d8f; border-radius: var(--radius-control); }

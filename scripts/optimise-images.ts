@@ -8,6 +8,7 @@ import path from "node:path";
 import sharp from "sharp";
 import type { SiteImage } from "../src/types";
 import type { ManifestEntry } from "./audit-images";
+import { buildCategoryCovers } from "./category-covers";
 import { GENERATED, MANIFEST, pool, readJson, ROOT, writeJson } from "./lib";
 
 type BadgeResult = { buffer: Buffer; method: string; retouch: boolean };
@@ -69,9 +70,12 @@ async function main() {
     out[m.id] = { src: m.destination.replace(/^public/, ""), width: info.width, height: info.height, alt: m.alt, kind: m.kind, owner: m.owner };
   });
   // Some products share one source picture. Keep a single file and point every entry at it.
+  const firstByFile = new Set<string>();
   const firstByHash = new Map<string, ManifestEntry>();
   let bytes = 0;
   for (const m of manifest) {
+    if (firstByFile.has(m.destination)) continue; // Already shared by an earlier run.
+    firstByFile.add(m.destination);
     const file = path.join(ROOT, m.destination);
     const data = fs.readFileSync(file);
     const hash = createHash("sha256").update(data).digest("hex");
@@ -82,7 +86,7 @@ async function main() {
     out[m.id]!.src = out[first.id]!.src;
   }
   writeJson(MANIFEST, manifest, true);
-  writeJson(path.join(GENERATED, "images.json"), Object.fromEntries(manifest.map((m) => [m.id, out[m.id]])));
+  writeJson(path.join(GENERATED, "images.json"), { ...Object.fromEntries(manifest.map((m) => [m.id, out[m.id]])), ...(await buildCategoryCovers()) });
   console.log(`${manifest.length} images in ${firstByHash.size} files, ${(bytes / 1e6).toFixed(1)} MB`);
 }
 await main();

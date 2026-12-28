@@ -13,7 +13,7 @@ test("variant changes price; cart adds, updates, persists and removes", async ({
   // LW7 is sold in 2 m lengths.
   await page.getByRole("button", { name: "Zwiększ ilość" }).click();
   await expect(page.getByRole("textbox", { name: "Ilość" })).toHaveValue("4");
-  await page.getByRole("button", { name: "Dodaj do koszyka" }).click();
+  await page.getByRole("button", { name: "Dodaj do koszyka", exact: true }).click();
   await expect(page.getByTestId("cart-count")).toHaveText("1");
   await page.getByRole("link", { name: "Przejdź do koszyka" }).click();
 
@@ -22,7 +22,7 @@ test("variant changes price; cart adds, updates, persists and removes", async ({
   expect(zl(await page.getByTestId("subtotal").textContent())).toBeCloseTo(unit * 4, 2);
 
   await page.goto("/produkt/gzyms-g12");
-  await page.getByRole("button", { name: "Dodaj do koszyka" }).click();
+  await page.getByRole("button", { name: "Dodaj do koszyka", exact: true }).click();
   await page.goto("/koszyk");
   await expect(page.getByTestId("cart-line")).toHaveCount(2);
   expect(zl(await page.getByTestId("subtotal").textContent())).toBeCloseTo(unit * 4 + 209, 2);
@@ -45,7 +45,7 @@ test("variant changes price; cart adds, updates, persists and removes", async ({
 test("products without a price ask for a quote instead of selling at 0 zł", async ({ page }) => {
   await page.goto("/produkt/ksztaltka-styropianowa-ksz3");
   await expect(page.getByRole("button", { name: "Dodaj do koszyka" })).toHaveCount(0);
-  await page.getByRole("link", { name: "Zapytaj o cenę" }).click();
+  await page.getByRole("link", { name: "Zapytaj o wycenę", exact: true }).click();
   await expect(page.getByLabel("Wiadomość")).toHaveValue(/ksztaltka styropianowa ksz3/);
 });
 

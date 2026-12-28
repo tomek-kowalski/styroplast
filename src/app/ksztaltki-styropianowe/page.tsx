@@ -27,7 +27,7 @@ export default function ShapesPage() {
         <Photo image={image("ksztaltki-teownik")} sizes="(min-width: 768px) 30vw, 50vw" className="aspect-square md:col-span-4 md:aspect-[4/3]" />
         <Photo image={image("ksztaltki-grzebien")} sizes="(min-width: 768px) 66vw, 100vw" className="col-span-2 aspect-[2/1] md:col-span-8 md:aspect-auto" />
       </div>
-      <section className="section wrap" aria-labelledby="wzory"><h2 id="wzory" className="t-title mb-10">Wzory w stałej ofercie</h2><ul className="grid grid-cols-2 gap-x-4 gap-y-9 sm:gap-x-6 lg:grid-cols-3">{productsIn("ksztaltki-styropianowe").map((p) => <li key={p.slug}><ProductCard product={summarise(p)} sizes="(min-width: 1024px) 30vw, 50vw" /></li>)}</ul></section>
+      <section className="section wrap" aria-labelledby="wzory"><h2 id="wzory" className="t-title mb-10">Wzory w stałej ofercie</h2><ul className="grid grid-cols-2 gap-x-3 gap-y-8 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-6">{productsIn("ksztaltki-styropianowe").map((p) => <li key={p.slug}><ProductCard product={summarise(p)} sizes="(min-width: 1024px) 16vw, (min-width: 640px) 30vw, 50vw" /></li>)}</ul></section>
       <section className="bg-hydro" aria-labelledby="zamowienie"><div className="section wrap">
         <h2 id="zamowienie" className="t-title">Jak zamówić</h2>
         <ol className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-3">{STEPS.map((s, i) => <li key={s.title} className="border-t-2 border-grafit pt-5"><span className="t-heading t-data">{i + 1}. {s.title}</span><p className="mt-2">{s.text}</p></li>)}</ol>

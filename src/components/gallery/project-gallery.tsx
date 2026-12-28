@@ -20,7 +20,7 @@ export function ProjectGallery({ projects, layout, filter }: { projects: Project
           <div className="flex flex-wrap gap-2">{["", ...scopes].map((s) => <label key={s} className={clsx("grid min-h-11 place-items-center rounded-control border-[1.5px] px-4 font-medium has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-zar", scope === s ? "border-grafit bg-grafit text-white" : "border-mist hover:border-grafit")}><input type="radio" name="zakres" className="sr-only" checked={scope === s} onChange={() => setScope(s)} />{s || "Wszystkie"}</label>)}</div>
         </fieldset>
       )}
-      <ul className="grid gap-x-6 gap-y-12 md:grid-cols-12 lg:gap-x-10 lg:gap-y-16">
+      <ul className="grid gap-x-5 gap-y-9 md:grid-cols-12 lg:gap-y-12">
         {list.map((p, i) => {
           const { cell, ratio } = layout[i % layout.length]!;
           return (

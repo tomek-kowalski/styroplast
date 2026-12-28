@@ -61,7 +61,7 @@ export const productsIn = (slug: string) => products.filter((p) => categoryPath(
 export function summarise(p: Product): ProductSummary {
   return {
     slug: p.slug, name: p.name, code: p.code, type: p.type, category: p.category, material: p.material, priceMin: p.priceMin, priceMax: p.priceMax,
-    unit: p.unit, sizes: p.variants.length, hit: p.hit && !BADGE_IN_PHOTO.has(p.code ?? ""), image: p.images[0]!, drawing: p.images.find((i) => i.kind === "drawing") ?? null,
+    unit: p.unit, sizes: p.variants.length, step: p.step, variant: p.variants[0]?.label ?? null, hit: p.hit && !BADGE_IN_PHOTO.has(p.code ?? ""), image: p.images[0]!, drawing: p.images.find((i) => i.kind === "drawing") ?? null,
   };
 }
 

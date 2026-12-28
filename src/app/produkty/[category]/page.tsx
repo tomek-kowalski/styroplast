@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductBrowser } from "@/components/products/product-browser";
 import { PageHeader } from "@/components/ui/page-header";
-import { Photo } from "@/components/ui/photo";
 import { categories, categoryCopy, categoryPath, childrenOf, getCategory, image, productsIn, summarise } from "@/data";
 import { pageMeta } from "@/lib/seo";
 
@@ -28,10 +27,9 @@ export default async function CategoryPage({ params }: Props) {
   const crumbs = [{ label: "Produkty", href: "/produkty" }, ...categoryPath(category).map((x) => ({ label: x.name, href: `/produkty/${x.slug}` }))];
   return (
     <>
-      <PageHeader title={c.name} lead={copy?.short} crumbs={crumbs} />
-      {copy?.cover && <div className="wrap pb-12"><Photo image={image(copy.cover)} preload sizes="(min-width: 1600px) 1440px, 100vw" className="aspect-[3/2] md:aspect-[3/1]" /></div>}
+      <PageHeader title={c.name} lead={copy?.short} crumbs={crumbs} image={copy?.cover ? image(copy.cover) : undefined} />
       {children.length > 0 && (
-        <nav aria-label="Podkategorie" className="wrap pb-12"><ul className="flex flex-wrap gap-2">{children.map((x) => <li key={x.slug}><Link href={`/produkty/${x.slug}`} className="flex min-h-11 items-center gap-2 rounded-control bg-tynk px-4 font-medium hover:bg-line">{x.name}<span className="t-data text-muted">{x.count}</span></Link></li>)}</ul></nav>
+        <nav aria-label="Podkategorie" className="wrap pb-8"><ul className="flex flex-wrap gap-2">{children.map((x) => <li key={x.slug}><Link href={`/produkty/${x.slug}`} className="flex min-h-11 items-center gap-2 rounded-control bg-tynk px-4 font-medium hover:bg-line">{x.name}<span className="t-data text-muted">{x.count}</span></Link></li>)}</ul></nav>
       )}
       <ProductBrowser products={list.map(summarise)} types={leaves} />
     </>

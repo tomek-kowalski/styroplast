@@ -30,10 +30,10 @@ export function ProductBrowser({ products, types }: { products: ProductSummary[]
   const active = [f.type, f.material, f.max, f.query].filter(Boolean).length;
 
   return (
-    <div className="wrap grid gap-x-12 gap-y-8 pb-[var(--space-section)] lg:grid-cols-[15.5rem_1fr]">
+    <div className="wrap grid gap-x-10 gap-y-6 pb-[var(--space-section)] lg:grid-cols-[15.5rem_1fr]">
       <div>
         <button type="button" aria-expanded={open} aria-controls="filtry" onClick={() => setOpen(!open)} className="btn btn-outline w-full lg:hidden"><SlidersHorizontal size={18} aria-hidden="true" />Filtry{active > 0 && ` (${active})`}</button>
-        <form id="filtry" aria-label="Filtry produktów" onSubmit={(e) => e.preventDefault()} className={clsx("space-y-7 max-lg:pt-6 lg:sticky lg:top-28 lg:block lg:max-h-[calc(100dvh-8rem)] lg:overflow-y-auto lg:pr-3", !open && "hidden")}>
+        <form id="filtry" aria-label="Filtry produktów" onSubmit={(e) => e.preventDefault()} className={clsx("space-y-7 max-lg:pt-6 lg:sticky lg:top-34 lg:block lg:max-h-[calc(100dvh-9.5rem)] lg:overflow-y-auto lg:pr-3", !open && "hidden")}>
           <div><label htmlFor="f-query" className="field-label">Symbol lub nazwa</label><input id="f-query" type="search" className="field" placeholder="np. G12" value={f.query} onChange={(e) => set({ query: e.target.value })} /></div>
           {types.length > 1 && (
             <fieldset><legend className="field-label">Rodzaj</legend>
@@ -61,7 +61,7 @@ export function ProductBrowser({ products, types }: { products: ProductSummary[]
         {result.length === 0 ? (
           <div className="bg-tynk p-8 md:p-12"><p className="t-heading">Żaden produkt nie spełnia tych warunków</p><p className="mt-2 text-muted">Usuń jeden z filtrów albo zapytaj o element na wymiar.</p></div>
         ) : (
-          <ul className="grid grid-cols-2 gap-x-4 gap-y-9 sm:gap-x-6 lg:grid-cols-3 lg:gap-y-12">{result.slice(0, shown).map((p) => <li key={p.slug}><ProductCard product={p} heading="h2" /></li>)}</ul>
+          <ul className="grid grid-cols-2 gap-x-3 gap-y-8 sm:grid-cols-3 sm:gap-x-5 xl:grid-cols-4">{result.slice(0, shown).map((p) => <li key={p.slug}><ProductCard product={p} heading="h2" sizes="(min-width: 1280px) 18vw, (min-width: 640px) 30vw, 50vw" /></li>)}</ul>
         )}
         {result.length > shown && <div className="mt-12 text-center"><button type="button" onClick={() => setShown(shown + PAGE)} className="btn btn-outline">Pokaż kolejne ({Math.min(PAGE, result.length - shown)})</button><p className="t-data mt-3 text-muted">Widzisz {shown} z {result.length}</p></div>}
       </div>

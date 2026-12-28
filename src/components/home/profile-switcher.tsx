@@ -15,16 +15,16 @@ export function ProfileSwitcher({ patterns }: { patterns: { number: string; uses
   const { product } = uses[use]!;
   return (
     <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
-      <div className="lg:col-span-7">
-        <div className="relative aspect-[4/3] overflow-hidden bg-grafit-deep"><Image src={product.image.src} alt={product.name} fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" /></div>
+      <div className="lg:col-span-6">
+        <div className="relative aspect-[4/3] overflow-hidden bg-grafit-deep"><Image src={product.image.src} alt={product.name} fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover" /></div>
       </div>
-      <div className="flex flex-col lg:col-span-5">
+      <div className="flex flex-col lg:col-span-6">
         <fieldset><legend className="mb-3 text-white/80">Wzór profilu</legend>
           <div className="flex flex-wrap gap-2">{patterns.map((p, i) => <label key={p.number} className={clsx("t-data grid h-12 min-w-14 place-items-center rounded-control border-[1.5px] px-3 font-semibold has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-zar", i === pattern ? "border-white bg-white text-grafit" : "border-white/40 hover:border-white")}><input type="radio" name="wzor" className="sr-only" checked={i === pattern} onChange={() => setPattern(i)} />{p.number}</label>)}</div>
         </fieldset>
-        <fieldset className="mt-8"><legend className="mb-1 text-white/80">Zastosowanie</legend>
+        <fieldset className="mt-5"><legend className="mb-1 text-white/80">Zastosowanie</legend>
           {uses.map((u, i) => (
-            <label key={u.series} className={clsx("flex gap-4 border-b border-white/20 py-4 has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-zar", i !== use && "text-white/80 hover:text-white")}>
+            <label key={u.series} className={clsx("flex gap-4 border-b border-white/20 py-2.5 has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-zar", i !== use && "text-white/80 hover:text-white")}>
               <input type="radio" name="zastosowanie" className="sr-only" checked={i === use} onChange={() => setUse(i)} />
               <span aria-hidden="true" className={clsx("mt-1.5 h-4 w-1 shrink-0", i === use ? "bg-zar" : "bg-white/25")} />
               <span><span className="block font-semibold">{u.title}</span>{i === use && <span className="block text-white/80">{u.text}</span>}</span>

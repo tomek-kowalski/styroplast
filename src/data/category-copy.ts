@@ -1,3 +1,15 @@
+/** The eight main ranges, in shop order. Shown with equal weight on the homepage and in the catalogue. */
+export const MAIN_CATEGORIES: { slug: string; name: string; cover: string }[] = [
+  { slug: "sztukateria-wewnetrzna-xps", name: "Sztukateria wewnętrzna XPS", cover: "hol-panele" },
+  { slug: "sztukateria-zewnetrzna", name: "Sztukateria elewacyjna", cover: "willa-ogrod" },
+  { slug: "deska-elewacyjna", name: "Deska elewacyjna styropianowa", cover: "deska-naroznik" },
+  { slug: "ksztaltki-styropianowe", name: "Kształtki styropianowe", cover: "ksztaltki-wzory" },
+  { slug: "otuliny-izolacyjne", name: "Otuliny izolacyjne", cover: "otuliny-stos" },
+  { slug: "postumenty", name: "Postumenty", cover: "kategoria-postumenty" },
+  { slug: "ozdoby-okolicznosciowe", name: "Ozdoby okolicznościowe", cover: "kategoria-ozdoby" },
+  { slug: "akcesoria-do-montazu", name: "Akcesoria do montażu", cover: "kategoria-akcesoria" },
+];
+
 /** Short category descriptions, condensed from the product specifications in the shop. */
 export const CATEGORY_COPY: Record<string, { short: string; cover?: string }> = {
   "sztukateria-wewnetrzna-xps": { short: "Listwy ze styroduru XPS do sufitów, ścian, oświetlenia LED i karniszy. Gotowe do montażu i malowania.", cover: "hol-panele" },
@@ -11,7 +23,7 @@ export const CATEGORY_COPY: Record<string, { short: string; cover?: string }> = 
   "listwy-maskujace-karnisz-lk": { short: "Profile serii LK zasłaniające szynę karnisza montowaną do sufitu.", cover: "listwa-zaslona" },
   "listwy-plaskie-scienne-lm": { short: "Płaskie profile do ram, płycin i podziałów na ścianie.", cover: "konsola-panele" },
   "listwy-przypodlogowe-mdf-dd": { short: "Białe listwy z MDF o długości 2,4 m." },
-  "akcesoria-do-montazu": { short: "Klej do listew i taśma odbijająca światło." },
+  "akcesoria-do-montazu": { short: "Klej do listew i taśma odbijająca światło.", cover: "kategoria-akcesoria" },
   gzymsy: { short: "Profile wieńczące ścianę pod dachem i między kondygnacjami.", cover: "willa-balkon" },
   "listwy-wokolokienne": { short: "Obramowania okien i drzwi na elewacji.", cover: "dom-bialy-okna" },
   podokienniki: { short: "Profile montowane pod parapetem zewnętrznym." },
@@ -24,6 +36,6 @@ export const CATEGORY_COPY: Record<string, { short: string; cover?: string }> = 
   "trzony-kolumn": { short: "Okładziny słupów w dowolnej średnicy, także do słupów kwadratowych.", cover: "willa-front" },
   "bazy-kolumn": { short: "Dolny element kolumny, dobierany do średnicy trzonu." }, "glowice-kolumn": { short: "Górne zakończenie kolumny, dobierane do średnicy trzonu." },
   wsporniki: { short: "Ozdobne podpory pod gzymsy, balkony i parapety." }, zworniki: { short: "Akcent nad oknem, drzwiami albo w szczycie łuku.", cover: "okno-lukowe" },
-  postumenty: { short: "Lekkie podstawy z EPS 200 pod kwiaty, dekoracje i ekspozycję." },
-  "ozdoby-okolicznosciowe": { short: "Litery i dekoracje wycinane ze styropianu na święta i uroczystości." },
+  postumenty: { short: "Lekkie podstawy z EPS 200 pod kwiaty, dekoracje i ekspozycję.", cover: "kategoria-postumenty" },
+  "ozdoby-okolicznosciowe": { short: "Litery i dekoracje wycinane ze styropianu na święta i uroczystości.", cover: "kategoria-ozdoby" },
 };

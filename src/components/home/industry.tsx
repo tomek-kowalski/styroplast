@@ -11,10 +11,10 @@ export function HomeIndustry() {
         <div className="px-[var(--gutter)] py-[var(--space-section)] lg:max-w-[45rem] lg:pl-16">
           <h2 id="przemysl" className="t-title">Prześlij rysunek. Wytniemy kształt.</h2>
           <p className="t-lead mt-5">Dla zakładów produkcyjnych, budownictwa i transportu wykonujemy elementy z EPS i XPS w małych i dużych nakładach.</p>
-          <dl className="mt-10 border-t border-grafit/25">
-            {INDUSTRY.map((x) => <div key={x.id} className="border-b border-grafit/25 py-4"><dt className="font-semibold"><Link href={x.href} className="underline decoration-grafit/40 underline-offset-4 hover:decoration-zar-dark">{x.title}</Link></dt><dd className="mt-0.5">{x.short}</dd></div>)}
+          <dl className="mt-6 border-t border-grafit/25">
+            {INDUSTRY.map((x) => <div key={x.id} className="border-b border-grafit/25 py-2.5"><dt className="font-semibold"><Link href={x.href} className="underline decoration-grafit/40 underline-offset-4 hover:decoration-zar-dark">{x.title}</Link></dt><dd className="mt-0.5">{x.short}</dd></div>)}
           </dl>
-          <Link href="/kontakt?temat=przemysl" className="btn btn-dark mt-10">Skontaktuj się z działem technicznym</Link>
+          <Link href="/kontakt?temat=przemysl" className="btn btn-dark mt-7">Skontaktuj się z działem technicznym</Link>
         </div>
       </div>
     </section>

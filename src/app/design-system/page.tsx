@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { ArticleCard } from "@/components/articles/article-card";
-import { CategoryTile } from "@/components/categories/category-tile";
+import { CategoryCard } from "@/components/categories/category-card";
 import { ProductBuy } from "@/components/products/product-buy";
 import { ProductCard } from "@/components/products/product-card";
 import { PageHeader } from "@/components/ui/page-header";
@@ -12,7 +12,7 @@ const COLORS = [
   ["Żar", "--brand-zar", "#F16522", "Akcje i linia cięcia. Kolor z logo."], ["Żar ciemny", "--brand-zar-dark", "#B8430C", "Pomarańcz do tekstu na jasnym tle."], ["Grafit", "--brand-grafit", "#2F3334", "Tekst, nagłówek, tło wizualizacji produktów."], ["Grafit głęboki", "--brand-grafit-deep", "#212526", "Galeria i stany aktywne."],
   ["Styropian", "--neutral-0", "#FFFFFF", "Główne tło."], ["Tynk", "--neutral-50", "#F3F4F3", "Spokojne sekcje."], ["Linia", "--neutral-200", "#DCDFDE", "Podziały."], ["Tekst drugorzędny", "--neutral-600", "#596163", "Opisy, 6,3:1 na bieli."], ["Hydrostyr", "--material-hydro", "#D3E4EE", "Tylko strefa przemysłowa. Kolor płyt XPS."],
 ] as const;
-const RATIOS = [["4:3", "Produkty"], ["3:2", "Realizacje, elewacje"], ["4:5", "Wnętrza pionowe"], ["16:9", "Artykuły"]] as const;
+const RATIOS = [["4:3", "Produkty, kategorie, realizacje"], ["3:2", "Elewacje"], ["4:5", "Wnętrza pionowe"], ["16:9", "Artykuły"]] as const;
 
 function Block({ title, children }: { title: string; children: ReactNode }) { return <section className="border-t border-line py-14"><h2 className="t-heading mb-8">{title}</h2>{children}</section>; }
 
@@ -27,8 +27,8 @@ export default function DesignSystemPage() {
         <Block title="Przyciski i linki"><div className="flex flex-wrap items-center gap-4"><button type="button" className="btn btn-primary">Główna akcja</button><button type="button" className="btn btn-dark">Akcja dla firm</button><button type="button" className="btn btn-outline">Akcja drugorzędna</button><button type="button" disabled className="btn btn-primary">Niedostępna</button><a href="#kolory" className="link">Link w treści</a></div><div className="on-dark mt-6 flex flex-wrap items-center gap-4 bg-grafit p-8 text-white"><button type="button" className="btn btn-primary">Główna akcja</button><button type="button" className="btn btn-outline">Akcja drugorzędna</button></div></Block>
         <Block title="Formularze"><div className="grid max-w-3xl gap-5 sm:grid-cols-2"><div><label htmlFor="ds-1" className="field-label">Pole tekstowe</label><input id="ds-1" className="field" placeholder="np. G12" /></div><div><label htmlFor="ds-2" className="field-label">Lista</label><select id="ds-2" className="field"><option>100 × 100 mm</option></select></div></div></Block>
         <Block title="Proporcje zdjęć"><ul className="grid grid-cols-2 items-end gap-5 lg:grid-cols-4">{RATIOS.map(([r, u]) => <li key={r}><div className="grid place-items-center bg-tynk" style={{ aspectRatio: r.replace(":", "/") }}><span className="t-heading t-data">{r}</span></div><p className="mt-2 text-muted">{u}</p></li>)}</ul></Block>
-        <Block title="Odstępy i siatka"><dl className="t-data grid gap-x-10 sm:grid-cols-2">{[["Kontener", "90 rem"], ["Kolumna do czytania", "43 rem"], ["Margines boczny", "18–64 px"], ["Odstęp sekcji", "72–144 px"], ["Zaokrąglenie kontrolek", "6 px"], ["Zdjęcia i panele", "bez zaokrągleń"], ["Punkty przełamania", "640, 768, 1024, 1360 px"], ["Animacje", "140 ms, 240 ms, linia cięcia 1,9 s"]].map(([k, v]) => <div key={k} className="flex justify-between border-b border-line py-3"><dt className="text-muted">{k}</dt><dd className="font-medium">{v}</dd></div>)}</dl></Block>
-        <Block title="Karty"><div className="grid grid-cols-2 gap-6 lg:grid-cols-4"><ProductCard product={summarise(byCode("G12"))} /><ProductCard product={summarise(byCode("G15"))} /><ProductCard product={summarise(byCode("KSZ3"))} /><CategoryTile slug="gzymsy" ratio="aspect-[4/3]" sizes="25vw" /></div><div className="mt-12 max-w-md"><ArticleCard article={articles[0]!} /></div></Block>
+        <Block title="Odstępy i siatka"><dl className="t-data grid gap-x-10 sm:grid-cols-2">{[["Kontener", "90 rem"], ["Kolumna do czytania", "43 rem"], ["Margines boczny", "18–64 px"], ["Odstęp sekcji", "44–72 px"], ["Zaokrąglenie kontrolek", "6 px"], ["Zdjęcia i panele", "bez zaokrągleń"], ["Punkty przełamania", "640, 768, 1024, 1360 px"], ["Animacje", "140 ms, 240 ms, linia cięcia 1,9 s"]].map(([k, v]) => <div key={k} className="flex justify-between border-b border-line py-3"><dt className="text-muted">{k}</dt><dd className="font-medium">{v}</dd></div>)}</dl></Block>
+        <Block title="Karty"><div className="grid grid-cols-2 gap-6 lg:grid-cols-4"><ProductCard product={summarise(byCode("G12"))} /><ProductCard product={summarise(byCode("G15"))} /><ProductCard product={summarise(byCode("KSZ3"))} /><CategoryCard slug="gzymsy" /></div><div className="mt-12 max-w-md"><ArticleCard article={articles[0]!} /></div></Block>
         <Block title="Zakup"><div className="max-w-md"><ProductBuy slug={g12.slug} name={g12.name} image={g12.images[0]!.src} price={g12.priceMin} unit={g12.unit} step={g12.step} variantLabel={g12.variantLabel} variants={g12.variants} /></div></Block>
       </div>
     </>
