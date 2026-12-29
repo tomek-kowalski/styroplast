@@ -57,7 +57,9 @@ test("filters, sorting, paging and empty state", async ({ page }) => {
   await expect(page.getByRole("article")).toHaveCount(48);
   await page.getByRole("radio", { name: "Gzymsy" }).check();
   await expect(status).toHaveText("17 produktów");
-  await page.getByRole("radio", { name: "do 100 zł" }).check();
+  await page.getByLabel("Cena max").fill("100");
+  await expect(status).toHaveText("17 produktów"); // Nothing changes before the button.
+  await page.getByRole("button", { name: "Filtruj", exact: true }).click();
   await expect(status).toHaveText("6 produktów");
   await page.getByLabel("Sortuj").selectOption("asc");
   await expect(page.getByRole("article").first()).toContainText("G15");
@@ -65,6 +67,23 @@ test("filters, sorting, paging and empty state", async ({ page }) => {
   await expect(page.getByText("Żaden produkt nie spełnia tych warunków")).toBeVisible();
   await page.getByRole("button", { name: "Wyczyść filtry" }).click();
   await expect(status).toHaveText("128 produktów");
+  // The slider handle sets the same value from the keyboard.
+  const lowest = page.getByRole("slider", { name: "Najniższa cena" });
+  await lowest.focus(); await page.keyboard.press("End");
+  await expect(page.getByLabel("Cena min")).toHaveValue(await page.getByLabel("Cena max").inputValue());
+  await page.getByRole("button", { name: "Filtruj", exact: true }).click();
+  await expect(status).toHaveText(/^\d+ produkt/);
+  await expect(status).not.toHaveText("128 produktów");
+});
+
+test("mega menu offers an enquiry and the footer shows payment methods", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Produkty" }).click();
+  await page.locator("#menu-produkty").getByRole("link", { name: "Prześlij zapytanie" }).click();
+  await expect(page).toHaveURL(/\/kontakt\?temat=przemysl$/);
+  const pay = page.getByRole("region", { name: "Metody płatności" });
+  await pay.scrollIntoViewIfNeeded();
+  for (const name of [/Przelewy24/, /BLIK/]) await expect.poll(() => pay.getByRole("img", { name }).evaluate((e: HTMLImageElement) => e.naturalWidth)).toBeGreaterThan(0);
 });
 
 test("search ignores Polish diacritics and ranks exact codes first", async ({ page }) => {

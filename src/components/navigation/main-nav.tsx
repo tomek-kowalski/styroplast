@@ -56,7 +56,7 @@ export function MainNav() {
               <MenuGroup group={PRODUCT_NAV[1]!} columns />
               <div className="space-y-8"><MenuGroup group={PRODUCT_NAV[2]!} /><MenuGroup group={PRODUCT_NAV[3]!} /></div>
             </div>
-            <div className="bg-tynk"><div className="wrap flex justify-between py-4"><span className="text-muted">Nie ma Twojego wymiaru? Wykonujemy elementy według rysunku lub zdjęcia.</span><Link href="/produkty" className="link">Wszystkie produkty</Link></div></div>
+            <div className="bg-tynk"><div className="wrap flex flex-wrap items-center gap-x-6 gap-y-3 py-4"><span className="text-muted">Nie ma Twojego wymiaru? Wykonujemy elementy według rysunku lub zdjęcia.</span><Link href="/kontakt?temat=przemysl" className="btn btn-sm btn-primary !px-5">Prześlij zapytanie</Link><Link href="/produkty" className="link ml-auto">Wszystkie produkty</Link></div></div>
           </div>
         </li>
         {SHOP_NAV.map((l, i) => (

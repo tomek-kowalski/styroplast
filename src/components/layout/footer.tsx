@@ -1,6 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
 import { COMPANY } from "@/data/company";
 import { ASSEMBLY_NAV, GALLERY_NAV, MAIN_NAV, MILLING_LINK, PRODUCT_NAV } from "@/data/navigation";
+import payments from "../../../public/images/payments/platnosci1.webp";
+import cards from "../../../public/images/payments/platnosci2.webp";
 import { Logo } from "./logo";
 
 const live = COMPANY.live;
@@ -8,6 +11,12 @@ export function Footer() {
   const link = "inline-block py-1 text-white/80 underline-offset-4 hover:text-white hover:underline";
   return (
     <footer className="on-dark bg-grafit text-white">
+      <section aria-label="Metody płatności" className="border-y border-white/20">
+        <div className="wrap grid items-end gap-x-10 gap-y-6 py-7 md:grid-cols-2">
+          <Image src={payments} alt="Przelewy24, Apple Pay i Google Pay" sizes="(min-width: 768px) 45vw, 90vw" className="h-auto w-full max-w-[38.4rem]" />
+          <Image src={cards} alt="BLIK, PayPo, Visa i Mastercard" sizes="(min-width: 768px) 45vw, 90vw" className="h-auto w-full max-w-[38.4rem] md:ml-auto" />
+        </div>
+      </section>
       <div className="wrap grid gap-x-10 gap-y-12 pt-16 pb-12 sm:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <Logo className="block w-48" />
