@@ -24,8 +24,6 @@ const ORDER = [
   "trzony-kolumn", "bazy-kolumn", "glowice-kolumn", "wsporniki", "zworniki", "deska-elewacyjna", "ksztaltki-styropianowe", "otuliny-izolacyjne", "postumenty", "akcesoria-do-montazu",
 ];
 const rank = (category: string) => { const i = ORDER.indexOf(category); return i < 0 ? ORDER.length : i; };
-/** Their photographs still carry the old printed HIT badge, so the card must not add a second one. */
-const BADGE_IN_PHOTO = new Set(["B3", "WE7"]);
 
 export const products: Product[] = (productsJson as unknown as (Omit<Product, "images"> & { sources: string[] })[])
   .map((p) => {
@@ -61,7 +59,7 @@ export const productsIn = (slug: string) => products.filter((p) => categoryPath(
 export function summarise(p: Product): ProductSummary {
   return {
     slug: p.slug, name: p.name, code: p.code, type: p.type, category: p.category, material: p.material, priceMin: p.priceMin, priceMax: p.priceMax,
-    unit: p.unit, sizes: p.variants.length, step: p.step, variant: p.variants[0]?.label ?? null, hit: p.hit && !BADGE_IN_PHOTO.has(p.code ?? ""), image: p.images[0]!, drawing: p.images.find((i) => i.kind === "drawing") ?? null,
+    unit: p.unit, sizes: p.variants.length, step: p.step, variant: p.variants[0]?.label ?? null, hit: p.hit, image: p.images[0]!, drawing: p.images.find((i) => i.kind === "drawing") ?? null,
   };
 }
 

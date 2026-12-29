@@ -51,7 +51,16 @@ async function removeBadge(source: string): Promise<BadgeResult> {
 async function main() {
   const manifest = readJson<ManifestEntry[]>(MANIFEST);
   const out: Record<string, SiteImage & { owner: string | null }> = {};
+  // Approved AI edits have no other source than the file itself, so they are kept as they are.
+  const editedList = path.join(ROOT, "data/edited-images.json");
+  const edited = new Set(fs.existsSync(editedList) ? readJson<string[]>(editedList) : []);
   await pool(manifest, 6, async (m) => {
+    if (edited.has(m.id) && fs.existsSync(path.join(ROOT, m.destination))) {
+      const { width, height } = await sharp(path.join(ROOT, m.destination)).metadata();
+      m.isAiVisualisation = true; m.status = "processed"; m.processingMethod = "AI image edit from the original render (Codex); shape compared with the original";
+      out[m.id] = { src: m.destination.replace(/^public/, ""), width, height, alt: m.alt, kind: m.kind, owner: m.owner };
+      return;
+    }
     let input: Buffer | string = m.originalPath;
     if (m.coverBadge) {
       const badge = await removeBadge(m.originalPath);

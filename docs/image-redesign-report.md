@@ -60,3 +60,17 @@ The best fix for all four is the original 3D files or renders from whoever made 
 ## Checks
 
 TypeScript, ESLint and production build passed. 55 of 55 Playwright tests passed. All 324 routes and 1,244 images loaded. Reviewed on desktop and mobile; screenshots are in `artifacts/screenshots/`.
+
+## Update: AI edits with Codex, 29 December 2026
+
+The owner approved editing with Codex on the existing ChatGPT login. No API key and no paid service was used. This replaces the statement above that no image is AI-generated: **93 catalogue entries now use an AI-edited main picture** (92 files). They are listed in `data/edited-images.json` and marked `isAiVisualisation: true` in the manifest.
+
+- **Purpose:** remove the drawn black outline from interior profiles and the HIT badge from WE7 and B3, on the same studio backdrop as the rest of the catalogue.
+- **Input:** the original render, the technical cross-section where one exists, and one studio picture as a style reference.
+- **Shape check:** every result was compared with its original side by side, with an edge comparison as a guide. The 33 riskiest profiles were also enlarged at the cut end.
+- **Rejected:** LD27, LG27, LW27 (curved lip at the bottom simplified), LG21 and LM17 (small steps differ). They keep the relit original.
+- **Not done yet:** LG22, LW2, LW3, LW4, LW5 and KSZ6; the ChatGPT plan reached its limit. They also keep the relit original.
+- **Redrawn parts:** the corners of WE7 and B3 that the badge had covered. Please compare them with the real products.
+- Technical drawings and photographs were not touched.
+
+Files are 800 × 600 WebP. Project size: 28.7 MB with screenshots, 22.9 MB without. Vercel deployment output, calculated: 80.0 MB. 56 of 56 tests passed; all 324 routes and 1,244 images loaded.

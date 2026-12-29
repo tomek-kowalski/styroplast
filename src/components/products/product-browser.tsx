@@ -40,6 +40,7 @@ export function ProductBrowser({ products, types }: { products: ProductSummary[]
         <button type="button" aria-expanded={open} aria-controls="filtry" onClick={() => setOpen(!open)} className="btn btn-outline w-full lg:hidden"><SlidersHorizontal size={18} aria-hidden="true" />Filtry{active > 0 && ` (${active})`}</button>
         <form id="filtry" aria-label="Filtry produktów" onSubmit={(e) => e.preventDefault()} className={clsx("space-y-7 max-lg:pt-6 lg:sticky lg:top-34 lg:block lg:max-h-[calc(100dvh-9.5rem)] lg:overflow-y-auto lg:pr-3", !open && "hidden")}>
           <div><label htmlFor="f-query" className="field-label">Symbol lub nazwa</label><input id="f-query" type="search" className="field" placeholder="np. G12" value={f.query} onChange={(e) => set({ query: e.target.value })} /></div>
+          {limit && limit.max > limit.min && <PriceFilter key={resets} limit={limit} onApply={(price) => set({ price })} />}
           {types.length > 1 && (
             <fieldset><legend className="field-label">Rodzaj</legend>
               {[{ slug: "", name: "Wszystkie" }, ...types].map((t) => <Radio key={t.slug} name="type" checked={f.type === t.slug} onChange={() => set({ type: t.slug })} label={t.name} />)}
@@ -50,7 +51,6 @@ export function ProductBrowser({ products, types }: { products: ProductSummary[]
               {["", ...materials].map((m) => <Radio key={m} name="material" checked={f.material === m} onChange={() => set({ material: m })} label={m ? MATERIALS[m]! : "Dowolny"} />)}
             </fieldset>
           )}
-          {limit && limit.max > limit.min && <PriceFilter key={resets} limit={limit} onApply={(price) => set({ price })} />}
         </form>
       </div>
       <div>
