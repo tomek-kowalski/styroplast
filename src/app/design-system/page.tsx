@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta("System projektowy", "Tokeny i komponenty nowego serwisu Styroplast.", "/design-system");
 const COLORS = [
-  ["Żar", "--brand-zar", "#F16522", "Akcje i linia cięcia. Kolor z logo."], ["Żar ciemny", "--brand-zar-dark", "#B8430C", "Pomarańcz do tekstu na jasnym tle."], ["Grafit", "--brand-grafit", "#2F3334", "Tekst, nagłówek, tło wizualizacji produktów."], ["Grafit głęboki", "--brand-grafit-deep", "#212526", "Galeria i stany aktywne."],
+  ["Żar", "--brand-zar", "#F16522", "Akcje i linia cięcia. Kolor z logo."], ["Żar ciemny", "--brand-zar-dark", "#B8430C", "Pomarańcz do tekstu na jasnym tle."], ["Grafit", "--brand-grafit", "#2F3334", "Tekst i nagłówek strony."], ["Grafit głęboki", "--brand-grafit-deep", "#212526", "Galeria i stany aktywne."],
   ["Styropian", "--neutral-0", "#FFFFFF", "Główne tło."], ["Tynk", "--neutral-50", "#F3F4F3", "Spokojne sekcje."], ["Linia", "--neutral-200", "#DCDFDE", "Podziały."], ["Tekst drugorzędny", "--neutral-600", "#596163", "Opisy, 6,3:1 na bieli."], ["Hydrostyr", "--material-hydro", "#D3E4EE", "Tylko strefa przemysłowa. Kolor płyt XPS."],
 ] as const;
 const RATIOS = [["4:3", "Produkty, kategorie, realizacje"], ["3:2", "Elewacje"], ["4:5", "Wnętrza pionowe"], ["16:9", "Artykuły"]] as const;

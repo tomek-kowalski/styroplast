@@ -10,6 +10,7 @@ import type { SiteImage } from "../src/types";
 import type { ManifestEntry } from "./audit-images";
 import { buildCategoryCovers } from "./category-covers";
 import { buildGuideImages } from "./guide-images";
+import { treat } from "./studio";
 import { GENERATED, MANIFEST, pool, readJson, ROOT, writeJson } from "./lib";
 
 type BadgeResult = { buffer: Buffer; method: string; retouch: boolean };
@@ -66,7 +67,13 @@ async function main() {
     if (m.kind === "drawing") img = sharp(await img.flatten({ background: "#fff" }).png().toBuffer()).trim({ background: "#fff", threshold: 14 });
     const dest = path.join(ROOT, m.destination);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
-    const info = await img.resize({ width: m.maxWidth, withoutEnlargement: true }).webp({ quality: m.kind === "drawing" ? 90 : 80, effort: 4 }).toFile(dest);
+    img = img.resize({ width: m.maxWidth, withoutEnlargement: true });
+    if (m.owner && m.kind === "render" && m.category === "product") {
+      const done = await treat(await img.png().toBuffer());
+      m.studio = done.treatment;
+      img = sharp(done.buffer);
+    }
+    const info = await img.webp({ quality: m.kind === "drawing" ? 90 : 80, effort: 4 }).toFile(dest);
     m.status = m.aiPrompt ? "awaiting-ai-approval" : "processed";
     out[m.id] = { src: m.destination.replace(/^public/, ""), width: info.width, height: info.height, alt: m.alt, kind: m.kind, owner: m.owner };
   });

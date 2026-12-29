@@ -48,6 +48,8 @@ npm run content        # REST API of styroplast.pl, cached in .cache/source
 npm run images:audit   # reads WP_UPLOADS, writes the manifest
 npm run images:build   # Sharp processing into public/images
 npm run images:gallery # gallery photographs, list in data/gallery-sources.json
+npm run images:studio  # light studio look for product renders (no AI)
+npm run images:covers  # the eight category covers
 ```
 
 Run `npm run content` again after `images:audit` if the set of HIT products changed. The scripts only read from WordPress. Set `WP_UPLOADS` if the media library is not at `E:/xampp/htdocs/splast/wp-content/uploads/`.

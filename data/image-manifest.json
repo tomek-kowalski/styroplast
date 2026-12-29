@@ -2152,7 +2152,8 @@
     "owner": "listwa-wokolokienna-l1",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L1"
+    "alt": "Listwa wokółokienna L1",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l1-2",
@@ -2202,7 +2203,8 @@
     "owner": "zestaw-pilastrow-pz4",
     "note": null,
     "category": "product",
-    "alt": "Zestaw pilastrów PZ4"
+    "alt": "Zestaw pilastrów PZ4",
+    "studio": "studio"
   },
   {
     "id": "zestaw-pilastrow-pz3-1",
@@ -2227,7 +2229,8 @@
     "owner": "zestaw-pilastrow-pz3",
     "note": null,
     "category": "product",
-    "alt": "Zestaw pilastrów PZ3"
+    "alt": "Zestaw pilastrów PZ3",
+    "studio": "studio"
   },
   {
     "id": "zestaw-pilastrow-pz2-1",
@@ -2252,7 +2255,8 @@
     "owner": "zestaw-pilastrow-pz2",
     "note": null,
     "category": "product",
-    "alt": "Zestaw pilastrów PZ2"
+    "alt": "Zestaw pilastrów PZ2",
+    "studio": "studio"
   },
   {
     "id": "zestaw-pilastrow-pz1-1",
@@ -2277,7 +2281,8 @@
     "owner": "zestaw-pilastrow-pz1",
     "note": null,
     "category": "product",
-    "alt": "Zestaw pilastrów PZ1"
+    "alt": "Zestaw pilastrów PZ1",
+    "studio": "studio"
   },
   {
     "id": "listwa-scienna-plaska-wl7-1",
@@ -2307,7 +2312,8 @@
     "owner": "listwa-scienna-plaska-wl7",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska WL7"
+    "alt": "Listwa ścienna płaska WL7",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przypodlogowa-mdf-dd10-1",
@@ -2337,7 +2343,8 @@
     "owner": "listwa-przypodlogowa-mdf-dd10",
     "note": null,
     "category": "product",
-    "alt": "Listwa przypodłogowa MDF DD10"
+    "alt": "Listwa przypodłogowa MDF DD10",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przypodlogowa-mdf-dd4-1",
@@ -2367,7 +2374,8 @@
     "owner": "listwa-przypodlogowa-mdf-dd4",
     "note": null,
     "category": "product",
-    "alt": "Listwa przypodłogowa MDF DD4"
+    "alt": "Listwa przypodłogowa MDF DD4",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przypodlogowa-mdf-dd3-1",
@@ -2397,7 +2405,8 @@
     "owner": "listwa-przypodlogowa-mdf-dd3",
     "note": null,
     "category": "product",
-    "alt": "Listwa przypodłogowa MDF DD3"
+    "alt": "Listwa przypodłogowa MDF DD3",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld21-1",
@@ -2427,7 +2436,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld21",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD21"
+    "alt": "Listwa LED oświetlająca ścianę LD21",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld21-3",
@@ -2457,7 +2467,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld21",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD21 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD21 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld21-4",
@@ -2532,7 +2543,8 @@
     "owner": "deska-elewacyjna-18",
     "note": null,
     "category": "product",
-    "alt": "Deska elewacyjna 18"
+    "alt": "Deska elewacyjna 18",
+    "studio": "daylight"
   },
   {
     "id": "deska-elewacyjna-18-3",
@@ -2632,7 +2644,8 @@
     "owner": "deska-elewacyjna-155-slim",
     "note": null,
     "category": "product",
-    "alt": "Deska elewacyjna 15,5 SLIM"
+    "alt": "Deska elewacyjna 15,5 SLIM",
+    "studio": "daylight"
   },
   {
     "id": "nadokiennik-n6-1",
@@ -2657,7 +2670,8 @@
     "owner": "nadokiennik-n6",
     "note": null,
     "category": "product",
-    "alt": "Nadokiennik N6"
+    "alt": "Nadokiennik N6",
+    "studio": "studio"
   },
   {
     "id": "nadokiennik-n6-2",
@@ -2732,7 +2746,8 @@
     "owner": "nadokiennik-n5",
     "note": null,
     "category": "product",
-    "alt": "Nadokiennik N5"
+    "alt": "Nadokiennik N5",
+    "studio": "studio"
   },
   {
     "id": "nadokiennik-n5-2",
@@ -2807,7 +2822,8 @@
     "owner": "nadokiennik-n4",
     "note": null,
     "category": "product",
-    "alt": "Nadokiennik N4"
+    "alt": "Nadokiennik N4",
+    "studio": "studio"
   },
   {
     "id": "nadokiennik-n4-2",
@@ -2882,7 +2898,8 @@
     "owner": "nadokiennik-n3",
     "note": null,
     "category": "product",
-    "alt": "Nadokiennik N3"
+    "alt": "Nadokiennik N3",
+    "studio": "studio"
   },
   {
     "id": "nadokiennik-n3-2",
@@ -2957,7 +2974,8 @@
     "owner": "nadokiennik-n2",
     "note": null,
     "category": "product",
-    "alt": "Nadokiennik N2"
+    "alt": "Nadokiennik N2",
+    "studio": "studio"
   },
   {
     "id": "nadokiennik-n2-2",
@@ -3032,7 +3050,8 @@
     "owner": "podokiennik-p17",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P17"
+    "alt": "Podokiennik P17",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p17-2",
@@ -3107,7 +3126,8 @@
     "owner": "podokiennik-p16",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P16"
+    "alt": "Podokiennik P16",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p16-2",
@@ -3182,7 +3202,8 @@
     "owner": "podokiennik-p15",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P15"
+    "alt": "Podokiennik P15",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p15-2",
@@ -3257,7 +3278,8 @@
     "owner": "podokiennik-p14",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P14"
+    "alt": "Podokiennik P14",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p14-2",
@@ -3332,7 +3354,8 @@
     "owner": "podokiennik-p13",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P13"
+    "alt": "Podokiennik P13",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p13-2",
@@ -3407,7 +3430,8 @@
     "owner": "podokiennik-p12",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P12"
+    "alt": "Podokiennik P12",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p12-2",
@@ -3482,7 +3506,8 @@
     "owner": "podokiennik-p11",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P11"
+    "alt": "Podokiennik P11",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p11-2",
@@ -3557,7 +3582,8 @@
     "owner": "podokiennik-p10",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P10"
+    "alt": "Podokiennik P10",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p10-2",
@@ -3632,7 +3658,8 @@
     "owner": "podokiennik-p9",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P9"
+    "alt": "Podokiennik P9",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p9-2",
@@ -3707,7 +3734,8 @@
     "owner": "podokiennik-p8",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P8"
+    "alt": "Podokiennik P8",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p8-2",
@@ -3782,7 +3810,8 @@
     "owner": "podokiennik-p7",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P7"
+    "alt": "Podokiennik P7",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p7-2",
@@ -3857,7 +3886,8 @@
     "owner": "podokiennik-p6",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P6"
+    "alt": "Podokiennik P6",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p6-2",
@@ -3932,7 +3962,8 @@
     "owner": "podokiennik-p5",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P5"
+    "alt": "Podokiennik P5",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p5-2",
@@ -4007,7 +4038,8 @@
     "owner": "podokiennik-p4",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P4"
+    "alt": "Podokiennik P4",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p4-2",
@@ -4082,7 +4114,8 @@
     "owner": "podokiennik-p3",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P3"
+    "alt": "Podokiennik P3",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p3-2",
@@ -4157,7 +4190,8 @@
     "owner": "podokiennik-p2",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P2"
+    "alt": "Podokiennik P2",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p2-2",
@@ -4237,7 +4271,8 @@
     "owner": "listwa-scienna-plaska-wl1",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska WL1"
+    "alt": "Listwa ścienna płaska WL1",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg30-1",
@@ -4267,7 +4302,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg30",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG30"
+    "alt": "Listwa LED oświetlająca sufit LG30",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg30-3",
@@ -4297,7 +4333,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg30",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG30 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG30 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg30-4",
@@ -4352,7 +4389,8 @@
     "owner": "listwa-maskujaca-karnisz-lk2",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK2"
+    "alt": "Listwa maskująca karnisz LK2",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk2-3",
@@ -4382,7 +4420,8 @@
     "owner": "listwa-maskujaca-karnisz-lk2",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK2 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK2 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk2-4",
@@ -4432,7 +4471,8 @@
     "owner": "listwa-wokolokienna-l31",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L31"
+    "alt": "Listwa wokółokienna L31",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l31-2",
@@ -4482,7 +4522,8 @@
     "owner": "listwa-wokolokienna-l30",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L30"
+    "alt": "Listwa wokółokienna L30",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l30-2",
@@ -4532,7 +4573,8 @@
     "owner": "listwa-wokolokienna-l29",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L29"
+    "alt": "Listwa wokółokienna L29",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l29-2",
@@ -4582,7 +4624,8 @@
     "owner": "listwa-wokolokienna-l28",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L28"
+    "alt": "Listwa wokółokienna L28",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l28-2",
@@ -4632,7 +4675,8 @@
     "owner": "listwa-wokolokienna-l27",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L27"
+    "alt": "Listwa wokółokienna L27",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l27-2",
@@ -4682,7 +4726,8 @@
     "owner": "listwa-wokolokienna-l26",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L26"
+    "alt": "Listwa wokółokienna L26",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l26-2",
@@ -4732,7 +4777,8 @@
     "owner": "listwa-wokolokienna-l25",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L25"
+    "alt": "Listwa wokółokienna L25",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l25-2",
@@ -4782,7 +4828,8 @@
     "owner": "listwa-wokolokienna-l24",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L24"
+    "alt": "Listwa wokółokienna L24",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l24-2",
@@ -4832,7 +4879,8 @@
     "owner": "listwa-wokolokienna-l23",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L23"
+    "alt": "Listwa wokółokienna L23",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l23-2",
@@ -4882,7 +4930,8 @@
     "owner": "listwa-wokolokienna-l22",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L22"
+    "alt": "Listwa wokółokienna L22",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l22-2",
@@ -4932,7 +4981,8 @@
     "owner": "listwa-wokolokienna-l21",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L21"
+    "alt": "Listwa wokółokienna L21",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l21-2",
@@ -4982,7 +5032,8 @@
     "owner": "listwa-wokolokienna-l20",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L20"
+    "alt": "Listwa wokółokienna L20",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l20-2",
@@ -5032,7 +5083,8 @@
     "owner": "listwa-wokolokienna-l19",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L19"
+    "alt": "Listwa wokółokienna L19",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l19-2",
@@ -5082,7 +5134,8 @@
     "owner": "listwa-wokolokienna-l18",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L18"
+    "alt": "Listwa wokółokienna L18",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l18-2",
@@ -5132,7 +5185,8 @@
     "owner": "listwa-wokolokienna-l17",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L17"
+    "alt": "Listwa wokółokienna L17",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l17-2",
@@ -5182,7 +5236,8 @@
     "owner": "listwa-wokolokienna-l16",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L16"
+    "alt": "Listwa wokółokienna L16",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l16-2",
@@ -5232,7 +5287,8 @@
     "owner": "listwa-wokolokienna-l15",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L15"
+    "alt": "Listwa wokółokienna L15",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l15-2",
@@ -5282,7 +5338,8 @@
     "owner": "listwa-wokolokienna-l14",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L14"
+    "alt": "Listwa wokółokienna L14",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l14-2",
@@ -5332,7 +5389,8 @@
     "owner": "listwa-wokolokienna-l13",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L13"
+    "alt": "Listwa wokółokienna L13",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l13-2",
@@ -5382,7 +5440,8 @@
     "owner": "listwa-wokolokienna-l12",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L12"
+    "alt": "Listwa wokółokienna L12",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l12-2",
@@ -5432,7 +5491,8 @@
     "owner": "listwa-wokolokienna-l11",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L11"
+    "alt": "Listwa wokółokienna L11",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l11-2",
@@ -5482,7 +5542,8 @@
     "owner": "listwa-wokolokienna-l10",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L10"
+    "alt": "Listwa wokółokienna L10",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l10-2",
@@ -5532,7 +5593,8 @@
     "owner": "listwa-wokolokienna-l9",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L9"
+    "alt": "Listwa wokółokienna L9",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l9-2",
@@ -5582,7 +5644,8 @@
     "owner": "listwa-wokolokienna-l8",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L8"
+    "alt": "Listwa wokółokienna L8",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l8-2",
@@ -5632,7 +5695,8 @@
     "owner": "listwa-wokolokienna-l7",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L7"
+    "alt": "Listwa wokółokienna L7",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l7-2",
@@ -5682,7 +5746,8 @@
     "owner": "listwa-wokolokienna-l6",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L6"
+    "alt": "Listwa wokółokienna L6",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l6-2",
@@ -5732,7 +5797,8 @@
     "owner": "listwa-wokolokienna-l5",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L5"
+    "alt": "Listwa wokółokienna L5",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l5-2",
@@ -5782,7 +5848,8 @@
     "owner": "listwa-wokolokienna-l4",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L4"
+    "alt": "Listwa wokółokienna L4",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l4-2",
@@ -5832,7 +5899,8 @@
     "owner": "listwa-wokolokienna-l3",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L3"
+    "alt": "Listwa wokółokienna L3",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l3-2",
@@ -5882,7 +5950,8 @@
     "owner": "listwa-wokolokienna-l2",
     "note": null,
     "category": "product",
-    "alt": "Listwa wokółokienna L2"
+    "alt": "Listwa wokółokienna L2",
+    "studio": "studio"
   },
   {
     "id": "listwa-wokolokienna-l2-2",
@@ -5937,7 +6006,8 @@
     "owner": "listwa-maskujaca-karnisz-lk32",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK32 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK32 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk32-2",
@@ -5967,7 +6037,8 @@
     "owner": "listwa-maskujaca-karnisz-lk32",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK32 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK32 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk32-3",
@@ -6022,7 +6093,8 @@
     "owner": "listwa-maskujaca-karnisz-lk31",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK31"
+    "alt": "Listwa maskująca karnisz LK31",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk31-3",
@@ -6052,7 +6124,8 @@
     "owner": "listwa-maskujaca-karnisz-lk31",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK31 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK31 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk31-4",
@@ -6107,7 +6180,8 @@
     "owner": "listwa-maskujaca-karnisz-lk29",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK29"
+    "alt": "Listwa maskująca karnisz LK29",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk29-3",
@@ -6137,7 +6211,8 @@
     "owner": "listwa-maskujaca-karnisz-lk29",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK29 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK29 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk29-4",
@@ -6162,7 +6237,8 @@
     "owner": "listwa-maskujaca-karnisz-lk29",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK29"
+    "alt": "Listwa maskująca karnisz LK29",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk29-5",
@@ -6217,7 +6293,8 @@
     "owner": "listwa-maskujaca-karnisz-lk28",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK28"
+    "alt": "Listwa maskująca karnisz LK28",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk28-3",
@@ -6247,7 +6324,8 @@
     "owner": "listwa-maskujaca-karnisz-lk28",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK28 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK28 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk28-4",
@@ -6302,7 +6380,8 @@
     "owner": "listwa-maskujaca-karnisz-lk27",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK27"
+    "alt": "Listwa maskująca karnisz LK27",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk27-3",
@@ -6332,7 +6411,8 @@
     "owner": "listwa-maskujaca-karnisz-lk27",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK27 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK27 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk27-4",
@@ -6387,7 +6467,8 @@
     "owner": "listwa-maskujaca-karnisz-lk26",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK26"
+    "alt": "Listwa maskująca karnisz LK26",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk26-3",
@@ -6417,7 +6498,8 @@
     "owner": "listwa-maskujaca-karnisz-lk26",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK26 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK26 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk26-4",
@@ -6472,7 +6554,8 @@
     "owner": "listwa-maskujaca-karnisz-lk25",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK25"
+    "alt": "Listwa maskująca karnisz LK25",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk25-3",
@@ -6502,7 +6585,8 @@
     "owner": "listwa-maskujaca-karnisz-lk25",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK25 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK25 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk25-4",
@@ -6557,7 +6641,8 @@
     "owner": "listwa-maskujaca-karnisz-lk24",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK24"
+    "alt": "Listwa maskująca karnisz LK24",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk24-3",
@@ -6587,7 +6672,8 @@
     "owner": "listwa-maskujaca-karnisz-lk24",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK24 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK24 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk24-4",
@@ -6642,7 +6728,8 @@
     "owner": "listwa-maskujaca-karnisz-lk23",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK23"
+    "alt": "Listwa maskująca karnisz LK23",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk23-3",
@@ -6672,7 +6759,8 @@
     "owner": "listwa-maskujaca-karnisz-lk23",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK23 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK23 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk23-4",
@@ -6727,7 +6815,8 @@
     "owner": "listwa-maskujaca-karnisz-lk22",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK22"
+    "alt": "Listwa maskująca karnisz LK22",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk22-3",
@@ -6757,7 +6846,8 @@
     "owner": "listwa-maskujaca-karnisz-lk22",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK22 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK22 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk22-4",
@@ -6812,7 +6902,8 @@
     "owner": "listwa-maskujaca-karnisz-lk21",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK21"
+    "alt": "Listwa maskująca karnisz LK21",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk21-3",
@@ -6842,7 +6933,8 @@
     "owner": "listwa-maskujaca-karnisz-lk21",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK21 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK21 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk21-4",
@@ -6897,7 +6989,8 @@
     "owner": "listwa-maskujaca-karnisz-lk20",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK20"
+    "alt": "Listwa maskująca karnisz LK20",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk20-3",
@@ -6927,7 +7020,8 @@
     "owner": "listwa-maskujaca-karnisz-lk20",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK20 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK20 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk20-4",
@@ -6982,7 +7076,8 @@
     "owner": "listwa-maskujaca-karnisz-lk19",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK19"
+    "alt": "Listwa maskująca karnisz LK19",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk19-3",
@@ -7012,7 +7107,8 @@
     "owner": "listwa-maskujaca-karnisz-lk19",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK19 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK19 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk19-4",
@@ -7067,7 +7163,8 @@
     "owner": "listwa-maskujaca-karnisz-lk10",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK10"
+    "alt": "Listwa maskująca karnisz LK10",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk10-3",
@@ -7097,7 +7194,8 @@
     "owner": "listwa-maskujaca-karnisz-lk10",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK10 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK10 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk10-4",
@@ -7152,7 +7250,8 @@
     "owner": "listwa-maskujaca-karnisz-lk8",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK8"
+    "alt": "Listwa maskująca karnisz LK8",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk8-3",
@@ -7182,7 +7281,8 @@
     "owner": "listwa-maskujaca-karnisz-lk8",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK8 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK8 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk8-4",
@@ -7237,7 +7337,8 @@
     "owner": "listwa-maskujaca-karnisz-lk7",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK7"
+    "alt": "Listwa maskująca karnisz LK7",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk7-3",
@@ -7267,7 +7368,8 @@
     "owner": "listwa-maskujaca-karnisz-lk7",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK7 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK7 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk7-4",
@@ -7322,7 +7424,8 @@
     "owner": "listwa-maskujaca-karnisz-lk6",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK6"
+    "alt": "Listwa maskująca karnisz LK6",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk6-3",
@@ -7352,7 +7455,8 @@
     "owner": "listwa-maskujaca-karnisz-lk6",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK6 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK6 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk6-4",
@@ -7407,7 +7511,8 @@
     "owner": "listwa-maskujaca-karnisz-lk5",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK5"
+    "alt": "Listwa maskująca karnisz LK5",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk5-3",
@@ -7437,7 +7542,8 @@
     "owner": "listwa-maskujaca-karnisz-lk5",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK5 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK5 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk5-4",
@@ -7492,7 +7598,8 @@
     "owner": "listwa-maskujaca-karnisz-lk4",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK4"
+    "alt": "Listwa maskująca karnisz LK4",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk4-3",
@@ -7522,7 +7629,8 @@
     "owner": "listwa-maskujaca-karnisz-lk4",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK4 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK4 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk4-4",
@@ -7577,7 +7685,8 @@
     "owner": "listwa-maskujaca-karnisz-lk3",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK3"
+    "alt": "Listwa maskująca karnisz LK3",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk3-3",
@@ -7607,7 +7716,8 @@
     "owner": "listwa-maskujaca-karnisz-lk3",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK3 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK3 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk3-4",
@@ -7662,7 +7772,8 @@
     "owner": "listwa-maskujaca-karnisz-lk1",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK1"
+    "alt": "Listwa maskująca karnisz LK1",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk1-3",
@@ -7692,7 +7803,8 @@
     "owner": "listwa-maskujaca-karnisz-lk1",
     "note": null,
     "category": "product",
-    "alt": "Listwa maskująca karnisz LK1 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa maskująca karnisz LK1 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-maskujaca-karnisz-lk1-4",
@@ -7747,7 +7859,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld31",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD31"
+    "alt": "Listwa LED oświetlająca ścianę LD31",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld31-3",
@@ -7777,7 +7890,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld31",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD31 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD31 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld31-4",
@@ -7832,7 +7946,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld30",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD30"
+    "alt": "Listwa LED oświetlająca ścianę LD30",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld30-3",
@@ -7862,7 +7977,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld30",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD30 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD30 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld30-4",
@@ -7917,7 +8033,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld28",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD28"
+    "alt": "Listwa LED oświetlająca ścianę LD28",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld28-3",
@@ -7947,7 +8064,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld28",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD28 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD28 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld28-4",
@@ -7977,7 +8095,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld28",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD28 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD28 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld28-5",
@@ -8032,7 +8151,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld27",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD27"
+    "alt": "Listwa LED oświetlająca ścianę LD27",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld27-3",
@@ -8062,7 +8182,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld27",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD27 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD27 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld27-4",
@@ -8117,7 +8238,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld26",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD26"
+    "alt": "Listwa LED oświetlająca ścianę LD26",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld26-3",
@@ -8147,7 +8269,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld26",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD26 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD26 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld26-4",
@@ -8202,7 +8325,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld25",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD25"
+    "alt": "Listwa LED oświetlająca ścianę LD25",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld25-3",
@@ -8232,7 +8356,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld25",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD25 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD25 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld25-4",
@@ -8287,7 +8412,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld24",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD24"
+    "alt": "Listwa LED oświetlająca ścianę LD24",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld24-3",
@@ -8317,7 +8443,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld24",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD24 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD24 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld24-4",
@@ -8372,7 +8499,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld23",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD23"
+    "alt": "Listwa LED oświetlająca ścianę LD23",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld23-3",
@@ -8402,7 +8530,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld23",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD23 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD23 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld23-4",
@@ -8457,7 +8586,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld22",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD22"
+    "alt": "Listwa LED oświetlająca ścianę LD22",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld22-3",
@@ -8487,7 +8617,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld22",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD22 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD22 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld22-4",
@@ -8542,7 +8673,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld20",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD20"
+    "alt": "Listwa LED oświetlająca ścianę LD20",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld20-3",
@@ -8572,7 +8704,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld20",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD20 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD20 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld20-4",
@@ -8627,7 +8760,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld19",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD19"
+    "alt": "Listwa LED oświetlająca ścianę LD19",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld19-3",
@@ -8657,7 +8791,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld19",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD19 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD19 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld19-4",
@@ -8712,7 +8847,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld10",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD10"
+    "alt": "Listwa LED oświetlająca ścianę LD10",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld10-3",
@@ -8742,7 +8878,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld10",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD10 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD10 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld10-4",
@@ -8797,7 +8934,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld8",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD8"
+    "alt": "Listwa LED oświetlająca ścianę LD8",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld8-3",
@@ -8827,7 +8965,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld8",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD8 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD8 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld8-4",
@@ -8882,7 +9021,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld7",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD7"
+    "alt": "Listwa LED oświetlająca ścianę LD7",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld7-3",
@@ -8912,7 +9052,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld7",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD7 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD7 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld7-4",
@@ -8967,7 +9108,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld6",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD6"
+    "alt": "Listwa LED oświetlająca ścianę LD6",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld6-3",
@@ -8997,7 +9139,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld6",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD6 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD6 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld6-4",
@@ -9052,7 +9195,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld5",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD5"
+    "alt": "Listwa LED oświetlająca ścianę LD5",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld5-3",
@@ -9082,7 +9226,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld5",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD5 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD5 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld5-4",
@@ -9137,7 +9282,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld4",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD4"
+    "alt": "Listwa LED oświetlająca ścianę LD4",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld4-3",
@@ -9167,7 +9313,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld4",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD4 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD4 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld4-4",
@@ -9222,7 +9369,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld3",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD3"
+    "alt": "Listwa LED oświetlająca ścianę LD3",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld3-3",
@@ -9252,7 +9400,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld3",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD3 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD3 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld3-4",
@@ -9307,7 +9456,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld2",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD2"
+    "alt": "Listwa LED oświetlająca ścianę LD2",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld2-3",
@@ -9337,7 +9487,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld2",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD2 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD2 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld2-4",
@@ -9392,7 +9543,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld1",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD1"
+    "alt": "Listwa LED oświetlająca ścianę LD1",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld1-3",
@@ -9422,7 +9574,8 @@
     "owner": "listwa-led-oswietlajaca-sciane-ld1",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca ścianę LD1 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca ścianę LD1 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sciane-ld1-4",
@@ -9477,7 +9630,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg31",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG31"
+    "alt": "Listwa LED oświetlająca sufit LG31",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg31-3",
@@ -9507,7 +9661,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg31",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG31 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG31 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg31-4",
@@ -9562,7 +9717,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg28",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG28"
+    "alt": "Listwa LED oświetlająca sufit LG28",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg28-3",
@@ -9592,7 +9748,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg28",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG28 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG28 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg28-4",
@@ -9647,7 +9804,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg27",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG27"
+    "alt": "Listwa LED oświetlająca sufit LG27",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg27-3",
@@ -9677,7 +9835,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg27",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG27 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG27 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg27-4",
@@ -9732,7 +9891,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg26",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG26"
+    "alt": "Listwa LED oświetlająca sufit LG26",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg26-3",
@@ -9762,7 +9922,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg26",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG26 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG26 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg26-4",
@@ -9817,7 +9978,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg25",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG25"
+    "alt": "Listwa LED oświetlająca sufit LG25",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg25-3",
@@ -9847,7 +10009,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg25",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG25 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG25 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg25-4",
@@ -9902,7 +10065,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg24",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG24"
+    "alt": "Listwa LED oświetlająca sufit LG24",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg24-3",
@@ -9932,7 +10096,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg24",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG24 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG24 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg24-4",
@@ -9987,7 +10152,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg23",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG23"
+    "alt": "Listwa LED oświetlająca sufit LG23",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg23-3",
@@ -10017,7 +10183,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg23",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG23 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG23 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg23-4",
@@ -10072,7 +10239,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg22",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG22"
+    "alt": "Listwa LED oświetlająca sufit LG22",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg22-3",
@@ -10102,7 +10270,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg22",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG22 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG22 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg22-4",
@@ -10157,7 +10326,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg21",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG21"
+    "alt": "Listwa LED oświetlająca sufit LG21",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg21-3",
@@ -10187,7 +10357,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg21",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG21 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG21 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg21-4",
@@ -10242,7 +10413,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg20",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG20"
+    "alt": "Listwa LED oświetlająca sufit LG20",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg20-3",
@@ -10272,7 +10444,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg20",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG20 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG20 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg20-4",
@@ -10327,7 +10500,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg19",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG19"
+    "alt": "Listwa LED oświetlająca sufit LG19",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg19-3",
@@ -10357,7 +10531,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg19",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG19 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG19 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg19-4",
@@ -10412,7 +10587,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg10",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG10"
+    "alt": "Listwa LED oświetlająca sufit LG10",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg10-3",
@@ -10442,7 +10618,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg10",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG10 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG10 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg10-4",
@@ -10497,7 +10674,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg8",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG8"
+    "alt": "Listwa LED oświetlająca sufit LG8",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg8-3",
@@ -10527,7 +10705,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg8",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG8 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG8 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg8-4",
@@ -10582,7 +10761,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg7",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG7"
+    "alt": "Listwa LED oświetlająca sufit LG7",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg7-3",
@@ -10612,7 +10792,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg7",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG7 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG7 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg7-4",
@@ -10667,7 +10848,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg6",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG6"
+    "alt": "Listwa LED oświetlająca sufit LG6",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg6-3",
@@ -10697,7 +10879,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg6",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG6 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG6 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg6-4",
@@ -10752,7 +10935,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg5",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG5"
+    "alt": "Listwa LED oświetlająca sufit LG5",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg5-2",
@@ -10782,7 +10966,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg5",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG5 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG5 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg5-4",
@@ -10837,7 +11022,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg4",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG4"
+    "alt": "Listwa LED oświetlająca sufit LG4",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg4-3",
@@ -10867,7 +11053,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg4",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG4 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG4 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg4-4",
@@ -10922,7 +11109,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg3",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG3"
+    "alt": "Listwa LED oświetlająca sufit LG3",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg3-3",
@@ -10952,7 +11140,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg3",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG3 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG3 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg3-4",
@@ -11007,7 +11196,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg2",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG2"
+    "alt": "Listwa LED oświetlająca sufit LG2",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg2-3",
@@ -11037,7 +11227,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg2",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG2 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG2 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg2-4",
@@ -11092,7 +11283,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg1",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG1"
+    "alt": "Listwa LED oświetlająca sufit LG1",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg1-3",
@@ -11122,7 +11314,8 @@
     "owner": "listwa-led-oswietlajaca-sufit-lg1",
     "note": null,
     "category": "product",
-    "alt": "Listwa LED oświetlająca sufit LG1 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa LED oświetlająca sufit LG1 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-led-oswietlajaca-sufit-lg1-4",
@@ -11272,7 +11465,8 @@
     "owner": "ozdoba-walentynkowa-ozd9",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba walentynkowa OZD9"
+    "alt": "Ozdoba walentynkowa OZD9",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-walentynkowa-ozd8-1",
@@ -11297,7 +11491,8 @@
     "owner": "ozdoba-walentynkowa-ozd8",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba walentynkowa OZD8"
+    "alt": "Ozdoba walentynkowa OZD8",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-bozonarodzeniowa-ozd12-1",
@@ -11322,7 +11517,8 @@
     "owner": "ozdoba-bozonarodzeniowa-ozd12",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba bożonarodzeniowa OZD12"
+    "alt": "Ozdoba bożonarodzeniowa OZD12",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-bozonarodzeniowa-ozd6-1",
@@ -11347,7 +11543,8 @@
     "owner": "ozdoba-bozonarodzeniowa-ozd6",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba bożonarodzeniowa OZD6"
+    "alt": "Ozdoba bożonarodzeniowa OZD6",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-bozonarodzeniowa-ozd4-1",
@@ -11372,7 +11569,8 @@
     "owner": "ozdoba-bozonarodzeniowa-ozd4",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba bożonarodzeniowa OZD4"
+    "alt": "Ozdoba bożonarodzeniowa OZD4",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-bozonarodzeniowa-ozd3-1",
@@ -11397,7 +11595,8 @@
     "owner": "ozdoba-bozonarodzeniowa-ozd3",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba bożonarodzeniowa OZD3"
+    "alt": "Ozdoba bożonarodzeniowa OZD3",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-komunijna-ozd11-1",
@@ -11422,7 +11621,8 @@
     "owner": "ozdoba-komunijna-ozd11",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba komunijna OZD11"
+    "alt": "Ozdoba komunijna OZD11",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-komunijna-ozd10-1",
@@ -11447,7 +11647,8 @@
     "owner": "ozdoba-komunijna-ozd10",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba komunijna OZD10"
+    "alt": "Ozdoba komunijna OZD10",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-komunijna-ozd5-1",
@@ -11472,7 +11673,8 @@
     "owner": "ozdoba-komunijna-ozd5",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba komunijna OZD5"
+    "alt": "Ozdoba komunijna OZD5",
+    "studio": "studio"
   },
   {
     "id": "litery-ozd2-1",
@@ -11497,7 +11699,8 @@
     "owner": "litery-ozd2",
     "note": null,
     "category": "product",
-    "alt": "Litery OZD2"
+    "alt": "Litery OZD2",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-wielkanocna-ozd13-1",
@@ -11522,7 +11725,8 @@
     "owner": "ozdoba-wielkanocna-ozd13",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba wielkanocna OZD13"
+    "alt": "Ozdoba wielkanocna OZD13",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-wielkanocna-ozd7-1",
@@ -11547,7 +11751,8 @@
     "owner": "ozdoba-wielkanocna-ozd7",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba wielkanocna OZD7"
+    "alt": "Ozdoba wielkanocna OZD7",
+    "studio": "studio"
   },
   {
     "id": "ozdoba-wielkanocna-ozd1-1",
@@ -11572,7 +11777,8 @@
     "owner": "ozdoba-wielkanocna-ozd1",
     "note": null,
     "category": "product",
-    "alt": "Ozdoba wielkanocna OZD1"
+    "alt": "Ozdoba wielkanocna OZD1",
+    "studio": "studio"
   },
   {
     "id": "ksztaltka-styropianowa-ksz6-1",
@@ -11597,7 +11803,8 @@
     "owner": "ksztaltka-styropianowa-ksz6",
     "note": null,
     "category": "product",
-    "alt": "Kształtka styropianowa KSZ6"
+    "alt": "Kształtka styropianowa KSZ6",
+    "studio": "studio"
   },
   {
     "id": "ksztaltka-styropianowa-ksz5-1",
@@ -11622,7 +11829,8 @@
     "owner": "ksztaltka-styropianowa-ksz5",
     "note": null,
     "category": "product",
-    "alt": "Kształtka styropianowa KSZ5"
+    "alt": "Kształtka styropianowa KSZ5",
+    "studio": "studio"
   },
   {
     "id": "ksztaltka-styropianowa-ksz4-1",
@@ -11647,7 +11855,8 @@
     "owner": "ksztaltka-styropianowa-ksz4",
     "note": null,
     "category": "product",
-    "alt": "Kształtka styropianowa KSZ4"
+    "alt": "Kształtka styropianowa KSZ4",
+    "studio": "studio"
   },
   {
     "id": "ksztaltka-styropianowa-ksz3-1",
@@ -11672,7 +11881,8 @@
     "owner": "ksztaltka-styropianowa-ksz3",
     "note": null,
     "category": "product",
-    "alt": "Kształtka styropianowa KSZ3"
+    "alt": "Kształtka styropianowa KSZ3",
+    "studio": "studio"
   },
   {
     "id": "ksztaltka-styropianowa-ksz2-1",
@@ -11697,7 +11907,8 @@
     "owner": "ksztaltka-styropianowa-ksz2",
     "note": null,
     "category": "product",
-    "alt": "Kształtka styropianowa KSZ2"
+    "alt": "Kształtka styropianowa KSZ2",
+    "studio": "studio"
   },
   {
     "id": "ksztaltka-styropianowa-ksz1-1",
@@ -11722,7 +11933,8 @@
     "owner": "ksztaltka-styropianowa-ksz1",
     "note": null,
     "category": "product",
-    "alt": "Kształtka styropianowa KSZ1"
+    "alt": "Kształtka styropianowa KSZ1",
+    "studio": "studio"
   },
   {
     "id": "otulina-izolacyjna-ot3-1",
@@ -11747,7 +11959,8 @@
     "owner": "otulina-izolacyjna-ot3",
     "note": null,
     "category": "product",
-    "alt": "Otulina izolacyjna OT3"
+    "alt": "Otulina izolacyjna OT3",
+    "studio": "studio"
   },
   {
     "id": "otulina-izolacyjna-ot3-2",
@@ -11822,7 +12035,8 @@
     "owner": "otulina-izolacyjna-ot2",
     "note": null,
     "category": "product",
-    "alt": "Otulina izolacyjna OT2"
+    "alt": "Otulina izolacyjna OT2",
+    "studio": "studio"
   },
   {
     "id": "otulina-izolacyjna-ot2-2",
@@ -11897,7 +12111,8 @@
     "owner": "otulina-izolacyjna-ot1",
     "note": null,
     "category": "product",
-    "alt": "Otulina izolacyjna OT1"
+    "alt": "Otulina izolacyjna OT1",
+    "studio": "studio"
   },
   {
     "id": "otulina-izolacyjna-ot1-2",
@@ -11972,7 +12187,8 @@
     "owner": "trzon-pilastra-pt4",
     "note": null,
     "category": "product",
-    "alt": "Trzon pilastra PT4"
+    "alt": "Trzon pilastra PT4",
+    "studio": "studio"
   },
   {
     "id": "trzon-pilastra-pt4-2",
@@ -12022,7 +12238,8 @@
     "owner": "trzon-pilastra-pt3",
     "note": null,
     "category": "product",
-    "alt": "Trzon pilastra PT3"
+    "alt": "Trzon pilastra PT3",
+    "studio": "studio"
   },
   {
     "id": "trzon-pilastra-pt3-2",
@@ -12072,7 +12289,8 @@
     "owner": "trzon-pilastra-pt2",
     "note": null,
     "category": "product",
-    "alt": "Trzon pilastra PT2"
+    "alt": "Trzon pilastra PT2",
+    "studio": "studio"
   },
   {
     "id": "trzon-pilastra-pt2-2",
@@ -12122,7 +12340,8 @@
     "owner": "trzon-pilastra-pt1",
     "note": null,
     "category": "product",
-    "alt": "Trzon pilastra PT1"
+    "alt": "Trzon pilastra PT1",
+    "studio": "studio"
   },
   {
     "id": "trzon-pilastra-pt1-2",
@@ -12172,7 +12391,8 @@
     "owner": "glowica-pilastra-pg4",
     "note": null,
     "category": "product",
-    "alt": "Głowica pilastra PG4"
+    "alt": "Głowica pilastra PG4",
+    "studio": "studio"
   },
   {
     "id": "glowica-pilastra-pg4-2",
@@ -12222,7 +12442,8 @@
     "owner": "glowica-pilastra-pg3",
     "note": null,
     "category": "product",
-    "alt": "Głowica pilastra PG3"
+    "alt": "Głowica pilastra PG3",
+    "studio": "studio"
   },
   {
     "id": "glowica-pilastra-pg3-2",
@@ -12272,7 +12493,8 @@
     "owner": "glowica-pilastra-pg2",
     "note": null,
     "category": "product",
-    "alt": "Głowica pilastra PG2"
+    "alt": "Głowica pilastra PG2",
+    "studio": "studio"
   },
   {
     "id": "glowica-pilastra-pg2-2",
@@ -12322,7 +12544,8 @@
     "owner": "glowica-pilastra-pg1",
     "note": null,
     "category": "product",
-    "alt": "Głowica pilastra PG1"
+    "alt": "Głowica pilastra PG1",
+    "studio": "studio"
   },
   {
     "id": "glowica-pilastra-pg1-2",
@@ -12372,7 +12595,8 @@
     "owner": "baza-pilastra-pd4",
     "note": null,
     "category": "product",
-    "alt": "Baza pilastra PD4"
+    "alt": "Baza pilastra PD4",
+    "studio": "studio"
   },
   {
     "id": "baza-pilastra-pd4-2",
@@ -12422,7 +12646,8 @@
     "owner": "baza-pilastra-pd3",
     "note": null,
     "category": "product",
-    "alt": "Baza pilastra PD3"
+    "alt": "Baza pilastra PD3",
+    "studio": "studio"
   },
   {
     "id": "baza-pilastra-pd3-2",
@@ -12472,7 +12697,8 @@
     "owner": "baza-pilastra-pd2",
     "note": null,
     "category": "product",
-    "alt": "Baza pilastra PD2"
+    "alt": "Baza pilastra PD2",
+    "studio": "studio"
   },
   {
     "id": "baza-pilastra-pd2-2",
@@ -12522,7 +12748,8 @@
     "owner": "baza-pilastra-pd1",
     "note": null,
     "category": "product",
-    "alt": "Baza pilastra PD1"
+    "alt": "Baza pilastra PD1",
+    "studio": "studio"
   },
   {
     "id": "baza-pilastra-pd1-2",
@@ -12572,7 +12799,8 @@
     "owner": "wspornik-we7",
     "note": "HIT badge overlaps the product. Queue for retouching.",
     "category": "product",
-    "alt": "Wspornik WE7"
+    "alt": "Wspornik WE7",
+    "studio": "studio"
   },
   {
     "id": "wspornik-we6-1",
@@ -12597,7 +12825,8 @@
     "owner": "wspornik-we6",
     "note": null,
     "category": "product",
-    "alt": "Wspornik WE6"
+    "alt": "Wspornik WE6",
+    "studio": "studio"
   },
   {
     "id": "wspornik-we5-1",
@@ -12622,7 +12851,8 @@
     "owner": "wspornik-we5",
     "note": null,
     "category": "product",
-    "alt": "Wspornik WE5"
+    "alt": "Wspornik WE5",
+    "studio": "studio"
   },
   {
     "id": "wspornik-we4-1",
@@ -12647,7 +12877,8 @@
     "owner": "wspornik-we4",
     "note": null,
     "category": "product",
-    "alt": "Wspornik WE4"
+    "alt": "Wspornik WE4",
+    "studio": "studio"
   },
   {
     "id": "wspornik-we3-1",
@@ -12672,7 +12903,8 @@
     "owner": "wspornik-we3",
     "note": null,
     "category": "product",
-    "alt": "Wspornik WE3"
+    "alt": "Wspornik WE3",
+    "studio": "studio"
   },
   {
     "id": "wspornik-we2-1",
@@ -12697,7 +12929,8 @@
     "owner": "wspornik-we2",
     "note": null,
     "category": "product",
-    "alt": "Wspornik WE2"
+    "alt": "Wspornik WE2",
+    "studio": "studio"
   },
   {
     "id": "wspornik-we1-1",
@@ -12722,7 +12955,8 @@
     "owner": "wspornik-we1",
     "note": null,
     "category": "product",
-    "alt": "Wspornik WE1"
+    "alt": "Wspornik WE1",
+    "studio": "studio"
   },
   {
     "id": "zwornik-z6-1",
@@ -12747,7 +12981,8 @@
     "owner": "zwornik-z6",
     "note": null,
     "category": "product",
-    "alt": "Zwornik Z6"
+    "alt": "Zwornik Z6",
+    "studio": "studio"
   },
   {
     "id": "zwornik-z5-1",
@@ -12772,7 +13007,8 @@
     "owner": "zwornik-z5",
     "note": null,
     "category": "product",
-    "alt": "Zwornik Z5"
+    "alt": "Zwornik Z5",
+    "studio": "studio"
   },
   {
     "id": "zwornik-z4-1",
@@ -12797,7 +13033,8 @@
     "owner": "zwornik-z4",
     "note": null,
     "category": "product",
-    "alt": "Zwornik Z4"
+    "alt": "Zwornik Z4",
+    "studio": "studio"
   },
   {
     "id": "zwornik-z3-1",
@@ -12822,7 +13059,8 @@
     "owner": "zwornik-z3",
     "note": null,
     "category": "product",
-    "alt": "Zwornik Z3"
+    "alt": "Zwornik Z3",
+    "studio": "studio"
   },
   {
     "id": "zwornik-z2-1",
@@ -12847,7 +13085,8 @@
     "owner": "zwornik-z2",
     "note": null,
     "category": "product",
-    "alt": "Zwornik Z2"
+    "alt": "Zwornik Z2",
+    "studio": "studio"
   },
   {
     "id": "zwornik-z1-1",
@@ -12872,7 +13111,8 @@
     "owner": "zwornik-z1",
     "note": null,
     "category": "product",
-    "alt": "Zwornik Z1"
+    "alt": "Zwornik Z1",
+    "studio": "studio"
   },
   {
     "id": "trzon-kolumny-k5-1",
@@ -12897,7 +13137,8 @@
     "owner": "trzon-kolumny-k5",
     "note": null,
     "category": "product",
-    "alt": "Trzon kolumny K5"
+    "alt": "Trzon kolumny K5",
+    "studio": "studio"
   },
   {
     "id": "trzon-kolumny-k5-2",
@@ -12947,7 +13188,8 @@
     "owner": "trzon-kolumny-k4",
     "note": null,
     "category": "product",
-    "alt": "Trzon kolumny K4"
+    "alt": "Trzon kolumny K4",
+    "studio": "studio"
   },
   {
     "id": "trzon-kolumny-k4-2",
@@ -12997,7 +13239,8 @@
     "owner": "trzon-kolumny-k3",
     "note": null,
     "category": "product",
-    "alt": "Trzon kolumny K3"
+    "alt": "Trzon kolumny K3",
+    "studio": "studio"
   },
   {
     "id": "trzon-kolumny-k3-2",
@@ -13047,7 +13290,8 @@
     "owner": "trzon-kolumny-k2",
     "note": null,
     "category": "product",
-    "alt": "Trzon kolumny K2"
+    "alt": "Trzon kolumny K2",
+    "studio": "studio"
   },
   {
     "id": "trzon-kolumny-k2-2",
@@ -13097,7 +13341,8 @@
     "owner": "trzon-kolumny-k1",
     "note": null,
     "category": "product",
-    "alt": "Trzon kolumny K1"
+    "alt": "Trzon kolumny K1",
+    "studio": "studio"
   },
   {
     "id": "trzon-kolumny-k1-2",
@@ -13147,7 +13392,8 @@
     "owner": "glowica-kolumny-gk4",
     "note": null,
     "category": "product",
-    "alt": "Głowica kolumny GK4"
+    "alt": "Głowica kolumny GK4",
+    "studio": "studio"
   },
   {
     "id": "glowica-kolumny-gk4-2",
@@ -13197,7 +13443,8 @@
     "owner": "glowica-kolumny-gk3",
     "note": null,
     "category": "product",
-    "alt": "Głowica kolumny GK3"
+    "alt": "Głowica kolumny GK3",
+    "studio": "studio"
   },
   {
     "id": "glowica-kolumny-gk3-2",
@@ -13247,7 +13494,8 @@
     "owner": "glowica-kolumny-gk2",
     "note": null,
     "category": "product",
-    "alt": "Głowica kolumny GK2"
+    "alt": "Głowica kolumny GK2",
+    "studio": "studio"
   },
   {
     "id": "glowica-kolumny-gk2-2",
@@ -13297,7 +13545,8 @@
     "owner": "glowica-kolumny-gk1",
     "note": null,
     "category": "product",
-    "alt": "Głowica kolumny GK1"
+    "alt": "Głowica kolumny GK1",
+    "studio": "studio"
   },
   {
     "id": "glowica-kolumny-gk1-2",
@@ -13347,7 +13596,8 @@
     "owner": "baza-kolumny-bk4",
     "note": null,
     "category": "product",
-    "alt": "Baza kolumny BK4"
+    "alt": "Baza kolumny BK4",
+    "studio": "studio"
   },
   {
     "id": "baza-kolumny-bk4-2",
@@ -13397,7 +13647,8 @@
     "owner": "baza-kolumny-bk3",
     "note": null,
     "category": "product",
-    "alt": "Baza kolumny BK3"
+    "alt": "Baza kolumny BK3",
+    "studio": "studio"
   },
   {
     "id": "baza-kolumny-bk3-2",
@@ -13447,7 +13698,8 @@
     "owner": "baza-kolumny-bk2",
     "note": null,
     "category": "product",
-    "alt": "Baza kolumny BK2"
+    "alt": "Baza kolumny BK2",
+    "studio": "studio"
   },
   {
     "id": "baza-kolumny-bk2-2",
@@ -13497,7 +13749,8 @@
     "owner": "baza-kolumny-bk1",
     "note": null,
     "category": "product",
-    "alt": "Baza kolumny BK1"
+    "alt": "Baza kolumny BK1",
+    "studio": "studio"
   },
   {
     "id": "baza-kolumny-bk1-2",
@@ -13547,7 +13800,8 @@
     "owner": "bonia-b5",
     "note": null,
     "category": "product",
-    "alt": "Bonia B5"
+    "alt": "Bonia B5",
+    "studio": "studio"
   },
   {
     "id": "bonia-b5-2",
@@ -13597,7 +13851,8 @@
     "owner": "bonia-b4",
     "note": null,
     "category": "product",
-    "alt": "Bonia B4"
+    "alt": "Bonia B4",
+    "studio": "studio"
   },
   {
     "id": "bonia-b4-2",
@@ -13647,7 +13902,8 @@
     "owner": "bonia-b3",
     "note": "HIT badge overlaps the product. Queue for retouching.",
     "category": "product",
-    "alt": "Bonia B3"
+    "alt": "Bonia B3",
+    "studio": "studio"
   },
   {
     "id": "bonia-b3-2",
@@ -13697,7 +13953,8 @@
     "owner": "bonia-b2",
     "note": null,
     "category": "product",
-    "alt": "Bonia B2"
+    "alt": "Bonia B2",
+    "studio": "studio"
   },
   {
     "id": "bonia-b2-2",
@@ -13747,7 +14004,8 @@
     "owner": "bonia-b1",
     "note": null,
     "category": "product",
-    "alt": "Bonia B1"
+    "alt": "Bonia B1",
+    "studio": "studio"
   },
   {
     "id": "bonia-b1-2",
@@ -13822,7 +14080,8 @@
     "owner": "gzyms-g17",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G17"
+    "alt": "Gzyms G17",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g17-2",
@@ -13897,7 +14156,8 @@
     "owner": "gzyms-g16",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G16"
+    "alt": "Gzyms G16",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g16-2",
@@ -13972,7 +14232,8 @@
     "owner": "gzyms-g15",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G15"
+    "alt": "Gzyms G15",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g15-2",
@@ -14047,7 +14308,8 @@
     "owner": "gzyms-g14",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G14"
+    "alt": "Gzyms G14",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g14-2",
@@ -14122,7 +14384,8 @@
     "owner": "gzyms-g13",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G13"
+    "alt": "Gzyms G13",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g13-2",
@@ -14197,7 +14460,8 @@
     "owner": "gzyms-g12",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G12"
+    "alt": "Gzyms G12",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g12-2",
@@ -14272,7 +14536,8 @@
     "owner": "gzyms-g11",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G11"
+    "alt": "Gzyms G11",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g11-2",
@@ -14347,7 +14612,8 @@
     "owner": "gzyms-g10",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G10"
+    "alt": "Gzyms G10",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g10-2",
@@ -14422,7 +14688,8 @@
     "owner": "gzyms-g9",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G9"
+    "alt": "Gzyms G9",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g9-2",
@@ -14497,7 +14764,8 @@
     "owner": "gzyms-g8",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G8"
+    "alt": "Gzyms G8",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g8-2",
@@ -14572,7 +14840,8 @@
     "owner": "gzyms-g7",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G7"
+    "alt": "Gzyms G7",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g7-2",
@@ -14647,7 +14916,8 @@
     "owner": "gzyms-g6",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G6"
+    "alt": "Gzyms G6",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g6-2",
@@ -14722,7 +14992,8 @@
     "owner": "gzyms-g5",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G5"
+    "alt": "Gzyms G5",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g5-2",
@@ -14797,7 +15068,8 @@
     "owner": "gzyms-g4",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G4"
+    "alt": "Gzyms G4",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g4-2",
@@ -14872,7 +15144,8 @@
     "owner": "gzyms-g3",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G3"
+    "alt": "Gzyms G3",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g3-2",
@@ -14947,7 +15220,8 @@
     "owner": "gzyms-g2",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G2"
+    "alt": "Gzyms G2",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g2-2",
@@ -15022,7 +15296,8 @@
     "owner": "gzyms-g1",
     "note": null,
     "category": "product",
-    "alt": "Gzyms G1"
+    "alt": "Gzyms G1",
+    "studio": "studio"
   },
   {
     "id": "gzyms-g1-2",
@@ -15097,7 +15372,8 @@
     "owner": "nadokiennik-n1",
     "note": null,
     "category": "product",
-    "alt": "Nadokiennik N1"
+    "alt": "Nadokiennik N1",
+    "studio": "studio"
   },
   {
     "id": "nadokiennik-n1-2",
@@ -15172,7 +15448,8 @@
     "owner": "podokiennik-p1",
     "note": null,
     "category": "product",
-    "alt": "Podokiennik P1"
+    "alt": "Podokiennik P1",
+    "studio": "studio"
   },
   {
     "id": "podokiennik-p1-2",
@@ -15252,7 +15529,8 @@
     "owner": "listwa-przypodlogowa-mdf-dd8",
     "note": null,
     "category": "product",
-    "alt": "Listwa przypodłogowa MDF DD8"
+    "alt": "Listwa przypodłogowa MDF DD8",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przypodlogowa-mdf-dd8-4",
@@ -15307,7 +15585,8 @@
     "owner": "listwa-przypodlogowa-mdf-dd2",
     "note": null,
     "category": "product",
-    "alt": "Listwa przypodłogowa MDF DD2"
+    "alt": "Listwa przypodłogowa MDF DD2",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przypodlogowa-mdf-dd2-4",
@@ -15362,7 +15641,8 @@
     "owner": "listwa-scienna-plaska-lm17",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM17"
+    "alt": "Listwa ścienna płaska LM17",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm17-3",
@@ -15392,7 +15672,8 @@
     "owner": "listwa-scienna-plaska-lm17",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM17 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa ścienna płaska LM17 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm17-4",
@@ -15447,7 +15728,8 @@
     "owner": "listwa-scienna-plaska-lm16",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM16"
+    "alt": "Listwa ścienna płaska LM16",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm16-3",
@@ -15477,7 +15759,8 @@
     "owner": "listwa-scienna-plaska-lm16",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM16 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa ścienna płaska LM16 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm16-4",
@@ -15532,7 +15815,8 @@
     "owner": "listwa-scienna-plaska-lm15",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM15"
+    "alt": "Listwa ścienna płaska LM15",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm15-3",
@@ -15562,7 +15846,8 @@
     "owner": "listwa-scienna-plaska-lm15",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM15 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa ścienna płaska LM15 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm15-4",
@@ -15617,7 +15902,8 @@
     "owner": "listwa-scienna-plaska-lm14",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM14"
+    "alt": "Listwa ścienna płaska LM14",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm14-3",
@@ -15647,7 +15933,8 @@
     "owner": "listwa-scienna-plaska-lm14",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM14 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa ścienna płaska LM14 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm14-4",
@@ -15702,7 +15989,8 @@
     "owner": "listwa-scienna-plaska-lm13",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM13"
+    "alt": "Listwa ścienna płaska LM13",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm13-3",
@@ -15757,7 +16045,8 @@
     "owner": "listwa-scienna-plaska-lm12",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM12"
+    "alt": "Listwa ścienna płaska LM12",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm12-3",
@@ -15787,7 +16076,8 @@
     "owner": "listwa-scienna-plaska-lm12",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM12 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa ścienna płaska LM12 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm12-4",
@@ -15842,7 +16132,8 @@
     "owner": "listwa-scienna-plaska-lm11",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM11"
+    "alt": "Listwa ścienna płaska LM11",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm11-3",
@@ -15872,7 +16163,8 @@
     "owner": "listwa-scienna-plaska-lm11",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM11 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa ścienna płaska LM11 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm11-4",
@@ -15927,7 +16219,8 @@
     "owner": "listwa-scienna-plaska-lm9",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM9"
+    "alt": "Listwa ścienna płaska LM9",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm9-3",
@@ -15957,7 +16250,8 @@
     "owner": "listwa-scienna-plaska-lm9",
     "note": null,
     "category": "product",
-    "alt": "Listwa ścienna płaska LM9 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa ścienna płaska LM9 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-scienna-plaska-lm9-4",
@@ -16007,7 +16301,8 @@
     "owner": "listwa-do-boniowania-ldb7",
     "note": null,
     "category": "product",
-    "alt": "Listwa do boniowania LDB7"
+    "alt": "Listwa do boniowania LDB7",
+    "studio": "studio"
   },
   {
     "id": "listwa-do-boniowania-ldb7-2",
@@ -16082,7 +16377,8 @@
     "owner": "listwa-do-boniowania-ldb6",
     "note": null,
     "category": "product",
-    "alt": "Listwa do boniowania LDB6"
+    "alt": "Listwa do boniowania LDB6",
+    "studio": "studio"
   },
   {
     "id": "listwa-do-boniowania-ldb5-1",
@@ -16107,7 +16403,8 @@
     "owner": "listwa-do-boniowania-ldb5",
     "note": null,
     "category": "product",
-    "alt": "Listwa do boniowania LDB5"
+    "alt": "Listwa do boniowania LDB5",
+    "studio": "studio"
   },
   {
     "id": "listwa-do-boniowania-ldb4-1",
@@ -16132,7 +16429,8 @@
     "owner": "listwa-do-boniowania-ldb4",
     "note": null,
     "category": "product",
-    "alt": "Listwa do boniowania LDB4"
+    "alt": "Listwa do boniowania LDB4",
+    "studio": "studio"
   },
   {
     "id": "listwa-do-boniowania-ldb3-1",
@@ -16157,7 +16455,8 @@
     "owner": "listwa-do-boniowania-ldb3",
     "note": null,
     "category": "product",
-    "alt": "Listwa do boniowania LDB3"
+    "alt": "Listwa do boniowania LDB3",
+    "studio": "studio"
   },
   {
     "id": "listwa-do-boniowania-ldb3-2",
@@ -16232,7 +16531,8 @@
     "owner": "listwa-do-boniowania-ldb2",
     "note": null,
     "category": "product",
-    "alt": "Listwa do boniowania LDB2"
+    "alt": "Listwa do boniowania LDB2",
+    "studio": "studio"
   },
   {
     "id": "listwa-do-boniowania-ldb2-2",
@@ -16312,7 +16612,8 @@
     "owner": "listwa-przysufitowa-lw33",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW33 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW33 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw33-2",
@@ -16342,7 +16643,8 @@
     "owner": "listwa-przysufitowa-lw33",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW33 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW33 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw33-3",
@@ -16392,7 +16694,8 @@
     "owner": "listwa-do-boniowania-ldb1",
     "note": null,
     "category": "product",
-    "alt": "Listwa do boniowania LDB1"
+    "alt": "Listwa do boniowania LDB1",
+    "studio": "studio"
   },
   {
     "id": "listwa-do-boniowania-ldb1-2",
@@ -16472,7 +16775,8 @@
     "owner": "listwa-przysufitowa-lw31",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW31"
+    "alt": "Listwa przysufitowa LW31",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw31-3",
@@ -16502,7 +16806,8 @@
     "owner": "listwa-przysufitowa-lw31",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW31 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW31 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw31-4",
@@ -16557,7 +16862,8 @@
     "owner": "listwa-przysufitowa-lw30",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW30"
+    "alt": "Listwa przysufitowa LW30",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw30-3",
@@ -16587,7 +16893,8 @@
     "owner": "listwa-przysufitowa-lw30",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW30 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW30 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw30-4",
@@ -16642,7 +16949,8 @@
     "owner": "listwa-przysufitowa-lw28",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW28"
+    "alt": "Listwa przysufitowa LW28",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw28-3",
@@ -16672,7 +16980,8 @@
     "owner": "listwa-przysufitowa-lw28",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW28 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW28 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw28-4",
@@ -16727,7 +17036,8 @@
     "owner": "listwa-przysufitowa-lw27",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW27"
+    "alt": "Listwa przysufitowa LW27",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw27-3",
@@ -16757,7 +17067,8 @@
     "owner": "listwa-przysufitowa-lw27",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW27 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW27 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw27-4",
@@ -16812,7 +17123,8 @@
     "owner": "listwa-przysufitowa-lw26",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW26"
+    "alt": "Listwa przysufitowa LW26",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw26-3",
@@ -16842,7 +17154,8 @@
     "owner": "listwa-przysufitowa-lw26",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW26 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW26 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw26-4",
@@ -16897,7 +17210,8 @@
     "owner": "listwa-przysufitowa-lw25",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW25"
+    "alt": "Listwa przysufitowa LW25",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw25-3",
@@ -16927,7 +17241,8 @@
     "owner": "listwa-przysufitowa-lw25",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW25 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW25 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw25-4",
@@ -16982,7 +17297,8 @@
     "owner": "listwa-przysufitowa-lw24",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW24"
+    "alt": "Listwa przysufitowa LW24",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw24-3",
@@ -17012,7 +17328,8 @@
     "owner": "listwa-przysufitowa-lw24",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW24 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW24 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw24-4",
@@ -17067,7 +17384,8 @@
     "owner": "listwa-przysufitowa-lw23",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW23"
+    "alt": "Listwa przysufitowa LW23",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw23-3",
@@ -17097,7 +17415,8 @@
     "owner": "listwa-przysufitowa-lw23",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW23 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW23 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw23-4",
@@ -17152,7 +17471,8 @@
     "owner": "listwa-przysufitowa-lw22",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW22"
+    "alt": "Listwa przysufitowa LW22",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw22-3",
@@ -17182,7 +17502,8 @@
     "owner": "listwa-przysufitowa-lw22",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW22 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW22 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw22-4",
@@ -17237,7 +17558,8 @@
     "owner": "listwa-przysufitowa-lw21",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW21"
+    "alt": "Listwa przysufitowa LW21",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw21-3",
@@ -17267,7 +17589,8 @@
     "owner": "listwa-przysufitowa-lw21",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW21 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW21 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw21-4",
@@ -17322,7 +17645,8 @@
     "owner": "listwa-przysufitowa-lw20",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW20"
+    "alt": "Listwa przysufitowa LW20",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw20-3",
@@ -17352,7 +17676,8 @@
     "owner": "listwa-przysufitowa-lw20",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW20 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW20 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw20-4",
@@ -17407,7 +17732,8 @@
     "owner": "listwa-przysufitowa-lw19",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW19"
+    "alt": "Listwa przysufitowa LW19",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw19-3",
@@ -17437,7 +17763,8 @@
     "owner": "listwa-przysufitowa-lw19",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW19 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW19 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw19-4",
@@ -17492,7 +17819,8 @@
     "owner": "listwa-przysufitowa-lw10",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW10"
+    "alt": "Listwa przysufitowa LW10",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw10-3",
@@ -17522,7 +17850,8 @@
     "owner": "listwa-przysufitowa-lw10",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW10 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW10 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw10-4",
@@ -17552,7 +17881,8 @@
     "owner": "listwa-przysufitowa-lw10",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW10 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW10 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw10-5",
@@ -17607,7 +17937,8 @@
     "owner": "listwa-przysufitowa-lw8",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW8"
+    "alt": "Listwa przysufitowa LW8",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw8-3",
@@ -17637,7 +17968,8 @@
     "owner": "listwa-przysufitowa-lw8",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW8 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW8 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw8-4",
@@ -17692,7 +18024,8 @@
     "owner": "listwa-przysufitowa-lw7",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW7"
+    "alt": "Listwa przysufitowa LW7",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw7-3",
@@ -17722,7 +18055,8 @@
     "owner": "listwa-przysufitowa-lw7",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW7 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW7 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw7-4",
@@ -17777,7 +18111,8 @@
     "owner": "listwa-przysufitowa-lw6",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW6"
+    "alt": "Listwa przysufitowa LW6",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw6-3",
@@ -17807,7 +18142,8 @@
     "owner": "listwa-przysufitowa-lw6",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW6 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW6 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw6-4",
@@ -17862,7 +18198,8 @@
     "owner": "listwa-przysufitowa-lw5",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW5"
+    "alt": "Listwa przysufitowa LW5",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw5-3",
@@ -17892,7 +18229,8 @@
     "owner": "listwa-przysufitowa-lw5",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW5 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW5 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw5-4",
@@ -17947,7 +18285,8 @@
     "owner": "listwa-przysufitowa-lw4",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW4"
+    "alt": "Listwa przysufitowa LW4",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw4-3",
@@ -17977,7 +18316,8 @@
     "owner": "listwa-przysufitowa-lw4",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW4 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW4 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw4-4",
@@ -18032,7 +18372,8 @@
     "owner": "listwa-przysufitowa-lw3",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW3"
+    "alt": "Listwa przysufitowa LW3",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw3-3",
@@ -18062,7 +18403,8 @@
     "owner": "listwa-przysufitowa-lw3",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW3 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW3 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw3-4",
@@ -18117,7 +18459,8 @@
     "owner": "listwa-przysufitowa-lw2",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW2"
+    "alt": "Listwa przysufitowa LW2",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw2-3",
@@ -18147,7 +18490,8 @@
     "owner": "listwa-przysufitowa-lw2",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW2 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW2 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw2-4",
@@ -18252,7 +18596,8 @@
     "owner": "listwa-przysufitowa-lw1",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW1"
+    "alt": "Listwa przysufitowa LW1",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw1-3",
@@ -18282,7 +18627,8 @@
     "owner": "listwa-przysufitowa-lw1",
     "note": null,
     "category": "product",
-    "alt": "Listwa przysufitowa LW1 – wizualizacja w pomieszczeniu"
+    "alt": "Listwa przysufitowa LW1 – wizualizacja w pomieszczeniu",
+    "studio": "daylight"
   },
   {
     "id": "listwa-przysufitowa-lw1-4",

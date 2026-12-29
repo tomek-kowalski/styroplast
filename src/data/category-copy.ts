@@ -1,10 +1,10 @@
 /** The eight main ranges, in shop order. Shown with equal weight on the homepage and in the catalogue. */
 export const MAIN_CATEGORIES: { slug: string; name: string; cover: string }[] = [
-  { slug: "sztukateria-wewnetrzna-xps", name: "Sztukateria wewnętrzna XPS", cover: "hol-panele" },
-  { slug: "sztukateria-zewnetrzna", name: "Sztukateria elewacyjna", cover: "willa-ogrod" },
-  { slug: "deska-elewacyjna", name: "Deska elewacyjna styropianowa", cover: "deska-naroznik" },
-  { slug: "ksztaltki-styropianowe", name: "Kształtki styropianowe", cover: "ksztaltki-wzory" },
-  { slug: "otuliny-izolacyjne", name: "Otuliny izolacyjne", cover: "otuliny-stos" },
+  { slug: "sztukateria-wewnetrzna-xps", name: "Sztukateria wewnętrzna XPS", cover: "kategoria-wewnetrzna" },
+  { slug: "sztukateria-zewnetrzna", name: "Sztukateria elewacyjna", cover: "kategoria-elewacyjna" },
+  { slug: "deska-elewacyjna", name: "Deska elewacyjna styropianowa", cover: "kategoria-deska" },
+  { slug: "ksztaltki-styropianowe", name: "Kształtki styropianowe", cover: "kategoria-ksztaltki" },
+  { slug: "otuliny-izolacyjne", name: "Otuliny izolacyjne", cover: "kategoria-otuliny" },
   { slug: "postumenty", name: "Postumenty", cover: "kategoria-postumenty" },
   { slug: "ozdoby-okolicznosciowe", name: "Ozdoby okolicznościowe", cover: "kategoria-ozdoby" },
   { slug: "akcesoria-do-montazu", name: "Akcesoria do montażu", cover: "kategoria-akcesoria" },
@@ -12,11 +12,11 @@ export const MAIN_CATEGORIES: { slug: string; name: string; cover: string }[] = 
 
 /** Short category descriptions, condensed from the product specifications in the shop. */
 export const CATEGORY_COPY: Record<string, { short: string; cover?: string }> = {
-  "sztukateria-wewnetrzna-xps": { short: "Listwy ze styroduru XPS do sufitów, ścian, oświetlenia LED i karniszy. Gotowe do montażu i malowania.", cover: "hol-panele" },
-  "sztukateria-zewnetrzna": { short: "Gzymsy, bonie, kolumny i obramowania okien ze styropianu EPS 200, powlekane tynkiem sztukatorskim.", cover: "willa-ogrod" },
-  "ksztaltki-styropianowe": { short: "Elementy wycinane na zamówienie według rysunku, wymiarów albo zdjęcia. Każda kształtka jest wyceniana indywidualnie.", cover: "ksztaltki-wzory" },
-  "otuliny-izolacyjne": { short: "Dwuczęściowe otuliny z zamkiem do rur i instalacji, w dowolnym wymiarze.", cover: "otuliny-stos" },
-  "deska-elewacyjna": { short: "Styropianowa deska o rysunku drewna, do samodzielnego malowania albo w komplecie z systemem.", cover: "deska-naroznik" },
+  "sztukateria-wewnetrzna-xps": { short: "Listwy ze styroduru XPS do sufitów, ścian, oświetlenia LED i karniszy. Gotowe do montażu i malowania.", cover: "kategoria-wewnetrzna" },
+  "sztukateria-zewnetrzna": { short: "Gzymsy, bonie, kolumny i obramowania okien ze styropianu EPS 200, powlekane tynkiem sztukatorskim.", cover: "kategoria-elewacyjna" },
+  "ksztaltki-styropianowe": { short: "Elementy wycinane na zamówienie według rysunku, wymiarów albo zdjęcia. Każda kształtka jest wyceniana indywidualnie.", cover: "kategoria-ksztaltki" },
+  "otuliny-izolacyjne": { short: "Dwuczęściowe otuliny z zamkiem do rur i instalacji, w dowolnym wymiarze.", cover: "kategoria-otuliny" },
+  "deska-elewacyjna": { short: "Styropianowa deska o rysunku drewna, do samodzielnego malowania albo w komplecie z systemem.", cover: "kategoria-deska" },
   "listwy-przysufitowe-lw": { short: "Profile serii LW na styk ściany i sufitu. Maskują pęknięcia i porządkują proporcje pokoju.", cover: "listwa-slup" },
   "listwy-led-oswietlajace-sufit-lg": { short: "Profile serii LG z miejscem na taśmę LED, która doświetla sufit.", cover: "sufit-led" },
   "listwy-led-oswietlajace-sciane-ld": { short: "Profile serii LD, które kierują światło taśmy LED w dół, na ścianę.", cover: "sciana-led" },

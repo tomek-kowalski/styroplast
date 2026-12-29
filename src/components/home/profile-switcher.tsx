@@ -16,7 +16,7 @@ export function ProfileSwitcher({ patterns }: { patterns: { number: string; uses
   return (
     <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
       <div className="lg:col-span-6">
-        <div className="relative aspect-[4/3] overflow-hidden bg-grafit-deep"><Image src={product.image.src} alt={product.name} fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover" /></div>
+        <div className="relative aspect-[4/3] overflow-hidden bg-line"><Image src={product.image.src} alt={product.name} fill sizes="(min-width: 1024px) 46vw, 100vw" className="object-cover" /></div>
       </div>
       <div className="flex flex-col lg:col-span-6">
         <fieldset><legend className="mb-3 text-white/80">Wzór profilu</legend>

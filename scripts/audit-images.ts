@@ -31,6 +31,8 @@ export interface ManifestEntry {
   alt: string;
   owner: string | null;
   note: string | null;
+  /** Light catalogue treatment applied by studio.ts: flat render on a studio backdrop, or a room render relit. */
+  studio?: "studio" | "daylight";
 }
 
 const PRODUCT_PROMPT = "Create a professional studio product photograph from the supplied reference. Preserve the exact product geometry, profile, cross-section and material. Use a neutral background, soft directional studio lighting, realistic contact shadows and accurate EPS/XPS surface texture. Do not introduce additional product details or alter the shape.";

@@ -19,7 +19,7 @@ export function CartView() {
       <ul className="border-t border-line lg:col-span-8">
         {lines.map((l) => (
           <li key={`${l.slug}|${l.variant}`} data-testid="cart-line" className="grid grid-cols-[6rem_1fr] gap-x-5 gap-y-4 border-b border-line py-6 sm:grid-cols-[8.5rem_1fr_auto]">
-            <div className="relative aspect-[4/3] self-start overflow-hidden bg-grafit"><Image src={l.image} alt="" fill sizes="136px" className="object-cover" /></div>
+            <div className="relative aspect-[4/3] self-start overflow-hidden bg-line"><Image src={l.image} alt="" fill sizes="136px" className="object-cover" /></div>
             <div><h2 className="font-semibold"><Link href={`/produkt/${l.slug}`} className="underline-offset-4 hover:underline">{l.name}</Link></h2>{l.variant && <p className="t-data text-muted">{l.variant}</p>}<p className="t-data text-muted">{formatPrice(l.price)} {unitLabel[l.unit]}</p></div>
             <div className="col-span-2 flex items-center justify-between gap-4 sm:col-span-1 sm:flex-col sm:items-end">
               <p className="t-data t-sub order-2 sm:order-1" data-testid="line-total">{formatPrice(l.price * l.quantity)}</p>

@@ -9,7 +9,7 @@ import { Price } from "./price";
 export function ProductCard({ product: p, sizes = "(min-width: 1024px) 22vw, (min-width: 640px) 45vw, 50vw", heading: H = "h3" }: { product: ProductSummary; sizes?: string; heading?: "h2" | "h3" }) {
   return (
     <article className="group relative flex h-full flex-col">
-      <div className={`relative aspect-[4/3] overflow-hidden ${p.image.kind === "drawing" ? "bg-white outline outline-1 -outline-offset-1 outline-line" : "bg-grafit"}`}>
+      <div className={`relative aspect-[4/3] overflow-hidden ${p.image.kind === "drawing" ? "bg-white outline outline-1 -outline-offset-1 outline-line" : "bg-line"}`}>
         <Image src={p.image.src} alt="" fill sizes={sizes} className={p.image.kind === "drawing" ? "object-contain p-3" : "object-cover"} />
         {p.drawing && p.drawing.src !== p.image.src && (
           <span aria-hidden="true" className="absolute inset-0 hidden bg-white opacity-0 transition-opacity duration-200 group-focus-within:opacity-100 group-hover:opacity-100 [@media(hover:hover)]:block">

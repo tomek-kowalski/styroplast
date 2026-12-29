@@ -55,7 +55,7 @@ function SearchPanel({ rows, failed, close }: { rows: SearchRow[]; failed: boole
         <ul className="mt-4 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
           {found.slice(0, 12).map((r) => (
             <li key={r.h}><Link href={r.h} onClick={close} className="group flex items-center gap-4 py-2.5">
-              <span className="relative h-16 w-[5.25rem] shrink-0 overflow-hidden bg-grafit"><Image src={r.i} alt="" fill sizes="84px" className="object-cover" /></span>
+              <span className="relative h-16 w-[5.25rem] shrink-0 overflow-hidden bg-line"><Image src={r.i} alt="" fill sizes="84px" className="object-cover" /></span>
               <span><span className="block font-semibold underline-offset-4 group-hover:underline">{r.n}</span><span className="t-data text-muted">{r.p ? `${r.m ? "od " : ""}${formatPrice(r.p)} / ${r.u}` : "wycena indywidualna"}</span></span>
             </Link></li>
           ))}
