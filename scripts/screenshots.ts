@@ -7,7 +7,7 @@ const OUT = process.env.OUT ?? "artifacts/screenshots";
 const WIDTHS = (process.env.WIDTHS ?? "1440,390").split(",").map(Number);
 const PAGES: Record<string, string> = {
   home: "/", produkty: "/produkty", "kategoria-gzymsy": "/produkty/gzymsy", "kategoria-wewnetrzna": "/produkty/sztukateria-wewnetrzna-xps", "produkt-lw7": "/produkt/listwa-przysufitowa-lw7", "produkt-g12": "/produkt/gzyms-g12",
-  "dla-przemyslu": "/dla-przemyslu", ksztaltki: "/ksztaltki-styropianowe", realizacje: "/realizacje", inspiracje: "/inspiracje", artykul: "/inspiracje/eps-a-xps", "o-firmie": "/o-firmie", "frezowanie-cnc": "/frezowanie-cnc", montaz: "/montaz", "montaz-wewnetrzna": "/montaz/sztukateria-wewnetrzna", "montaz-elewacyjna": "/montaz/sztukateria", "montaz-deska": "/montaz/deska-elewacyjna", kontakt: "/kontakt", koszyk: "/koszyk", "design-system": "/design-system",
+  "dla-przemyslu": "/dla-przemyslu", ksztaltki: "/ksztaltki-styropianowe", realizacje: "/realizacje", galeria: "/galeria", "galeria-zewnetrzna": "/galeria/sztukateria-zewnetrzna", "galeria-inne": "/galeria/inne", inspiracje: "/inspiracje", artykul: "/inspiracje/eps-a-xps", "o-firmie": "/o-firmie", "frezowanie-cnc": "/frezowanie-cnc", montaz: "/montaz", "montaz-wewnetrzna": "/montaz/sztukateria-wewnetrzna", "montaz-elewacyjna": "/montaz/sztukateria", "montaz-deska": "/montaz/deska-elewacyjna", kontakt: "/kontakt", koszyk: "/koszyk", "design-system": "/design-system",
 };
 const wanted = process.argv.slice(2);
 const jobs = Object.entries(PAGES).filter(([n]) => !wanted.length || wanted.includes(n)).flatMap(([name, path]) => WIDTHS.map((width) => ({ name, path, width })));

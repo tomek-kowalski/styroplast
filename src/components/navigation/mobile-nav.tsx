@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Dialog } from "@/components/ui/dialog";
 import { COMPANY } from "@/data/company";
-import { ASSEMBLY_NAV, MAIN_NAV, MILLING_LINK, PRODUCT_NAV } from "@/data/navigation";
+import { ASSEMBLY_NAV, GALLERY_NAV, MAIN_NAV, MILLING_LINK, PRODUCT_NAV } from "@/data/navigation";
 
 export function MobileNav() {
   const [open, setOpen] = useState(false);
@@ -18,7 +18,7 @@ export function MobileNav() {
           <button type="button" aria-label="Zamknij menu" onClick={close} className="icon-btn -mr-2"><X size={24} aria-hidden="true" /></button>
         </div>
         <nav aria-label="Menu mobilne" className="px-5 pt-3 pb-10">
-          {[...PRODUCT_NAV, ASSEMBLY_NAV].map((g) => (
+          {[...PRODUCT_NAV, ASSEMBLY_NAV, GALLERY_NAV].map((g) => (
             <details key={g.title} name="menu-mobilne" className="group border-b border-line">
               <summary className="flex min-h-14 list-none items-center justify-between gap-4 py-3 text-lg font-semibold [&::-webkit-details-marker]:hidden">{g.title}<ChevronDown size={20} aria-hidden="true" className="shrink-0 transition-transform group-open:rotate-180" /></summary>
               <ul className="pb-4">

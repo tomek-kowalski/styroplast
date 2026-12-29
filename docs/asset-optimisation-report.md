@@ -78,3 +78,10 @@ The figures above describe the state before this change.
 - 36 images added, 0.9 MB. The larger guide photographs were copied out of the client's own PDF instructions by `scripts/guide-images.ts`; nothing was generated or upscaled.
 - Image files in `public/`: 725, 9.4 MB. Project size: 14.3 MB. Vercel deployment output, calculated: 64.9 MB.
 - 48 of 48 Playwright tests passed, and all 319 routes and 725 images loaded.
+
+## Update: gallery, 29 December 2026
+
+- The gallery from the original site is back at `/galeria` with its four sections: 514 photographs, 11.6 MB. `npm run images:gallery` rebuilds them from `data/gallery-sources.json`.
+- 11 of the 525 original photographs were left out: church and school events that show crowds and children rather than products.
+- Image files in `public/`: 1,239, 21.0 MB. Project size: 26.0 MB of the 30 MB limit. Vercel deployment output, calculated: 78.2 MB.
+- 55 of 55 Playwright tests passed, and all 324 routes and 1,239 images loaded.

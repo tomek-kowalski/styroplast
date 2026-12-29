@@ -13,6 +13,7 @@
     "content": "tsx scripts/extract-content.ts",
     "images:audit": "tsx scripts/audit-images.ts",
     "images:build": "tsx scripts/optimise-images.ts",
+    "images:gallery": "tsx scripts/gallery-images.ts",
     "audit:site": "tsx scripts/audit-website.ts",
     "screenshots": "tsx scripts/screenshots.ts",
     "lighthouse": "node scripts/lighthouse.mjs"

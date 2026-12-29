@@ -145,8 +145,8 @@ async function main() {
   const SOURCE = "https://styroplast.pl";
   const urlMap = [
     { from: "/", to: "/" }, { from: "/sklep/", to: "/produkty" }, { from: "/nasza-oferta/", to: "/produkty" }, { from: "/o-firmie/", to: "/o-firmie" },
-    { from: "/kontakt/", to: "/kontakt" }, { from: "/galeria/", to: "/realizacje" }, { from: "/galeria/sztukateria-wewnetrzna/", to: "/realizacje" },
-    { from: "/galeria/sztukateria-zewnetrzna/", to: "/realizacje" }, { from: "/galeria/deska-elewacyjna/", to: "/realizacje" }, { from: "/porady/", to: "/inspiracje" },
+    { from: "/kontakt/", to: "/kontakt" }, { from: "/galeria/", to: "/galeria" }, { from: "/galeria/sztukateria-wewnetrzna/", to: "/galeria/sztukateria-wewnetrzna" },
+    { from: "/galeria/sztukateria-zewnetrzna/", to: "/galeria/sztukateria-zewnetrzna" }, { from: "/galeria/deska-elewacyjna/", to: "/galeria/deska-elewacyjna" }, { from: "/galeria/inne/", to: "/galeria/inne" }, { from: "/porady/", to: "/inspiracje" },
     { from: "/aktualnosci/", to: "/inspiracje" }, { from: "/ksztaltki-styropianowe/", to: "/ksztaltki-styropianowe" }, { from: "/frezowanie-cnc/", to: "/frezowanie-cnc" }, { from: "/montaz/", to: "/montaz" }, { from: "/montaz/sztukateria-wewnetrzna/", to: "/montaz/sztukateria-wewnetrzna" }, { from: "/montaz/sztukateria/", to: "/montaz/sztukateria" }, { from: "/montaz/deska-elewacyjna/", to: "/montaz/deska-elewacyjna" },
     { from: "/ksztaltki-styropianowe/cieply-parapet/", to: "/dla-przemyslu#cieply-parapet" }, { from: "/ksztaltki-styropianowe/szalunek-tracony-brzegowy/", to: "/dla-przemyslu#szalunek-tracony" },
     { from: "/ksztaltki-styropianowe/zabezpieczenia-do-opakowan/", to: "/dla-przemyslu#zabezpieczenia" }, { from: "/ksztaltki-styropianowe/otuliny-izolacyjne/", to: "/produkty/otuliny-izolacyjne" },

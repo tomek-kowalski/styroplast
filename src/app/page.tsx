@@ -28,7 +28,7 @@ export default function HomePage() {
       <HomeIndustry />
       <HomeApplications />
       <section className="section wrap" aria-labelledby="realizacje">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-2"><h2 id="realizacje" className="t-title">Realizacje</h2><Link href="/realizacje" className="link">Wszystkie realizacje</Link></div>
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-x-10 gap-y-2"><h2 id="realizacje" className="t-title">Realizacje</h2><div className="flex flex-wrap gap-x-8 gap-y-2"><Link href="/galeria" className="link">Cała galeria</Link><Link href="/realizacje" className="link">Wszystkie realizacje</Link></div></div>
         <ProjectGallery projects={projects.slice(0, 4)} layout={[{ cell: "md:col-span-6 lg:col-span-3", ratio: "aspect-[4/3]" }]} />
       </section>
       <section className="bg-tynk" aria-labelledby="firma">

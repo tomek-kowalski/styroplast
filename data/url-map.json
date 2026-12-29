@@ -21,19 +21,23 @@
   },
   {
     "from": "/galeria/",
-    "to": "/realizacje"
+    "to": "/galeria"
   },
   {
     "from": "/galeria/sztukateria-wewnetrzna/",
-    "to": "/realizacje"
+    "to": "/galeria/sztukateria-wewnetrzna"
   },
   {
     "from": "/galeria/sztukateria-zewnetrzna/",
-    "to": "/realizacje"
+    "to": "/galeria/sztukateria-zewnetrzna"
   },
   {
     "from": "/galeria/deska-elewacyjna/",
-    "to": "/realizacje"
+    "to": "/galeria/deska-elewacyjna"
+  },
+  {
+    "from": "/galeria/inne/",
+    "to": "/galeria/inne"
   },
   {
     "from": "/porady/",

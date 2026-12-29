@@ -112,6 +112,24 @@ test("CNC milling and the installation guides are in the main menu", async ({ pa
   await expect(button).toBeFocused();
 });
 
+test("gallery is in the menu, filters, loads more and opens photographs", async ({ page }) => {
+  await page.goto("/");
+  const nav = page.getByRole("navigation", { name: "Główna nawigacja" });
+  await nav.getByRole("button", { name: "Galeria" }).click();
+  await page.locator("#menu-galeria").getByRole("link", { name: "Sztukateria zewnętrzna" }).click();
+  await expect(page).toHaveURL(/\/galeria\/sztukateria-zewnetrzna$/);
+  const items = page.getByTestId("gallery").getByRole("listitem");
+  await expect(items).toHaveCount(30);
+  await page.getByRole("button", { name: /Pokaż kolejne/ }).click();
+  await expect(items).toHaveCount(60);
+  await page.getByText("Realizacje zagraniczne").click();
+  await expect(items).toHaveCount(27);
+  await items.first().getByRole("button").click();
+  await expect(page.getByRole("dialog")).toContainText("1 z 27");
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByRole("dialog")).toContainText("2 z 27");
+});
+
 test("project gallery opens, moves with arrows and returns focus", async ({ page }) => {
   await page.goto("/realizacje");
   await page.getByText("Elewacje", { exact: true }).click();

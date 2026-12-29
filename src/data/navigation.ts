@@ -2,7 +2,6 @@ import type { NavLink } from "@/types";
 
 export const MAIN_NAV: NavLink[] = [
   { label: "Dla przemysłu", href: "/dla-przemyslu" },
-  { label: "Realizacje", href: "/realizacje" },
   { label: "Inspiracje i porady", href: "/inspiracje" },
   { label: "O firmie", href: "/o-firmie" },
   { label: "Kontakt", href: "/kontakt" },
@@ -16,6 +15,17 @@ export const ASSEMBLY_NAV: { title: string; href: string; links: NavLink[] } = {
     { label: "Sztukateria wewnętrzna", href: "/montaz/sztukateria-wewnetrzna" },
     { label: "Sztukateria elewacyjna", href: "/montaz/sztukateria" },
     { label: "Deska elewacyjna", href: "/montaz/deska-elewacyjna" },
+  ],
+};
+
+export const GALLERY_NAV: { title: string; href: string; links: NavLink[] } = {
+  title: "Galeria", href: "/galeria",
+  links: [
+    { label: "Sztukateria zewnętrzna", href: "/galeria/sztukateria-zewnetrzna" },
+    { label: "Sztukateria wewnętrzna", href: "/galeria/sztukateria-wewnetrzna" },
+    { label: "Deska elewacyjna", href: "/galeria/deska-elewacyjna" },
+    { label: "Inne", href: "/galeria/inne" },
+    { label: "Wybrane realizacje", href: "/realizacje" },
   ],
 };
 
