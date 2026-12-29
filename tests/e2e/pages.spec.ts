@@ -20,6 +20,7 @@ for (const route of ROUTES) {
 
 for (const width of [375, 390, 768, 1024, 1440, 1920]) {
   test(`no horizontal overflow at ${width}px`, async ({ page }) => {
+    test.setTimeout(60_000); // Opens every route.
     await page.setViewportSize({ width, height: 900 });
     const bad: string[] = [];
     for (const route of ROUTES) {

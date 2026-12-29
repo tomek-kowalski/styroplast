@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { ContactForm } from "@/components/ui/contact-form";
+import { CopyButton } from "@/components/ui/copy-button";
 import { PageHeader } from "@/components/ui/page-header";
 import { COMPANY } from "@/data/company";
 import { pageMeta } from "@/lib/seo";
@@ -17,6 +18,22 @@ export default function ContactPage() {
         </div>
         <section className="lg:col-span-7" aria-labelledby="formularz"><h2 id="formularz" className="t-heading mb-6">Napisz do nas</h2><Suspense fallback={<div className="min-h-[36rem]" />}><ContactForm /></Suspense></section>
       </div>
+      <section id="dane-do-przelewu" className="bg-tynk" aria-labelledby="przelew"><div className="wrap section">
+        <h2 id="przelew" className="t-title mb-6">Dane do przelewu</h2>
+        <ul className="grid gap-4 md:grid-cols-2">
+          {COMPANY.accounts.map((a) => (
+            <li key={a.title} className="bg-white p-5 md:p-7">
+              <h3 className="t-heading">{a.title}</h3><p className="text-muted">{a.use}</p>
+              <dl className="mt-5 space-y-3">
+                <div><dt className="text-[0.9375rem] text-muted">Bank</dt><dd className="font-semibold">{a.bank}</dd></div>
+                <div><dt className="text-[0.9375rem] text-muted">{a.label}</dt><dd className="t-data t-sub">{a.number}</dd></div>
+                {a.swift && <div><dt className="text-[0.9375rem] text-muted">SWIFT</dt><dd className="t-data t-sub">{a.swift}</dd></div>}
+              </dl>
+              <div className="mt-5 flex flex-wrap items-center gap-3"><CopyButton value={a.number} label={`Kopiuj numer: ${a.title}`} /></div>
+            </li>
+          ))}
+        </ul>
+      </div></section>
     </>
   );
 }

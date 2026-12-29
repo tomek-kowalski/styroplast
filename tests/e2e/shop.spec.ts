@@ -127,6 +127,18 @@ test("project gallery opens, moves with arrows and returns focus", async ({ page
   await expect(card).toBeFocused();
 });
 
+test("contact page shows both bank accounts and copies the number", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/kontakt");
+  const bank = page.getByRole("region", { name: "Dane do przelewu" });
+  await expect(bank).toContainText("35 1140 2017 0000 4902 1298 1672");
+  await expect(bank).toContainText("PL 24 1140 2017 0000 4312 0133 4952");
+  await expect(bank).toContainText("BREXPLPWMBK");
+  await bank.getByRole("button", { name: "Kopiuj numer: Konto w EUR" }).click();
+  await expect(bank.getByText("Skopiowano numer konta")).toBeAttached();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("PL24114020170000431201334952");
+});
+
 test("contact form validates and never sends", async ({ page }) => {
   await page.goto("/kontakt?temat=przemysl");
   await expect(page.getByLabel("Czego dotyczy zapytanie")).toHaveValue("przemysl");
