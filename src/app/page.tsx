@@ -9,10 +9,11 @@ import { HomeIndustry } from "@/components/home/industry";
 import { HomeProfiles } from "@/components/home/profiles";
 import { ProductCard } from "@/components/products/product-card";
 import { ContactCta } from "@/components/ui/contact-cta";
-import { articles, byCode, getProduct, image, summarise } from "@/data";
+import { articles, getProduct, image, summarise } from "@/data";
 import { projects } from "@/data/projects";
 
-const FEATURED = ["G12", "LK29", "LG7", "GK1", "LM11", "N4", "OT1"].map(byCode).concat(getProduct("deska-elewacyjna-18")!);
+/** Products whose main picture already has the photographic studio look. */
+const FEATURED = ["gzyms-g12", "postument-okragly-ryflowany", "nadokiennik-n4", "ozdoba-walentynkowa-ozd8", "podokiennik-p3", "postument-prostokatny-ryflowany", "gzyms-g11", "litery-ozd2"].map((slug) => getProduct(slug)!);
 
 export default function HomePage() {
   const plaque = image("dyplom");

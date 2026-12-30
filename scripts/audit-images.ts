@@ -7,7 +7,7 @@ import path from "node:path";
 import sharp from "sharp";
 import type { ImageKind } from "../src/types";
 import { CURATED, type ImageCategory } from "./curated-images";
-import { GENERATED, MANIFEST, pool, readJson, SOURCE_URL, WP_UPLOADS, writeJson } from "./lib";
+import { GENERATED, MANIFEST, pool, readJson, SOURCE_URL, WP_UPLOADS, writeJson, ROOT } from "./lib";
 
 export interface ManifestEntry {
   id: string;
@@ -58,7 +58,8 @@ async function entry(id: string, source: string, base: Pick<ManifestEntry, "cate
   const crop = cropF ? { left: Math.round(cropF[0] * width), top: Math.round(cropF[1] * height), width: Math.floor(cropF[2] * width), height: Math.floor(cropF[3] * height) } : null;
   return {
     id, originalPath: file, originalUrl: `${SOURCE_URL}/wp-content/uploads/${source}`, currentDimensions: { width, height },
-    destination: `public/images/${dir}/${id}.webp`, aspectRatio: ratio(crop?.width ?? width, crop?.height ?? height),
+    // New studio photographs use a -foto name, so image caches cannot serve the earlier picture.
+    destination: fs.existsSync(path.join(ROOT, `public/images/${dir}/${id}-foto.webp`)) ? `public/images/${dir}/${id}-foto.webp` : `public/images/${dir}/${id}.webp`, aspectRatio: ratio(crop?.width ?? width, crop?.height ?? height),
     processingMethod: "Reused: resized and re-encoded with Sharp", crop, tone: null, coverBadge: false, maxWidth: 1600, aiPrompt: null, status: "pending",
     nature: "photograph", isAiVisualisation: false, kind: "photo", owner: null, note: null, ...base,
   };

@@ -49,8 +49,8 @@ test("product cards add, ask for a variant or ask for a quote", async ({ page })
   await expect(page.getByTestId("cart-line")).toHaveCount(1);
   await expect(page.getByTestId("cart-line").getByRole("textbox", { name: "Ilość" })).toHaveValue("2");
   await page.goto("/");
-  await page.getByRole("link", { name: "Wybierz wariant: Listwa maskująca karnisz LK29" }).click();
-  await expect(page).toHaveURL(/\/produkt\/.*lk29$/);
+  await page.getByRole("link", { name: "Wybierz wariant: Postument okrągły ryflowany" }).click();
+  await expect(page).toHaveURL(/\/produkt\/postument-okragly-ryflowany$/);
   await page.goto("/produkty/ksztaltki-styropianowe");
   await expect(page.getByRole("link", { name: /^Zapytaj o wycenę:/ })).toHaveCount(6);
 });
