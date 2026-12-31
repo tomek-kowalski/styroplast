@@ -58,8 +58,8 @@ async function entry(id: string, source: string, base: Pick<ManifestEntry, "cate
   const crop = cropF ? { left: Math.round(cropF[0] * width), top: Math.round(cropF[1] * height), width: Math.floor(cropF[2] * width), height: Math.floor(cropF[3] * height) } : null;
   return {
     id, originalPath: file, originalUrl: `${SOURCE_URL}/wp-content/uploads/${source}`, currentDimensions: { width, height },
-    // New studio photographs use a -foto name, so image caches cannot serve the earlier picture.
-    destination: fs.existsSync(path.join(ROOT, `public/images/${dir}/${id}-foto.webp`)) ? `public/images/${dir}/${id}-foto.webp` : `public/images/${dir}/${id}.webp`, aspectRatio: ratio(crop?.width ?? width, crop?.height ?? height),
+    // New studio photographs use a -foto name (-foto2 when corrected), so image caches cannot serve the earlier picture.
+    destination: ["-foto2", "-foto"].map((s) => `public/images/${dir}/${id}${s}.webp`).find((f) => fs.existsSync(path.join(ROOT, f))) ?? `public/images/${dir}/${id}.webp`, aspectRatio: ratio(crop?.width ?? width, crop?.height ?? height),
     processingMethod: "Reused: resized and re-encoded with Sharp", crop, tone: null, coverBadge: false, maxWidth: 1600, aiPrompt: null, status: "pending",
     nature: "photograph", isAiVisualisation: false, kind: "photo", owner: null, note: null, ...base,
   };
@@ -106,6 +106,9 @@ async function main() {
       }, drawing ? "technical" : "products", crop));
     }
   });
+  // Products that share one source picture also share its new studio photograph.
+  const studio = new Map(rows.flat().filter((m) => /-foto2?\.webp$/.test(m.destination)).map((m) => [m.originalPath, m.destination]));
+  for (const m of rows.flat()) m.destination = studio.get(m.originalPath) ?? m.destination;
   manifest.push(...rows.flat());
 
   const articles = readJson<{ slug: string; title: string; source: string }[]>(path.join(GENERATED, "articles.json"));
